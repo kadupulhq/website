@@ -39,7 +39,8 @@ jobs:
           retention-days: 14
 
   # The required check. Its identity token can be exchanged for a scan token, so
-  # this job never runs npm or any other code from the revision under test.
+  # npm and the packages it installs run only in the test job. The scanner still
+  # reads sonar-project.properties from the revision under test.
   build:
     needs: test
     # A skipped required check counts as passed, so this job always runs.
@@ -53,7 +54,7 @@ jobs:
       ANALYZE: ${{ github.actor != 'dependabot[bot]' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) }}
     steps:
       - name: Require successful tests
-        if: needs.test.result != 'success'
+        if: always() && needs.test.result != 'success'
         run: exit 1
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: env.ANALYZE == 'true'

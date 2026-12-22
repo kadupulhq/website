@@ -35,8 +35,9 @@ statements, branches, and functions for every application and validation-script
 file. Untouched files count toward coverage. Tests render the custom Astro footer
 in all 22 locales; the full build also exercises framework integrations. HTML and
 LCOV reports are written to `coverage/` and uploaded by CI. A separate CI job sends
-that LCOV report to SonarQube Cloud with a token that is valid for one short run.
-No token is stored in the repository. An organization administrator must turn on
+that LCOV report to SonarQube Cloud with a token that it requests for the scan and
+that expires after 30 minutes. CI uses no stored token. An organization
+administrator must turn on
 **Administration > Organization settings > Analysis > Enable secretless analysis
 for GitHub Actions**, and automatic analysis must be off.
 Coverage measures executed code, not translation quality or completeness.
