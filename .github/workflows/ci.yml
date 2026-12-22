@@ -50,9 +50,9 @@ jobs:
         with:
           name: package-types
           path: |
-            node_modules/**/*.d.ts
-            node_modules/**/*.d.mts
-            node_modules/**/*.d.cts
+            node_modules/**/*.ts
+            node_modules/**/*.mts
+            node_modules/**/*.cts
             node_modules/**/package.json
             node_modules/astro/tsconfigs/*.json
           if-no-files-found: error
@@ -83,6 +83,10 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
+      # A link committed under one of these names would send the files elsewhere.
+      - name: Clear the download folders
+        if: env.ANALYZE == 'true'
+        run: rm -rf coverage .astro node_modules
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         if: env.ANALYZE == 'true'
         with:
