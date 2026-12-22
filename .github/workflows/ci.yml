@@ -45,10 +45,23 @@ jobs:
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 14
+      - name: Upload the types of the npm packages
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: package-types
+          path: |
+            node_modules/**/*.d.ts
+            node_modules/**/*.d.mts
+            node_modules/**/*.d.cts
+            node_modules/**/package.json
+            node_modules/astro/tsconfigs/*.json
+          if-no-files-found: error
+          retention-days: 14
 
   # The required check. Its identity token can be exchanged for a scan token, so
-  # the code of npm packages runs only in the test job. This job installs the
-  # packages without running their scripts, because the scanner reads their types.
+  # npm and the code of its packages run only in the test job. That job passes on
+  # the type files that the scanner reads. Do not run npm here: `npm ci` can start
+  # a program that the revision chooses, also with --ignore-scripts.
   # The scanner still reads sonar-project.properties from the revision under test.
   build:
     needs: test
@@ -80,18 +93,11 @@ jobs:
         with:
           name: astro-types
           path: .astro/
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         if: env.ANALYZE == 'true'
         with:
-          node-version-file: .node-version
-          package-manager-cache: false
-      - name: Install the packages without running their scripts
-        if: env.ANALYZE == 'true'
-        # A project .npmrc can name the git program that npm runs, also with
-        # --ignore-scripts. The site has no such file.
-        run: |
-          rm -f .npmrc
-          npm ci --ignore-scripts
+          name: package-types
+          path: node_modules/
       - name: Get a short-lived SonarQube Cloud token
         id: sonar
         if: env.ANALYZE == 'true'
