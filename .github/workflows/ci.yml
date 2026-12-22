@@ -87,7 +87,11 @@ jobs:
           package-manager-cache: false
       - name: Install the packages without running their scripts
         if: env.ANALYZE == 'true'
-        run: npm ci --ignore-scripts
+        # A project .npmrc can name the git program that npm runs, also with
+        # --ignore-scripts. The site has no such file.
+        run: |
+          rm -f .npmrc
+          npm ci --ignore-scripts
       - name: Get a short-lived SonarQube Cloud token
         id: sonar
         if: env.ANALYZE == 'true'
