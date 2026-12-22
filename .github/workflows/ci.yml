@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
+  test:
     runs-on: ${{ vars.DO_RUNNERS_ENABLED == 'true' && contains(fromJSON('["push","schedule","workflow_dispatch"]'), github.event_name) && fromJSON('["self-hosted","Linux","X64","kadupul-do"]') || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -37,8 +37,79 @@ jobs:
           path: coverage/
           if-no-files-found: error
           retention-days: 14
+      - name: Upload the types that Astro generates
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: astro-types
+          path: .astro/**/*.d.ts
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload the types of the npm packages
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: package-types
+          path: |
+            node_modules/**/*.ts
+            node_modules/**/*.mts
+            node_modules/**/*.cts
+            node_modules/**/package.json
+            node_modules/astro/tsconfigs/*.json
+          if-no-files-found: error
+          retention-days: 14
+
+  # The required check. Its identity token can be exchanged for a scan token, so
+  # npm and the code of its packages run only in the test job. That job passes on
+  # the type files that the scanner reads. Do not run npm here: `npm ci` can start
+  # a program that the revision chooses, also with --ignore-scripts.
+  # The scanner still reads sonar-project.properties from the revision under test.
+  build:
+    needs: test
+    # A skipped required check counts as passed, so this job always runs.
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      ANALYZE: ${{ github.actor != 'dependabot[bot]' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) }}
+    steps:
+      - name: Require successful tests
+        if: always() && needs.test.result != 'success'
+        run: exit 1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: env.ANALYZE == 'true'
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      # A link committed under one of these names would send the files elsewhere.
+      - name: Clear the download folders
+        if: env.ANALYZE == 'true'
+        run: rm -rf coverage .astro node_modules
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        if: env.ANALYZE == 'true'
+        with:
+          name: coverage
+          path: coverage/
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        if: env.ANALYZE == 'true'
+        with:
+          name: astro-types
+          path: .astro/
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        if: env.ANALYZE == 'true'
+        with:
+          name: package-types
+          path: node_modules/
+      - name: Get a short-lived SonarQube Cloud token
+        id: sonar
+        if: env.ANALYZE == 'true'
+        uses: SonarSource/sonarqube-auth-action@b372e2c2930aadfcc4f4399446da1e12772709ad # v1.2.0
+        with:
+          export-env: false
       - name: Analyze code and coverage
-        if: github.actor != 'dependabot[bot]' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+        if: env.ANALYZE == 'true'
         uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16
         env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          SONAR_TOKEN: ${{ steps.sonar.outputs.sonar-token }}
