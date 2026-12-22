@@ -25,6 +25,11 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+      actions: read
+      id-token: write
     steps:
       - name: Verify reviewed revision and successful build
         id: revision
@@ -98,7 +103,12 @@ jobs:
           actual=$(gh api "repos/$REPO/pulls/$PR_NUMBER" --jq .head.sha)
           test "$actual" = "$HEAD_SHA"
       # Do not execute PR scripts or load PR-authored scanner configuration.
-      # The project token exists only for the pinned scanner step.
+      # Only the pinned scanner step receives the short-lived project token.
+      - name: Get a short-lived SonarQube Cloud token
+        id: sonar
+        uses: SonarSource/sonarqube-auth-action@b372e2c2930aadfcc4f4399446da1e12772709ad # v1.2.0
+        with:
+          export-env: false
       - name: Analyze reviewed source and CI coverage
         uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16
         with:
@@ -110,4 +120,4 @@ jobs:
             -Dsonar.pullrequest.branch=${{ steps.revision.outputs.branch }}
             -Dsonar.pullrequest.base=main
         env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          SONAR_TOKEN: ${{ steps.sonar.outputs.sonar-token }}
