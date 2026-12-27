@@ -47,6 +47,7 @@ sidebar:
 - [Tune database performance (English)](/ko/guides/tune-database-performance/)
 - [Tune graph appearance (English)](/ko/guides/tune-graph-appearance/)
 - [안전한 업그레이드](/ko/guides/upgrade-safely/)
+- [From device to graph (English)](/ko/guides/visual-tour/)
 - [A worked example, start to finish (English)](/ko/guides/worked-example/)
 - [Write a data collection script (English)](/ko/guides/write-a-data-collection-script/)
 

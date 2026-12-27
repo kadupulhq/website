@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="408" viewBox="0 0 960 408" role="img" aria-labelledby="title desc" lang="en">
+  <title id="title">A five-minute peak in an hour of traffic</title>
+  <desc id="desc">Of twelve five-minute intervals, only the fourth is busy. It reaches 100 percent utilization. The maximum for the hour is 100 percent and the mean is 8.3 percent.</desc>
+  <style>
+    text { font-family: "Segoe UI", Helvetica, Arial, sans-serif; fill: #132f42; font-size: 20px; }
+    .heading { font-size: 25px; font-weight: bold; }
+    .axis { fill: #39596a; font-size: 18px; }
+    .value { fill: white; font-weight: bold; font-size: 35px; }
+    .label { fill: #a4eade; font-weight: bold; font-size: 16px; letter-spacing: 2px; }
+    .note { fill: #e0eff2; font-size: 18px; }
+  </style>
+  <rect width="960" height="408" rx="18" fill="#f0f7f7"/>
+  <text x="32" y="44" class="heading">Link utilization over one hour</text>
+  <text x="32" y="78" class="axis">Twelve equal five-minute intervals</text>
+  <g stroke="#bdd4d6" stroke-width="1.5">
+    <path d="M96 126H600 M96 222H600 M96 318H600"/>
+    <path d="M96 318v9 M222 318v9 M348 318v9 M474 318v9 M600 318v9"/>
+  </g>
+  <g text-anchor="end">
+    <text class="axis" x="80" y="132">100%</text>
+    <text class="axis" x="80" y="228">50%</text>
+    <text class="axis" x="80" y="324">0%</text>
+  </g>
+  <rect x="222" y="126" width="42" height="192" fill="#9bddcd"/>
+  <path d="M96 318H222V126H264V318H600" fill="none" stroke="#08655f" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M96 302H600" fill="none" stroke="#9c481d" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="282" y="157" style="fill:#08655f">5 min at 100%</text>
+  <text x="588" y="288" text-anchor="end" style="fill:#903c13">Average 8.3%</text>
+  <g text-anchor="middle">
+    <text x="96" y="355" class="axis">0</text>
+    <text x="222" y="355" class="axis">15</text>
+    <text x="348" y="355" class="axis">30</text>
+    <text x="474" y="355" class="axis">45</text>
+    <text x="600" y="355" class="axis">60</text>
+    <text x="348" y="387" class="axis">Minutes</text>
+  </g>
+  <rect x="640" y="16" width="304" height="376" rx="12" fill="#132f42"/>
+  <text x="670" y="66" class="label">HOURLY MAXIMUM</text>
+  <text x="670" y="120" class="value">100%</text>
+  <text x="670" y="157" class="note">Highest interval value</text>
+  <path d="M670 202H914" stroke="#577486"/>
+  <text x="670" y="250" class="label">HOURLY AVERAGE</text>
+  <text x="670" y="304" class="value">8.3%</text>
+  <text x="670" y="341" class="note">100% divided by 12</text>
+</svg>

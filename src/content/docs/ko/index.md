@@ -11,6 +11,7 @@ Kadupul은 Cacti에서 파생된 독립 프로젝트입니다. 장치를 주기�
 ## 시작하기
 
 - [Kadupul 소개](/ko/start/what-kadupul-is/)
+- [From device to graph (English)](/ko/guides/visual-tour/)
 - [문서 안내](/ko/map/)
 - [프로젝트 상태](/ko/project/status/)
 - [보안 정책](/ko/project/security/)

@@ -11,6 +11,7 @@ Kadupul reshe ne mai zaman kansa da ya samo asali daga Cacti. Yana karɓar bayan
 ## Fara a nan
 
 - [Menene Kadupul](/ha/start/what-kadupul-is/)
+- [From device to graph (English)](/ha/guides/visual-tour/)
 - [Taswirar takardu](/ha/map/)
 - [Halin aikin](/ha/project/status/)
 - [Manufar tsaro](/ha/project/security/)

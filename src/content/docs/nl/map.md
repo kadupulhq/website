@@ -47,6 +47,7 @@ Nog niet vertaalde pagina’s worden met een melding in het Engels weergegeven.
 - [Tune database performance (English)](/nl/guides/tune-database-performance/)
 - [Tune graph appearance (English)](/nl/guides/tune-graph-appearance/)
 - [Veilig upgraden](/nl/guides/upgrade-safely/)
+- [From device to graph (English)](/nl/guides/visual-tour/)
 - [A worked example, start to finish (English)](/nl/guides/worked-example/)
 - [Write a data collection script (English)](/nl/guides/write-a-data-collection-script/)
 

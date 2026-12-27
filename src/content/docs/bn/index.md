@@ -11,6 +11,7 @@ Kadupul হলো Cacti থেকে তৈরি একটি স্বাধ�
 ## এখানে শুরু করুন
 
 - [Kadupul কী](/bn/start/what-kadupul-is/)
+- [From device to graph (English)](/bn/guides/visual-tour/)
 - [নথির মানচিত্র](/bn/map/)
 - [প্রকল্পের অবস্থা](/bn/project/status/)
 - [নিরাপত্তা নীতি](/bn/project/security/)

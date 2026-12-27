@@ -47,6 +47,7 @@ sidebar:
 - [Tune database performance (English)](/bn/guides/tune-database-performance/)
 - [Tune graph appearance (English)](/bn/guides/tune-graph-appearance/)
 - [নিরাপদে আপগ্রেড করুন](/bn/guides/upgrade-safely/)
+- [From device to graph (English)](/bn/guides/visual-tour/)
 - [A worked example, start to finish (English)](/bn/guides/worked-example/)
 - [Write a data collection script (English)](/bn/guides/write-a-data-collection-script/)
 

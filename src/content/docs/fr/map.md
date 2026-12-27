@@ -47,6 +47,7 @@ Les pages non encore traduites sont affichées en anglais avec un avertissement.
 - [Tune database performance (English)](/fr/guides/tune-database-performance/)
 - [Tune graph appearance (English)](/fr/guides/tune-graph-appearance/)
 - [Mettre à niveau en toute sécurité](/fr/guides/upgrade-safely/)
+- [From device to graph (English)](/fr/guides/visual-tour/)
 - [A worked example, start to finish (English)](/fr/guides/worked-example/)
 - [Write a data collection script (English)](/fr/guides/write-a-data-collection-script/)
 

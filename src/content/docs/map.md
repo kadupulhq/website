@@ -22,6 +22,7 @@ Read in order, once. Takes you from nothing to a graph you can read.
 Task pages for someone who already has it running and has a specific goal.
 
 - [Coming from Cacti](/guides/coming-from-cacti/). What carries over, what you should check, and what is not promised.
+- [From device to graph](/guides/visual-tour/). Follow a measurement through Kadupul, compare devices in Graph Preview and see why a short peak can disappear.
 - [Monitor a switch](/guides/monitor-a-switch/). Discover a switch's ports, graph the right counters, and pick an index so port history stays attached to the port after a card reseat.
 - [Monitor a Linux server](/guides/monitor-a-linux-server/). Graph CPU, memory, disk and load on a Linux host over net-snmp, what snmpd has to expose for it to work, and how to reach for a script when SNMP does not cover it.
 - [Organize devices with trees](/guides/organize-devices-with-trees/). How to structure graph trees so navigation and permissions still work at a few thousand devices, and where to model site and location instead.
