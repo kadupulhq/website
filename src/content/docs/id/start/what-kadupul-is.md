@@ -42,7 +42,7 @@ Instalasi yang berfungsi menggabungkan aplikasi web PHP, MySQL atau MariaDB, pen
 
 ## Main dan migrasi Symfony
 
-Cabang aplikasi `main` memerlukan PHP 8.4.1 atau lebih baru dan menggabungkan layanan Symfony 7.4 dengan titik masuk web, poller, dan CLI lama. Jalur pemeliharaan `lts/1.2` memiliki persyaratan terpisah. Rute yang dimigrasi hidup berdampingan dengan rute lama; keberadaan layanan Symfony tidak membuktikan alur lama sudah dihentikan. Checkout sumber memerlukan dependensi PHP terkunci dan aset browser yang dihasilkan. Gunakan runtime dalam `mise.toml` aplikasi.
+Cabang aplikasi `main` memerlukan PHP 8.4.1 atau lebih baru dan menggabungkan layanan Symfony 8.2 dengan titik masuk web, poller, dan CLI lama. Jalur pemeliharaan `lts/1.2` memiliki persyaratan terpisah. Rute yang dimigrasi hidup berdampingan dengan rute lama; keberadaan layanan Symfony tidak membuktikan alur lama sudah dihentikan. Checkout sumber memerlukan dependensi PHP terkunci dan aset browser yang dihasilkan. Gunakan runtime dalam `mise.toml` aplikasi.
 
 [Panduan migrasi](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 

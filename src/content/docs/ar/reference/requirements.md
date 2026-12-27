@@ -7,12 +7,12 @@ banner:
   content: "Kadupul في مرحلة ما قبل ألفا. تحقّق من هذه الإجراءات في بيئة اختبار معزولة. هذه مسودة ترجمة تنتظر مراجعة شخص يتقن اللغة."
 ---
 
-تم التحقق في 26 ديسمبر 2026 بالمقارنة مع مراجعة شيفرة التطبيق المرتبطة أدناه. هذا أساس للتخطيط لعامي 2026–2027، وليس التزامًا بإصدار أو دعم.
-[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
+تم التحقق في 27 ديسمبر 2026 بالمقارنة مع مراجعة شيفرة التطبيق المرتبطة أدناه. هذا أساس للتخطيط لعامي 2026–2027، وليس التزامًا بإصدار أو دعم.
+[`fb0591187`](https://github.com/kadupulhq/kadupul/tree/fb05911876212e6c99fce664d8fec317ff108620).
 
 ## بيئة التشغيل
 
-يتطلب `main` إصدار PHP 8.4.1 أو أحدث ويجمع بين Symfony 7.4 ونقاط الدخول القديمة. لخط `lts/1.2` متطلبات مستقلة. ثبّت MySQL أو MariaDB، وRRDtool، ومجمّع PHP أو بناءً متوافقًا من Spine. عند البناء من المصدر، استخدم الإصدارات المحددة في `mise.toml` عبر `mise exec`؛ وثبّت الاعتماديات المقفلة بدلًا من تحديثها.
+يتطلب `main` إصدار PHP 8.4.1 أو أحدث ويجمع بين Symfony 8.2 ونقاط الدخول القديمة. لخط `lts/1.2` متطلبات مستقلة. ثبّت MySQL أو MariaDB، وRRDtool، ومجمّع PHP أو بناءً متوافقًا من Spine. عند البناء من المصدر، استخدم الإصدارات المحددة في `mise.toml` عبر `mise exec`؛ وثبّت الاعتماديات المقفلة بدلًا من تحديثها.
 
 ## PHP
 
@@ -54,4 +54,4 @@ banner:
 
 للتخطيط لعامي 2026–2027، يتلقى PHP 8.4 دعمًا نشطًا حتى 31 ديسمبر 2026 وإصلاحات أمنية حتى 31 ديسمبر 2028. ويتلقى PHP 8.5 دعمًا نشطًا حتى 31 ديسمبر 2027 وإصلاحات أمنية حتى 31 ديسمبر 2029. هذه تواريخ مشروع PHP، وليست مصفوفة توافق Kadupul. اختبر بيئات التشغيل الأحدث مع الاعتماديات المقفلة قبل اعتمادها. الحد الأدنى الأقل لـ PHP الذي يحدده Symfony لا يخفض حد Kadupul الأدنى البالغ 8.4.1. أعد التحقق من الجداول الرسمية ومراجعة الشيفرة المستهدفة قبل النشر.
 
-[ضبط قاعدة البيانات](/ar/guides/tune-database-performance/) · [تكامل RRDtool](/ar/reference/rrdtool-integration/) · [SNMP](/ar/reference/snmp/) · [تنظيم الملفات](/ar/reference/file-layout/) · [التثبيت](/ar/start/install/) · [متطلبات ترقية التخزين](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [إصدارات PHP المدعومة](https://www.php.net/supported-versions.php)
+[ضبط قاعدة البيانات](/ar/guides/tune-database-performance/) · [تكامل RRDtool](/ar/reference/rrdtool-integration/) · [SNMP](/ar/reference/snmp/) · [تنظيم الملفات](/ar/reference/file-layout/) · [التثبيت](/ar/start/install/) · [متطلبات ترقية التخزين](https://github.com/kadupulhq/kadupul/blob/fb05911876212e6c99fce664d8fec317ff108620/docs/testing/spikekill-safety.md) · [إصدارات PHP المدعومة](https://www.php.net/supported-versions.php)

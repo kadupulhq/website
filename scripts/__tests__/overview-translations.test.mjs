@@ -30,7 +30,7 @@ for (const locale of translatedLocales) {
 			assert.deepEqual(identifiers(translatedSections[i]), identifiers(original), `Section ${i + 1}`);
 			assert.notEqual(translatedSections[i].trim(), original.trim(), `Untranslated section ${i + 1}`);
 		}
-		for (const version of ['8.4.1', '7.4']) assert.ok(translatedSections[5].includes(version), `Missing version ${version}`);
+		for (const version of ['8.4.1', '8.2']) assert.ok(translatedSections[5].includes(version), `Missing version ${version}`);
 		assert.ok(translatedSections[8].includes('GPL-3.0-or-later'));
 		assert.ok(translatedSections[8].includes('Epiphyllum oxypetalum'));
 		const links = (text) => [...text.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1].replace(`/${locale}/`, '/')).sort();

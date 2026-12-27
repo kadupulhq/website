@@ -7,12 +7,12 @@ banner:
   content: "Kadupul iko katika hatua ya kabla ya alfa. Thibitisha taratibu hizi kwenye usakinishaji wa majaribio uliotengwa. Hii ni rasimu ya tafsiri inayosubiri ukaguzi wa mtu mwenye ufasaha wa lugha."
 ---
 
-Imekaguliwa tarehe 26 Desemba 2026 kwa kulinganisha na marekebisho ya programu yaliyounganishwa hapa chini. Msingi huu ni wa mipango ya 2026–2027; si ahadi ya toleo au usaidizi.
-[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
+Imekaguliwa tarehe 27 Desemba 2026 kwa kulinganisha na marekebisho ya programu yaliyounganishwa hapa chini. Msingi huu ni wa mipango ya 2026–2027; si ahadi ya toleo au usaidizi.
+[`fb0591187`](https://github.com/kadupulhq/kadupul/tree/fb05911876212e6c99fce664d8fec317ff108620).
 
 ## Mazingira ya uendeshaji
 
-`main` inahitaji PHP 8.4.1 au mpya zaidi na inachanganya Symfony 7.4 na sehemu za kuingilia za mfumo wa awali. Tawi la `lts/1.2` lina mahitaji tofauti. Sakinisha MySQL au MariaDB, RRDtool, na kikusanyaji cha PHP au toleo lililojengwa la Spine linalooana. Unapojenga kutoka msimbo chanzo, tumia matoleo ya `mise.toml` kupitia `mise exec`; sakinisha vitegemezi vilivyofungwa bila kuviboresha.
+`main` inahitaji PHP 8.4.1 au mpya zaidi na inachanganya Symfony 8.2 na sehemu za kuingilia za mfumo wa awali. Tawi la `lts/1.2` lina mahitaji tofauti. Sakinisha MySQL au MariaDB, RRDtool, na kikusanyaji cha PHP au toleo lililojengwa la Spine linalooana. Unapojenga kutoka msimbo chanzo, tumia matoleo ya `mise.toml` kupitia `mise exec`; sakinisha vitegemezi vilivyofungwa bila kuviboresha.
 
 ## PHP
 
@@ -54,4 +54,4 @@ Endesha mchakato wa wavuti na poller kwa akaunti maalumu zisizo na haki za juu. 
 
 Kwa mipango ya 2026–2027, PHP 8.4 hupokea usaidizi amilifu hadi 31 Desemba 2026 na marekebisho ya usalama hadi 31 Desemba 2028. PHP 8.5 hupokea usaidizi amilifu hadi 31 Desemba 2027 na marekebisho ya usalama hadi 31 Desemba 2029. Hizi ni tarehe za mradi wa PHP, si jedwali la uoanifu wa Kadupul. Jaribu mazingira mapya kwa vitegemezi vilivyofungwa kabla ya kuyatumia. Kiwango cha chini cha PHP cha Symfony hakipunguzi kiwango cha chini cha Kadupul cha 8.4.1. Kagua tena ratiba rasmi na marekebisho unayolenga kabla ya kuweka programu.
 
-[Uboreshaji wa hifadhidata](/sw/guides/tune-database-performance/) · [Muunganisho wa RRDtool](/sw/reference/rrdtool-integration/) · [SNMP](/sw/reference/snmp/) · [Mpangilio wa faili](/sw/reference/file-layout/) · [Usakinishaji](/sw/start/install/) · [Masharti ya kuboresha hifadhi](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Matoleo ya PHP yenye usaidizi](https://www.php.net/supported-versions.php)
+[Uboreshaji wa hifadhidata](/sw/guides/tune-database-performance/) · [Muunganisho wa RRDtool](/sw/reference/rrdtool-integration/) · [SNMP](/sw/reference/snmp/) · [Mpangilio wa faili](/sw/reference/file-layout/) · [Usakinishaji](/sw/start/install/) · [Masharti ya kuboresha hifadhi](https://github.com/kadupulhq/kadupul/blob/fb05911876212e6c99fce664d8fec317ff108620/docs/testing/spikekill-safety.md) · [Matoleo ya PHP yenye usaidizi](https://www.php.net/supported-versions.php)

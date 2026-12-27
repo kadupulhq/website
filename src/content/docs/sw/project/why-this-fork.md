@@ -11,7 +11,7 @@ Kadupul ni tawi huru la Cacti lenye maamuzi yake ya maendeleo, matoleo na usaidi
 
 ## Vipaumbele vya maendeleo
 
-Tawi la programu `main` linahitaji PHP 8.4.1+ na huchanganya huduma za Symfony 7.4 na njia za awali za wavuti, poller na CLI. Tawi la matengenezo `lts/1.2` lina mahitaji tofauti. Uhamishaji unalenga kuweka wazi mipaka ya matumizi, uidhinishaji, kushughulikia hitilafu na uthibitishaji huku ukihifadhi mikataba inayohitajika ya ukusanyaji na grafu. Huduma ya kisasa au majaribio yaliyofaulu hayathibitishi kuwa mtiririko mzima umehamishwa. Soma usanifu.
+Tawi la programu `main` linahitaji PHP 8.4.1+ na huchanganya huduma za Symfony 8.2 na njia za awali za wavuti, poller na CLI. Tawi la matengenezo `lts/1.2` lina mahitaji tofauti. Uhamishaji unalenga kuweka wazi mipaka ya matumizi, uidhinishaji, kushughulikia hitilafu na uthibitishaji huku ukihifadhi mikataba inayohitajika ya ukusanyaji na grafu. Huduma ya kisasa au majaribio yaliyofaulu hayathibitishi kuwa mtiririko mzima umehamishwa. Soma usanifu.
 
 ## Uoanifu na uhamishaji
 

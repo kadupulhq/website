@@ -1,5 +1,12 @@
 # Content validation
 
+## Symfony version, 27 December 2026
+
+The [application at revision fb0591187](https://github.com/kadupulhq/kadupul/tree/fb05911876212e6c99fce664d8fec317ff108620)
+requires Symfony 8.2 and locks FrameworkBundle to 8.2.2. The PHP floor and
+required extensions are unchanged. The requirements, overview, project history
+and architecture diagram now show 8.2. Translations remain drafts.
+
 ## Main branch update, 26 December 2026
 
 The [application revision](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714)

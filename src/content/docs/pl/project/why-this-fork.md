@@ -11,7 +11,7 @@ Kadupul to niezależny fork Cacti z własnymi decyzjami dotyczącymi rozwoju, wy
 
 ## Priorytety rozwoju
 
-Gałąź aplikacji `main` wymaga PHP 8.4.1+ i łączy usługi Symfony 7.4 ze starszymi ścieżkami WWW, pollera i CLI. Linia utrzymaniowa `lts/1.2` ma osobne wymagania. Migracja ma jasno określać granice przypadków użycia, autoryzację, obsługę błędów i weryfikację, zachowując wymagane kontrakty zbierania i wykresów. Nowoczesna usługa lub zaliczone testy nie dowodzą migracji całego przepływu. Zobacz architekturę.
+Gałąź aplikacji `main` wymaga PHP 8.4.1+ i łączy usługi Symfony 8.2 ze starszymi ścieżkami WWW, pollera i CLI. Linia utrzymaniowa `lts/1.2` ma osobne wymagania. Migracja ma jasno określać granice przypadków użycia, autoryzację, obsługę błędów i weryfikację, zachowując wymagane kontrakty zbierania i wykresów. Nowoczesna usługa lub zaliczone testy nie dowodzą migracji całego przepływu. Zobacz architekturę.
 
 ## Zgodność i migracja
 

@@ -7,12 +7,12 @@ banner:
   content: "Kadupul bevindt zich in de pre-alfafase. Valideer deze procedures in een geïsoleerde testinstallatie. Conceptvertaling, nog te controleren door iemand die de taal vloeiend beheerst."
 ---
 
-Gecontroleerd op 26 december 2026 aan de hand van de onderstaande applicatierevisie. Deze basis dient voor de planning van 2026–2027 en is geen toezegging over releases of ondersteuning.
-[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
+Gecontroleerd op 27 december 2026 aan de hand van de onderstaande applicatierevisie. Deze basis dient voor de planning van 2026–2027 en is geen toezegging over releases of ondersteuning.
+[`fb0591187`](https://github.com/kadupulhq/kadupul/tree/fb05911876212e6c99fce664d8fec317ff108620).
 
 ## Uitvoeringsomgeving
 
-`main` vereist PHP 8.4.1 of nieuwer en combineert Symfony 7.4 met bestaande toegangspunten. Voor `lts/1.2` gelden afzonderlijke vereisten. Installeer MySQL of MariaDB, RRDtool en een PHP-collector of compatibele Spine-build. Gebruik bij broncodebuilds de versies uit `mise.toml` via `mise exec`; installeer de vastgelegde afhankelijkheden zonder ze bij te werken.
+`main` vereist PHP 8.4.1 of nieuwer en combineert Symfony 8.2 met bestaande toegangspunten. Voor `lts/1.2` gelden afzonderlijke vereisten. Installeer MySQL of MariaDB, RRDtool en een PHP-collector of compatibele Spine-build. Gebruik bij broncodebuilds de versies uit `mise.toml` via `mise exec`; installeer de vastgelegde afhankelijkheden zonder ze bij te werken.
 
 ## PHP
 
@@ -54,4 +54,4 @@ Voer het webproces en de poller uit met eigen accounts zonder verhoogde rechten.
 
 Voor de planning van 2026–2027 krijgt PHP 8.4 actief onderhoud tot en met 31 december 2026 en beveiligingscorrecties tot en met 31 december 2028. PHP 8.5 krijgt actief onderhoud tot en met 31 december 2027 en beveiligingscorrecties tot en met 31 december 2029. Dit zijn datums van het PHP-project, geen Kadupul-compatibiliteitsmatrix. Test nieuwe uitvoeringsomgevingen met vastgelegde afhankelijkheden vóór ingebruikname. De lagere PHP-minimumversie van Symfony verlaagt Kadupuls minimum van 8.4.1 niet. Controleer vóór implementatie opnieuw de officiële schema’s en de doelrevisie.
 
-[Databaseafstemming](/nl/guides/tune-database-performance/) · [RRDtool-integratie](/nl/reference/rrdtool-integration/) · [SNMP](/nl/reference/snmp/) · [Bestandsindeling](/nl/reference/file-layout/) · [Installatie](/nl/start/install/) · [Voorwaarden voor opslagupgrades](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Ondersteunde PHP-versies](https://www.php.net/supported-versions.php)
+[Databaseafstemming](/nl/guides/tune-database-performance/) · [RRDtool-integratie](/nl/reference/rrdtool-integration/) · [SNMP](/nl/reference/snmp/) · [Bestandsindeling](/nl/reference/file-layout/) · [Installatie](/nl/start/install/) · [Voorwaarden voor opslagupgrades](https://github.com/kadupulhq/kadupul/blob/fb05911876212e6c99fce664d8fec317ff108620/docs/testing/spikekill-safety.md) · [Ondersteunde PHP-versies](https://www.php.net/supported-versions.php)

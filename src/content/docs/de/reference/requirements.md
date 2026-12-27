@@ -7,12 +7,12 @@ banner:
   content: "Kadupul befindet sich in der Vor-Alpha-Phase. Prüfen Sie diese Verfahren in einer isolierten Testinstallation. Übersetzungsentwurf, noch ohne Prüfung durch eine sprachkundige Person."
 ---
 
-Am 26. Dezember 2026 anhand der unten verlinkten Anwendungsrevision geprüft. Diese Grundlage dient der Planung für 2026–2027 und ist keine Veröffentlichungs- oder Supportzusage.
-[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
+Am 27. Dezember 2026 anhand der unten verlinkten Anwendungsrevision geprüft. Diese Grundlage dient der Planung für 2026–2027 und ist keine Veröffentlichungs- oder Supportzusage.
+[`fb0591187`](https://github.com/kadupulhq/kadupul/tree/fb05911876212e6c99fce664d8fec317ff108620).
 
 ## Laufzeit
 
-`main` benötigt PHP 8.4.1 oder neuer und verbindet Symfony 7.4 mit bisherigen Einstiegspunkten. Für `lts/1.2` gelten eigene Voraussetzungen. Installieren Sie MySQL oder MariaDB, RRDtool und einen PHP-Kollektor oder einen kompatiblen Spine-Build. Verwenden Sie für Builds aus dem Quellcode die Versionen aus `mise.toml` über `mise exec`; installieren Sie die gesperrten Abhängigkeiten, ohne sie zu aktualisieren.
+`main` benötigt PHP 8.4.1 oder neuer und verbindet Symfony 8.2 mit bisherigen Einstiegspunkten. Für `lts/1.2` gelten eigene Voraussetzungen. Installieren Sie MySQL oder MariaDB, RRDtool und einen PHP-Kollektor oder einen kompatiblen Spine-Build. Verwenden Sie für Builds aus dem Quellcode die Versionen aus `mise.toml` über `mise exec`; installieren Sie die gesperrten Abhängigkeiten, ohne sie zu aktualisieren.
 
 ## PHP
 
@@ -54,4 +54,4 @@ Betreiben Sie Webprozess und Poller mit eigenen unprivilegierten Konten. Raw-ICM
 
 Für die Planung 2026–2027 erhält PHP 8.4 aktive Wartung bis zum 31. Dezember 2026 und Sicherheitskorrekturen bis zum 31. Dezember 2028. PHP 8.5 erhält aktive Wartung bis zum 31. Dezember 2027 und Sicherheitskorrekturen bis zum 31. Dezember 2029. Dies sind Termine des PHP-Projekts und keine Kadupul-Kompatibilitätsmatrix. Prüfen Sie neuere Laufzeiten vor der Einführung mit den gesperrten Abhängigkeiten. Symfonys niedrigere PHP-Mindestversion senkt Kadupuls Mindestversion 8.4.1 nicht. Prüfen Sie vor der Bereitstellung erneut die offiziellen Zeitpläne und die Zielrevision.
 
-[Datenbankoptimierung](/de/guides/tune-database-performance/) · [RRDtool-Integration](/de/reference/rrdtool-integration/) · [SNMP](/de/reference/snmp/) · [Dateistruktur](/de/reference/file-layout/) · [Installation](/de/start/install/) · [Voraussetzungen für Speicher-Upgrades](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Unterstützte PHP-Versionen](https://www.php.net/supported-versions.php)
+[Datenbankoptimierung](/de/guides/tune-database-performance/) · [RRDtool-Integration](/de/reference/rrdtool-integration/) · [SNMP](/de/reference/snmp/) · [Dateistruktur](/de/reference/file-layout/) · [Installation](/de/start/install/) · [Voraussetzungen für Speicher-Upgrades](https://github.com/kadupulhq/kadupul/blob/fb05911876212e6c99fce664d8fec317ff108620/docs/testing/spikekill-safety.md) · [Unterstützte PHP-Versionen](https://www.php.net/supported-versions.php)

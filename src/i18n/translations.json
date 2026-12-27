@@ -225,13 +225,13 @@
 		},
 		"ar/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ar/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -255,7 +255,7 @@
 		},
 		"ar/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -483,13 +483,13 @@
 		},
 		"bn/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"bn/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -513,7 +513,7 @@
 		},
 		"bn/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -741,13 +741,13 @@
 		},
 		"de/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"de/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -771,7 +771,7 @@
 		},
 		"de/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -999,13 +999,13 @@
 		},
 		"es-419/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"es-419/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1029,7 +1029,7 @@
 		},
 		"es-419/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1257,13 +1257,13 @@
 		},
 		"es/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"es/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1287,7 +1287,7 @@
 		},
 		"es/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1515,13 +1515,13 @@
 		},
 		"fr-ca/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"fr-ca/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1545,7 +1545,7 @@
 		},
 		"fr-ca/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1773,13 +1773,13 @@
 		},
 		"fr/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"fr/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1803,7 +1803,7 @@
 		},
 		"fr/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2031,13 +2031,13 @@
 		},
 		"ha/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ha/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2061,7 +2061,7 @@
 		},
 		"ha/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2289,13 +2289,13 @@
 		},
 		"hi/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"hi/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2319,7 +2319,7 @@
 		},
 		"hi/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2547,13 +2547,13 @@
 		},
 		"id/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"id/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2577,7 +2577,7 @@
 		},
 		"id/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2805,13 +2805,13 @@
 		},
 		"it/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"it/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2835,7 +2835,7 @@
 		},
 		"it/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3063,13 +3063,13 @@
 		},
 		"ja/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ja/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3093,7 +3093,7 @@
 		},
 		"ja/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3321,13 +3321,13 @@
 		},
 		"ko/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ko/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3351,7 +3351,7 @@
 		},
 		"ko/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3579,13 +3579,13 @@
 		},
 		"nl/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"nl/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3609,7 +3609,7 @@
 		},
 		"nl/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3837,13 +3837,13 @@
 		},
 		"pl/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pl/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3867,7 +3867,7 @@
 		},
 		"pl/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4095,13 +4095,13 @@
 		},
 		"pt-br/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pt-br/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4125,7 +4125,7 @@
 		},
 		"pt-br/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4353,13 +4353,13 @@
 		},
 		"pt-pt/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pt-pt/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4383,7 +4383,7 @@
 		},
 		"pt-pt/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4611,13 +4611,13 @@
 		},
 		"si/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"si/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4641,7 +4641,7 @@
 		},
 		"si/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4869,13 +4869,13 @@
 		},
 		"sw/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"sw/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4899,7 +4899,7 @@
 		},
 		"sw/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -5127,13 +5127,13 @@
 		},
 		"yo/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"yo/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -5157,7 +5157,7 @@
 		},
 		"yo/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -5385,13 +5385,13 @@
 		},
 		"zh-cn/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
+			"sourceSha256": "eb84862f0b29865055afdb4ffaac8aad4dcd5daa212e90c3e1e0a159ab106196",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"zh-cn/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
+			"sourceSha256": "32cedb842442a9c27b57955ae08302b9df51adfc3ec31262521e82a23d35c94f",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -5415,7 +5415,7 @@
 		},
 		"zh-cn/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
+			"sourceSha256": "de7413e5deba35924ce748d063b4947ea3d84a2f61a98302e98c44ce62b96450",
 			"kind": "translation",
 			"review": "draft"
 		}

@@ -57,7 +57,7 @@ See [backup and recovery](/guides/back-up-and-restore/).
 
 ## Main and the Symfony migration
 
-Application `main` requires PHP 8.4.1 or newer and combines Symfony 7.4 services with
+Application `main` requires PHP 8.4.1 or newer and combines Symfony 8.2 services with
 legacy web, poller and CLI entry points. The `lts/1.2` maintenance line has separate
 requirements. Migrated routes coexist with legacy routes; a Symfony service does
 not prove that its old workflow has been retired. Source checkouts need locked PHP

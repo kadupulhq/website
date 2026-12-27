@@ -42,7 +42,7 @@ Eine funktionierende Installation verbindet PHP-Webanwendung, MySQL oder MariaDB
 
 ## Main und die Symfony-Migration
 
-Der Anwendungszweig `main` benötigt PHP 8.4.1 oder neuer und verbindet Symfony-7.4-Dienste mit bisherigen Web-, Poller- und CLI-Einstiegspunkten. Die Wartungslinie `lts/1.2` hat eigene Voraussetzungen. Migrierte und bisherige Routen bestehen nebeneinander; ein Symfony-Dienst belegt nicht die Stilllegung des alten Ablaufs. Quellcode-Checkouts benötigen gesperrte PHP-Abhängigkeiten und erzeugte Browserressourcen. Verwenden Sie die Laufzeiten aus der `mise.toml` der Anwendung.
+Der Anwendungszweig `main` benötigt PHP 8.4.1 oder neuer und verbindet Symfony-8.2-Dienste mit bisherigen Web-, Poller- und CLI-Einstiegspunkten. Die Wartungslinie `lts/1.2` hat eigene Voraussetzungen. Migrierte und bisherige Routen bestehen nebeneinander; ein Symfony-Dienst belegt nicht die Stilllegung des alten Ablaufs. Quellcode-Checkouts benötigen gesperrte PHP-Abhängigkeiten und erzeugte Browserressourcen. Verwenden Sie die Laufzeiten aus der `mise.toml` der Anwendung.
 
 [Migrationsleitfaden](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 

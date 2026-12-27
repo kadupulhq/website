@@ -42,7 +42,7 @@ Usakinishaji unaofanya kazi unachanganya programu ya wavuti ya PHP, MySQL au Mar
 
 ## Main na uhamishaji wa Symfony
 
-Tawi la programu `main` linahitaji PHP 8.4.1 au mpya zaidi na huchanganya huduma za Symfony 7.4 na sehemu za kuingilia za awali za wavuti, poller na CLI. Tawi la matengenezo `lts/1.2` lina mahitaji tofauti. Njia zilizohamishwa na za awali zipo pamoja; kuwepo kwa huduma ya Symfony hakuthibitishi kuwa mtiririko wa zamani umestaafishwa. Nakala za msimbo chanzo zinahitaji vitegemezi vya PHP vilivyofungwa na rasilimali za kivinjari zilizozalishwa. Tumia mazingira yaliyo kwenye `mise.toml` ya programu.
+Tawi la programu `main` linahitaji PHP 8.4.1 au mpya zaidi na huchanganya huduma za Symfony 8.2 na sehemu za kuingilia za awali za wavuti, poller na CLI. Tawi la matengenezo `lts/1.2` lina mahitaji tofauti. Njia zilizohamishwa na za awali zipo pamoja; kuwepo kwa huduma ya Symfony hakuthibitishi kuwa mtiririko wa zamani umestaafishwa. Nakala za msimbo chanzo zinahitaji vitegemezi vya PHP vilivyofungwa na rasilimali za kivinjari zilizozalishwa. Tumia mazingira yaliyo kwenye `mise.toml` ya programu.
 
 [Mwongozo wa uhamishaji](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 
