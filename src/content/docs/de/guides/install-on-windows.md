@@ -7,7 +7,7 @@ banner:
 
 ## Ausführungsumgebung wählen
 
-Aktuelles `main` benötigt PHP 8.4+, `pcntl` und `posix`; natives Windows-PHP erfüllt diese Unix-Anforderungen nicht. Umgehen Sie Composers Plattformprüfungen nicht. Verwenden Sie eine Linux-VM oder evaluieren Sie WSL 2 auf einer von Microsoft unterstützten Windows-Version. Dies sind von Windows gehostete Linux-Installationen, keine validierten nativen IIS-Bereitstellungen. Siehe PHP-Plattformgrenzen.
+Aktuelles `main` benötigt PHP 8.4.1+, `pcntl` und `posix`; natives Windows-PHP erfüllt diese Unix-Anforderungen nicht. Umgehen Sie Composers Plattformprüfungen nicht. Verwenden Sie eine Linux-VM oder evaluieren Sie WSL 2 auf einer von Microsoft unterstützten Windows-Version. Dies sind von Windows gehostete Linux-Installationen, keine validierten nativen IIS-Bereitstellungen. Siehe PHP-Plattformgrenzen.
 
 ## Linux vorbereiten und installieren
 

@@ -11,7 +11,7 @@ Cette page est une introduction résumée. Consultez la page complète en anglai
 
 ## État du projet
 
-L’application est issue de Cacti 1.2.31. La branche main porte le développement ; lts/1.2 reçoit des corrections et du renforcement de sécurité. La politique de versions prévoit v1.3.0 et v1.2.32 pour ces branches. Un numéro prévu ne prouve pas qu’une version est publiée.
+L’application est issue de Cacti 1.2.31. La branche main porte le développement ; lts/1.2 reçoit des corrections et du renforcement de sécurité. La politique de versions prévoit v0.1.0-alpha.1 et v1.2.32 pour ces branches. Un numéro prévu ne prouve pas qu’une version est publiée.
 
 Kadupul maintiendra un fork de Spine. Son dépôt et ses compilations validées restent à documenter. La compatibilité des plugins, modèles, bases de données et fichiers RRD est un objectif qui demande des preuves.
 

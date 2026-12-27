@@ -7,18 +7,18 @@ banner:
   content: "Kadupul jest w fazie pre-alpha. Sprawdź te procedury w odizolowanej instalacji testowej. Tłumaczenie robocze oczekujące na weryfikację przez osobę biegle znającą język."
 ---
 
-Sprawdzono 26 października 2026 r. względem wskazanej poniżej rewizji aplikacji. Ta podstawa służy planowaniu na lata 2026–2027; nie stanowi zobowiązania do wydania ani wsparcia.
-[`d579c33c6`](https://github.com/kadupulhq/kadupul/tree/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf).
+Sprawdzono 26 grudnia 2026 r. względem wskazanej poniżej rewizji aplikacji. Ta podstawa służy planowaniu na lata 2026–2027; nie stanowi zobowiązania do wydania ani wsparcia.
+[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
 
 ## Środowisko uruchomieniowe
 
-`main` wymaga PHP 8.4 lub nowszego i łączy Symfony 7.4 ze starszymi punktami wejścia. Linia `lts/1.2` ma odrębne wymagania. Zainstaluj MySQL lub MariaDB, RRDtool oraz kolektor PHP albo zgodną kompilację Spine. Przy budowaniu ze źródeł używaj wersji z `mise.toml` przez `mise exec`; instaluj zależności zapisane w pliku blokady bez ich aktualizowania.
+`main` wymaga PHP 8.4.1 lub nowszego i łączy Symfony 7.4 ze starszymi punktami wejścia. Linia `lts/1.2` ma odrębne wymagania. Zainstaluj MySQL lub MariaDB, RRDtool oraz kolektor PHP albo zgodną kompilację Spine. Przy budowaniu ze źródeł używaj wersji z `mise.toml` przez `mise exec`; instaluj zależności zapisane w pliku blokady bez ich aktualizowania.
 
 ## PHP
 
 Manifest wymaga oprócz PHP następujących rozszerzeń:
 
-`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sqlite3`, `xml`.
+`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sodium`, `sqlite3`, `xml`.
 
 Instalator osobno sprawdza między innymi `ctype`, `date`, `filter`, `hash`, `pcre`, `session`, `simplexml`, `spl`, `standard` i `zlib`. W systemie Unix sprawdza `posix` i `pcntl` dla CLI; w Windows `com_dotnet`. Przejście instalatora nie dowodzi spełnienia wymagań Composera. Sprawdź osobno PHP w CLI i na serwerze WWW. Ustaw `date.timezone`; instalator zaleca `memory_limit=400M` i `max_execution_time=60` lub wartości bez limitu. Opcjonalne `snmp` umożliwia zapytania wewnątrz procesu; `gettext` włącza katalogi tłumaczeń.
 
@@ -52,6 +52,6 @@ Uruchamiaj proces WWW i poller na dedykowanych kontach bez podwyższonych uprawn
 
 ## O wersji PHP
 
-Przy planowaniu na lata 2026–2027 PHP 8.4 otrzymuje aktywne wsparcie do 31 grudnia 2026 r. i poprawki bezpieczeństwa do 31 grudnia 2028 r. PHP 8.5 otrzymuje aktywne wsparcie do 31 grudnia 2027 r. i poprawki bezpieczeństwa do 31 grudnia 2029 r. To terminy projektu PHP, nie macierz zgodności Kadupul. Przetestuj nowe środowiska z zablokowanymi zależnościami przed wdrożeniem. Niższe minimum PHP samego Symfony nie obniża minimum 8.4 dla Kadupul. Przed wdrożeniem ponownie sprawdź oficjalne harmonogramy i docelową rewizję.
+Przy planowaniu na lata 2026–2027 PHP 8.4 otrzymuje aktywne wsparcie do 31 grudnia 2026 r. i poprawki bezpieczeństwa do 31 grudnia 2028 r. PHP 8.5 otrzymuje aktywne wsparcie do 31 grudnia 2027 r. i poprawki bezpieczeństwa do 31 grudnia 2029 r. To terminy projektu PHP, nie macierz zgodności Kadupul. Przetestuj nowe środowiska z zablokowanymi zależnościami przed wdrożeniem. Niższe minimum PHP samego Symfony nie obniża minimum 8.4.1 dla Kadupul. Przed wdrożeniem ponownie sprawdź oficjalne harmonogramy i docelową rewizję.
 
-[Strojenie bazy danych](/pl/guides/tune-database-performance/) · [Integracja RRDtool](/pl/reference/rrdtool-integration/) · [SNMP](/pl/reference/snmp/) · [Układ plików](/pl/reference/file-layout/) · [Instalacja](/pl/start/install/) · [Wymagania aktualizacji pamięci masowej](https://github.com/kadupulhq/kadupul/blob/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf/docs/testing/spikekill-safety.md) · [Wspierane wersje PHP](https://www.php.net/supported-versions.php)
+[Strojenie bazy danych](/pl/guides/tune-database-performance/) · [Integracja RRDtool](/pl/reference/rrdtool-integration/) · [SNMP](/pl/reference/snmp/) · [Układ plików](/pl/reference/file-layout/) · [Instalacja](/pl/start/install/) · [Wymagania aktualizacji pamięci masowej](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Wspierane wersje PHP](https://www.php.net/supported-versions.php)

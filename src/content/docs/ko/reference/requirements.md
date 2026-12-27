@@ -7,18 +7,18 @@ banner:
   content: "Kadupul은 프리알파 단계입니다. 격리된 테스트 설치에서 절차를 검증하세요. 이 번역은 초안이며 해당 언어에 능숙한 검토자의 검토가 필요합니다."
 ---
 
-2026년 10월 26일 아래 애플리케이션 리비전을 기준으로 확인했습니다. 2026–2027년 계획을 위한 기준이며 릴리스 또는 지원 약속이 아닙니다.
-[`d579c33c6`](https://github.com/kadupulhq/kadupul/tree/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf).
+2026년 12월 26일 아래 애플리케이션 리비전을 기준으로 확인했습니다. 2026–2027년 계획을 위한 기준이며 릴리스 또는 지원 약속이 아닙니다.
+[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
 
 ## 실행 환경
 
-`main`은 PHP 8.4 이상을 요구하며 Symfony 7.4와 기존 진입점을 함께 사용합니다. `lts/1.2` 계열의 요구 사항은 별도입니다. MySQL 또는 MariaDB, RRDtool, PHP 수집기 또는 호환되는 Spine 빌드를 설치하세요. 소스 빌드에서는 `mise exec`를 통해 `mise.toml`의 버전을 사용하고, 종속성을 업데이트하지 말고 잠금 파일에 지정된 버전으로 설치하세요.
+`main`은 PHP 8.4.1 이상을 요구하며 Symfony 7.4와 기존 진입점을 함께 사용합니다. `lts/1.2` 계열의 요구 사항은 별도입니다. MySQL 또는 MariaDB, RRDtool, PHP 수집기 또는 호환되는 Spine 빌드를 설치하세요. 소스 빌드에서는 `mise exec`를 통해 `mise.toml`의 버전을 사용하고, 종속성을 업데이트하지 말고 잠금 파일에 지정된 버전으로 설치하세요.
 
 ## PHP
 
 매니페스트는 PHP 외에 다음 확장을 요구합니다.
 
-`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sqlite3`, `xml`.
+`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sodium`, `sqlite3`, `xml`.
 
 설치 프로그램은 `ctype`, `date`, `filter`, `hash`, `pcre`, `session`, `simplexml`, `spl`, `standard`, `zlib` 등을 별도로 확인합니다. Unix에서는 `posix`와 CLI용 `pcntl`을, Windows에서는 `com_dotnet`을 확인합니다. 설치 프로그램을 통과해도 Composer 요구 사항 충족이 입증되지는 않습니다. CLI PHP와 웹 PHP를 각각 확인하세요. `date.timezone`을 설정하세요. 설치 프로그램은 `memory_limit=400M`과 `max_execution_time=60` 또는 무제한 값을 권장합니다. 선택적 `snmp` 확장은 프로세스 내부 질의를, `gettext`는 번역 카탈로그를 활성화합니다.
 
@@ -52,6 +52,6 @@ cron, 작업 스케줄러, 제공되는 수집기 데몬 서비스 중 하나만
 
 ## PHP 버전에 관하여
 
-2026–2027년 계획에서 PHP 8.4는 2026년 12월 31일까지 활성 지원을, 2028년 12월 31일까지 보안 수정을 받습니다. PHP 8.5는 각각 2027년 12월 31일과 2029년 12월 31일까지입니다. 이는 PHP 프로젝트의 일정이며 Kadupul 호환성 표가 아닙니다. 새 실행 환경을 도입하기 전에 잠긴 종속성으로 테스트하세요. Symfony 자체의 낮은 PHP 최소 요구 사항이 Kadupul의 최소 버전 8.4를 낮추지는 않습니다. 배포 전에 공식 일정과 대상 리비전을 다시 확인하세요.
+2026–2027년 계획에서 PHP 8.4는 2026년 12월 31일까지 활성 지원을, 2028년 12월 31일까지 보안 수정을 받습니다. PHP 8.5는 각각 2027년 12월 31일과 2029년 12월 31일까지입니다. 이는 PHP 프로젝트의 일정이며 Kadupul 호환성 표가 아닙니다. 새 실행 환경을 도입하기 전에 잠긴 종속성으로 테스트하세요. Symfony 자체의 낮은 PHP 최소 요구 사항이 Kadupul의 최소 버전 8.4.1를 낮추지는 않습니다. 배포 전에 공식 일정과 대상 리비전을 다시 확인하세요.
 
-[데이터베이스 튜닝](/ko/guides/tune-database-performance/) · [RRDtool 통합](/ko/reference/rrdtool-integration/) · [SNMP](/ko/reference/snmp/) · [파일 구조](/ko/reference/file-layout/) · [설치](/ko/start/install/) · [저장소 업그레이드 사전 요구 사항](https://github.com/kadupulhq/kadupul/blob/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf/docs/testing/spikekill-safety.md) · [지원되는 PHP 버전](https://www.php.net/supported-versions.php)
+[데이터베이스 튜닝](/ko/guides/tune-database-performance/) · [RRDtool 통합](/ko/reference/rrdtool-integration/) · [SNMP](/ko/reference/snmp/) · [파일 구조](/ko/reference/file-layout/) · [설치](/ko/start/install/) · [저장소 업그레이드 사전 요구 사항](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [지원되는 PHP 버전](https://www.php.net/supported-versions.php)

@@ -42,7 +42,7 @@ RRD 文件的存储布局在创建时选定。近期测量值可以比早期合�
 
 ## Main 与 Symfony 迁移
 
-应用程序的 `main` 分支要求 PHP 8.4 或更高版本，并将 Symfony 7.4 服务与旧版 Web、轮询器和 CLI 入口结合使用。`lts/1.2` 维护分支有单独的要求。已迁移路由与旧版路由并存；存在 Symfony 服务并不能证明旧工作流已停用。源码检出需要锁定的 PHP 依赖项和生成的浏览器资源。请使用应用程序 `mise.toml` 中指定的运行环境。
+应用程序的 `main` 分支要求 PHP 8.4.1 或更高版本，并将 Symfony 7.4 服务与旧版 Web、轮询器和 CLI 入口结合使用。`lts/1.2` 维护分支有单独的要求。已迁移路由与旧版路由并存；存在 Symfony 服务并不能证明旧工作流已停用。源码检出需要锁定的 PHP 依赖项和生成的浏览器资源。请使用应用程序 `mise.toml` 中指定的运行环境。
 
 [迁移指南](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 

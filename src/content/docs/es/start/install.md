@@ -21,7 +21,7 @@ Kadupul es una aplicación PHP que almacena su configuración en MySQL o MariaDB
 
 | Componente | Por qué se necesita |
 |---|---|
-| PHP 8.4 o posterior, en una versión con soporte de seguridad | Ejecuta la interfaz web y el sondeador |
+| PHP 8.4.1 o posterior, en una versión con soporte de seguridad | Ejecuta la interfaz web y el sondeador |
 | MySQL o MariaDB | Almacena dispositivos, plantillas, usuarios y la caché del sondeador |
 | RRDtool | Crea y actualiza los archivos round-robin, y genera gráficos |
 | net-snmp | Proporciona las herramientas de cliente y las bibliotecas utilizadas para consultar dispositivos |
@@ -204,7 +204,7 @@ Estos son los fallos que una primera instalación experimenta en la práctica.
 | La instalación finaliza, pero nunca llegan datos | El sondeador nunca se programó | Ejecutar `poller.php --force --debug` manualmente |
 | Datos durante unos ciclos, luego nada | El sondeador se ejecuta con el usuario incorrecto, dejando ficheros que el usuario web no puede actualizar | Propietario de los ficheros en el directorio RRD |
 | Gráficos llenos de pequeños huecos | El intervalo programado y el intervalo configurado no coinciden | La crontab, frente al intervalo configurado |
-| Composer rechaza la instalación | PHP es anterior a 8.4 o falta una extensión requerida por el manifiesto | `php -v`, `php -m` y la salida de error de Composer |
+| Composer rechaza la instalación | PHP es anterior a 8.4.1 o falta una extensión requerida por el manifiesto | `php -v`, `php -m` y la salida de error de Composer |
 | El sondeador no puede ejecutar más de un proceso | Falta `pcntl` o `posix` | `php -m` |
 
 [Registro](/es/reference/logging/) describe dónde registra cada componente. [Solucionar problemas de datos faltantes](/es/guides/troubleshoot-missing-data/) aborda el caso en que la instalación funciona correctamente pero un dispositivo no.

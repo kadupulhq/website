@@ -11,7 +11,7 @@ Kadupul is een onafhankelijke Cacti-fork met eigen beslissingen over ontwikkelin
 
 ## Ontwikkelprioriteiten
 
-Applicatietak `main` vereist PHP 8.4+ en combineert Symfony 7.4-services met bestaande web-, poller- en CLI-paden. Onderhoudslijn `lts/1.2` heeft eigen vereisten. De migratie moet grenzen van gebruiksscenario’s, autorisatie, foutafhandeling en verificatie expliciet maken met behoud van vereiste verzamel- en grafiekcontracten. Een moderne service of geslaagde testsuite bewijst niet dat een heel proces is gemigreerd. Zie de architectuur.
+Applicatietak `main` vereist PHP 8.4.1+ en combineert Symfony 7.4-services met bestaande web-, poller- en CLI-paden. Onderhoudslijn `lts/1.2` heeft eigen vereisten. De migratie moet grenzen van gebruiksscenario’s, autorisatie, foutafhandeling en verificatie expliciet maken met behoud van vereiste verzamel- en grafiekcontracten. Een moderne service of geslaagde testsuite bewijst niet dat een heel proces is gemigreerd. Zie de architectuur.
 
 ## Compatibiliteit en migratie
 

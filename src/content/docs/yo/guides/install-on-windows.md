@@ -7,7 +7,7 @@ banner:
 
 ## Yan àyíká ìṣiṣẹ́
 
-`main` tó wà nísinsìnyí nílò PHP 8.4+, `pcntl` àti `posix`; PHP Windows abinibi kò lè pé àwọn ohun Unix wọ̀nyí. Má ṣe fo àyẹ̀wò pẹpẹ Composer. Lo Linux VM tàbí dán WSL 2 wò lórí ẹ̀dà Windows tí Microsoft ń tì lẹ́yìn. Àgbékalẹ̀ Linux tí Windows gbàlejò ni wọ̀nyí, kì í ṣe IIS abinibi tí a ti ṣàyẹ̀wò. Wo ààlà PHP.
+`main` tó wà nísinsìnyí nílò PHP 8.4.1+, `pcntl` àti `posix`; PHP Windows abinibi kò lè pé àwọn ohun Unix wọ̀nyí. Má ṣe fo àyẹ̀wò pẹpẹ Composer. Lo Linux VM tàbí dán WSL 2 wò lórí ẹ̀dà Windows tí Microsoft ń tì lẹ́yìn. Àgbékalẹ̀ Linux tí Windows gbàlejò ni wọ̀nyí, kì í ṣe IIS abinibi tí a ti ṣàyẹ̀wò. Wo ààlà PHP.
 
 ## Pèsè Linux kí o sì fi sílẹ̀
 

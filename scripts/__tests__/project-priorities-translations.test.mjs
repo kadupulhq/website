@@ -31,7 +31,7 @@ for (const [slug, count] of [['why-this-fork', 2], ['compatibility-with-cacti', 
 				assert.notEqual(translatedSections[i].trim(), original.trim());
 			}
 			if (slug === 'why-this-fork') {
-				for (const value of ['8.4+', '7.4']) assert.ok(translatedSections[0].includes(value));
+				for (const value of ['8.4.1+', '7.4']) assert.ok(translatedSections[0].includes(value));
 			}
 			assert.ok(translation.includes('The Cacti Group'));
 			const links = (text) => [...text.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1].replace(`/${locale}/`, '/')).sort();

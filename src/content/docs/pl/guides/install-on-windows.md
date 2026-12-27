@@ -7,7 +7,7 @@ banner:
 
 ## Wybierz środowisko wykonania
 
-Obecny `main` wymaga PHP 8.4+, `pcntl` i `posix`; natywny PHP Windows nie spełnia tych wymagań uniksowych. Nie omijaj kontroli platformy Composera. Użyj maszyny wirtualnej Linux lub oceń WSL 2 na wersji Windows wspieranej przez Microsoft. To instalacje Linux na hoście Windows, nie zweryfikowane natywne wdrożenia IIS. Zobacz ograniczenia PHP.
+Obecny `main` wymaga PHP 8.4.1+, `pcntl` i `posix`; natywny PHP Windows nie spełnia tych wymagań uniksowych. Nie omijaj kontroli platformy Composera. Użyj maszyny wirtualnej Linux lub oceń WSL 2 na wersji Windows wspieranej przez Microsoft. To instalacje Linux na hoście Windows, nie zweryfikowane natywne wdrożenia IIS. Zobacz ograniczenia PHP.
 
 ## Przygotuj Linux i zainstaluj
 

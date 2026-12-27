@@ -21,7 +21,7 @@ O Kadupul é uma aplicação PHP que armazena sua configuração no MySQL ou Mar
 
 | Componente | Por que é necessário |
 |---|---|
-| PHP 8.4 ou mais recente, em um release com suporte de segurança | Executa a interface web e o poller |
+| PHP 8.4.1 ou mais recente, em um release com suporte de segurança | Executa a interface web e o poller |
 | MySQL ou MariaDB | Armazena dispositivos, templates, usuários e o cache do poller |
 | RRDtool | Cria e atualiza os arquivos round-robin e gera gráficos |
 | net-snmp | Fornece ferramentas de cliente e bibliotecas usadas para consultar dispositivos |
@@ -204,7 +204,7 @@ Estas são as falhas que uma primeira instalação realmente costuma enfrentar.
 | A instalação é concluída, mas nenhum dado chega | O poller nunca foi agendado | Execute `poller.php --force --debug` manualmente |
 | Há dados por alguns ciclos e depois nada | O poller está sendo executado como o usuário incorreto, deixando arquivos que o usuário web não pode atualizar | Proprietário dos arquivos no diretório RRD |
 | Gráficos cheios de pequenas lacunas | O intervalo agendado e o intervalo configurado discordam | A crontab, comparada ao intervalo configurado |
-| O Composer recusa a instalação | O PHP está abaixo da versão 8.4 ou falta uma extensão exigida pelo manifesto | `php -v`, `php -m` e a saída de erro do Composer |
+| O Composer recusa a instalação | O PHP está abaixo da versão 8.4.1 ou falta uma extensão exigida pelo manifesto | `php -v`, `php -m` e a saída de erro do Composer |
 | O poller não consegue executar mais de um processo | Falta `pcntl` ou `posix` | `php -m` |
 
 O documento de [Logs](/pt-br/reference/logging/) aborda onde cada evento é registrado. O guia [Solucionar problemas de dados ausentes](/pt-br/guides/troubleshoot-missing-data/) cobre o caso em que a instalação está normal, mas um dispositivo específico não.

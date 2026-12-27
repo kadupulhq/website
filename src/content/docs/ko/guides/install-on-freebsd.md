@@ -7,7 +7,7 @@ banner:
 
 ## 호스트 선택 및 준비
 
-FreeBSD 지원 릴리스 표의 버전을 사용하고 2027년까지 업그레이드를 계획하세요. OS 지원은 Kadupul 호환성의 증거가 아닙니다. Packages and Ports 안내에 따라 PHP 8.4+, MySQL 또는 MariaDB, RRDtool, Net-SNMP 및 웹 서버를 설치하세요. `php84-extensions` 기본값은 전체 확장 목록이 아닙니다. 종속성 설치 전에 CLI용 `pcntl` 등 부족한 모듈을 설치하세요.
+FreeBSD 지원 릴리스 표의 버전을 사용하고 2027년까지 업그레이드를 계획하세요. OS 지원은 Kadupul 호환성의 증거가 아닙니다. Packages and Ports 안내에 따라 PHP 8.4.1+, MySQL 또는 MariaDB, RRDtool, Net-SNMP 및 웹 서버를 설치하세요. `php84-extensions` 기본값은 전체 확장 목록이 아닙니다. 종속성 설치 전에 CLI용 `pcntl` 등 부족한 모듈을 설치하세요.
 
 ## 실행 환경 확인 및 서비스 설정
 

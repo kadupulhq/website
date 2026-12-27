@@ -7,7 +7,7 @@ banner:
 
 ## Yan kí o sì pèsè host
 
-Lo ẹ̀dà tó wà nínú tábìlì FreeBSD tí a ń tì lẹ́yìn, kí o sì pète ìmúdójúìwọ̀n títí di 2027. Àtìlẹ́yìn OS kò jẹ́rìí ìbámu Kadupul. Fi PHP 8.4+, MySQL tàbí MariaDB, RRDtool, Net-SNMP àti sáfà wẹ́ẹ̀bù sílẹ̀ nípasẹ̀ ìwé Packages and Ports. Àiyípadà `php84-extensions` kì í ṣe gbogbo àkójọ àfikún; fi modulu tó sọnù, pẹ̀lú `pcntl` fún CLI, sílẹ̀ kí àwọn ìgbẹ́kẹ̀lé tó bẹ̀rẹ̀.
+Lo ẹ̀dà tó wà nínú tábìlì FreeBSD tí a ń tì lẹ́yìn, kí o sì pète ìmúdójúìwọ̀n títí di 2027. Àtìlẹ́yìn OS kò jẹ́rìí ìbámu Kadupul. Fi PHP 8.4.1+, MySQL tàbí MariaDB, RRDtool, Net-SNMP àti sáfà wẹ́ẹ̀bù sílẹ̀ nípasẹ̀ ìwé Packages and Ports. Àiyípadà `php84-extensions` kì í ṣe gbogbo àkójọ àfikún; fi modulu tó sọnù, pẹ̀lú `pcntl` fún CLI, sílẹ̀ kí àwọn ìgbẹ́kẹ̀lé tó bẹ̀rẹ̀.
 
 ## Ṣàyẹ̀wò àyíká kí o sì ṣètò iṣẹ́
 

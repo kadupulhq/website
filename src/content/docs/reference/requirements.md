@@ -7,13 +7,13 @@ banner:
   content: Kadupul is pre-alpha. Validate these procedures in an isolated test installation.
 ---
 
-Checked on 26 October 2026 against application revision
-[`d579c33c6`](https://github.com/kadupulhq/kadupul/tree/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf).
+Checked on 26 December 2026 against application revision
+[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
 Use this baseline for 2026–2027 planning; it is not a release or support commitment.
 
 ## Runtime
 
-`main` requires PHP 8.4 or newer and combines Symfony 7.4 with legacy entry points.
+`main` requires PHP 8.4.1 or newer and combines Symfony 7.4 with legacy entry points.
 The `lts/1.2` line has separate requirements. Install MySQL or MariaDB, RRDtool,
 and a PHP collector or compatible Spine build. Source builds use the versions in
 `mise.toml` through `mise exec`; install locked dependencies rather than updating them.
@@ -23,7 +23,7 @@ and a PHP collector or compatible Spine build. Source builds use the versions in
 The manifest requires these extensions in addition to PHP:
 
 `PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`,
-`mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sqlite3`, `xml`.
+`mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sodium`, `sqlite3`, `xml`.
 
 The installer separately checks `ctype`, `date`, `filter`, `hash`, `pcre`,
 `session`, `simplexml`, `spl`, `standard` and `zlib`, among others. On Unix it
@@ -87,7 +87,7 @@ Separate Unix web/poller accounts require explicit numeric
 `rrd_maintenance_trusted_gids` in `include/config.php`. Every listed group member
 must be trusted. Normal permissions still apply; world-writable storage is rejected.
 Use identical trust settings across writers and check both accounts before upgrading.
-See [storage upgrade prerequisites](https://github.com/kadupulhq/kadupul/blob/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf/docs/testing/spikekill-safety.md).
+See [storage upgrade prerequisites](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md).
 
 ## Privilege
 
@@ -105,5 +105,5 @@ and security fixes through 31 December 2028. PHP 8.5 receives active support
 through 31 December 2027 and security fixes through 31 December 2029.
 These are [PHP upstream dates](https://www.php.net/supported-versions.php),
 not a Kadupul compatibility matrix. Test newer runtimes with locked dependencies
-before adoption. Symfony's own lower PHP minimum does not lower Kadupul's 8.4 floor.
+before adoption. Symfony's own lower PHP minimum does not lower Kadupul's 8.4.1 floor.
 Recheck upstream schedules and the target revision before deployment.

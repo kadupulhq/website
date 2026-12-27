@@ -42,7 +42,7 @@ Tsarin da yake aiki yana haɗa manhajar yanar gizo ta PHP, MySQL ko MariaDB, aji
 
 ## Main da ƙaura zuwa Symfony
 
-Reshen manhaja `main` yana buƙatar PHP 8.4 ko sabuwa kuma yana haɗa sabis na Symfony 7.4 da tsofaffin wuraren shigar yanar gizo, poller da CLI. Layin kulawa `lts/1.2` yana da bukatu daban. Hanyoyin da aka ƙaura suna tare da tsofaffi; kasancewar sabis na Symfony ba ya tabbatar da cire tsohon tsarin aiki. Kwafin lambar tushe yana buƙatar abubuwan dogaro na PHP da aka kulle da albarkatun burauza da aka samar. Yi amfani da yanayin aiki na `mise.toml` na manhajar.
+Reshen manhaja `main` yana buƙatar PHP 8.4.1 ko sabuwa kuma yana haɗa sabis na Symfony 7.4 da tsofaffin wuraren shigar yanar gizo, poller da CLI. Layin kulawa `lts/1.2` yana da bukatu daban. Hanyoyin da aka ƙaura suna tare da tsofaffi; kasancewar sabis na Symfony ba ya tabbatar da cire tsohon tsarin aiki. Kwafin lambar tushe yana buƙatar abubuwan dogaro na PHP da aka kulle da albarkatun burauza da aka samar. Yi amfani da yanayin aiki na `mise.toml` na manhajar.
 
 [Jagorar ƙaura](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 

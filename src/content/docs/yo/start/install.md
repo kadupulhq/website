@@ -21,7 +21,7 @@ Kadupul jẹ́ ètò PHP kan tí ó ń tọ́jú ètò ìṣètò rẹ̀ sínú 
 
 | Ohun èlò | Ìdí tí a fi nílò rẹ̀ |
 |---|---|
-| PHP 8.4 tàbí tuntun sí i, lórí ẹ̀dà tí ó ní àtìlẹ́yìn ààbò | Ń ṣiṣẹ́ ojúlé wẹ́ẹ̀bù àti poller |
+| PHP 8.4.1 tàbí tuntun sí i, lórí ẹ̀dà tí ó ní àtìlẹ́yìn ààbò | Ń ṣiṣẹ́ ojúlé wẹ́ẹ̀bù àti poller |
 | MySQL tàbí MariaDB | Ń tọ́jú àwọn ẹ̀rọ, àwòṣe, àwọn olùlo, àti cache ti poller |
 | RRDtool | Ń ṣẹ̀dá àti láti sọ àkójọ round-robin di tuntun, ó sì ń yà àwòrán ìṣirò |
 | net-snmp | Ń pèsè àwọn irinṣẹ́ oníbàárà àti àkójọ ìwé tí a lò láti ṣe ìbéèrè sí àwọn ẹ̀rọ |
@@ -204,7 +204,7 @@ php -q /path/to/kadupul/poller.php --force --debug
 | Fífisílẹ̀ parí, kò sí détà tí ó dé rí | A kò ṣètò àkókò fún poller rí | Ṣiṣẹ́ `poller.php --force --debug` pẹ̀lú ọwọ́ |
 | Détà dé fún àwọn ìyípo díẹ̀, lẹ́yìn náà kò sí nǹkankan mọ́ | Poller ń ṣiṣẹ́ bí olùlo tí kò tọ́, ó sì ń fi àwọn fáìlì tí olùlo wẹ́ẹ̀bù kò lè túnṣe sílẹ̀ | Olùni àwọn fáìlì nínú àpò RRD |
 | Àwọn àwòrán ìṣirò kún fún àwọn àlàfo kéékèèké | Àkókò tí a ṣètò àti àkókò tí a tò kò bára mu | Crontab, lòdì sí àárín àkókò tí a ṣètò |
-| Composer kọ fífisílẹ̀ | PHP wà lábẹ́ 8.4 tàbí àfikún tí ìwé àkójọ béèrè fún kò sí | `php -v`, `php -m`, àti àbájáde àṣìṣe Composer |
+| Composer kọ fífisílẹ̀ | PHP wà lábẹ́ 8.4.1 tàbí àfikún tí ìwé àkójọ béèrè fún kò sí | `php -v`, `php -m`, àti àbájáde àṣìṣe Composer |
 | Poller kò lè ṣiṣẹ́ ju ìlànà kan lọ | `pcntl` tàbí `posix` kò sí | `php -m` |
 
 Ojú-ewé [Àkọsílẹ̀ iṣẹ́](/yo/reference/logging/) ṣàlàyé ibi tí ọ̀kọ̀ọ̀kan ń gbé ara rẹ̀ pamọ́ sí. Ojú-ewé [Wíwá ìdí tí détà fi dínkù](/yo/guides/troubleshoot-missing-data/) dá lórí ipò tí fífisílẹ̀ dára ṣùgbọ́n tí ẹ̀rọ kan kò dára.

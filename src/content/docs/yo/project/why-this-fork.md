@@ -11,7 +11,7 @@ Kadupul jẹ́ ẹ̀ka Cacti olómìnira tí ó ní ìpinnu tirẹ̀ nípa ìdà
 
 ## Àfojúsùn ìdàgbàsókè
 
-Ẹ̀ka ètò `main` nílò PHP 8.4+, ó sì darapọ̀ iṣẹ́ Symfony 7.4 mọ́ ọ̀nà wẹ́ẹ̀bù, poller àti CLI àtijọ́. Ẹ̀ka ìtọ́jú `lts/1.2` ní àwọn ohun tí ó nílò lọ́tọ̀. Ìṣípò ń fẹ́ mú ààlà ọ̀ràn ìlò, àṣẹ, ìṣàkóso ìkùnà àti àyẹ̀wò hàn kedere, nígbà tí ó pa àdéhùn kíkó dátà àti àwòrán tí a nílò mọ́. Iṣẹ́ tuntun tàbí ìdánwò tí ó ṣàṣeyọrí kò jẹ́rìí pé a ti ṣípò gbogbo ìṣàn iṣẹ́. Wo ìṣètò.
+Ẹ̀ka ètò `main` nílò PHP 8.4.1+, ó sì darapọ̀ iṣẹ́ Symfony 7.4 mọ́ ọ̀nà wẹ́ẹ̀bù, poller àti CLI àtijọ́. Ẹ̀ka ìtọ́jú `lts/1.2` ní àwọn ohun tí ó nílò lọ́tọ̀. Ìṣípò ń fẹ́ mú ààlà ọ̀ràn ìlò, àṣẹ, ìṣàkóso ìkùnà àti àyẹ̀wò hàn kedere, nígbà tí ó pa àdéhùn kíkó dátà àti àwòrán tí a nílò mọ́. Iṣẹ́ tuntun tàbí ìdánwò tí ó ṣàṣeyọrí kò jẹ́rìí pé a ti ṣípò gbogbo ìṣàn iṣẹ́. Wo ìṣètò.
 
 ## Ìbámu àti ìṣípò
 

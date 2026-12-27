@@ -7,14 +7,15 @@ sidebar:
   order: 6
 ---
 
-Kadupul inherits the Cacti 1.2.x schema: 116 tables in `cacti.sql`. Most of them
-are leaf tables for one feature. This page covers the ones you need to read or
-join against, grouped by what they belong to.
+The [initial schema](https://github.com/kadupulhq/kadupul/blob/main/cacti.sql)
+on `main` defines 129 tables. This reference groups the tables you are most
+likely to query. Check the installed schema before writing a report against a
+different revision.
 
-Everything is InnoDB with `ROW_FORMAT=Dynamic` except seven `MEMORY` tables:
-`automation_ips`, `automation_processes`, `data_source_stats_hourly_cache`,
-`data_source_stats_hourly_last`, `poller_output_boost_local_data_ids`,
-`poller_output_boost_processes` and `processes`. Their contents do not survive a database restart.
+Six tables use `MEMORY` and lose their rows on a database restart.
+They are `automation_ips`, `automation_processes`, `data_source_stats_hourly_cache`,
+`data_source_stats_hourly_last`, `poller_output_boost_processes` and `processes`.
+The Boost work queue `poller_output_boost_local_data_ids` uses InnoDB.
 
 ## Three conventions that run through the schema
 
@@ -123,8 +124,17 @@ trail behind a device showing as down.
 | `poller_resource_cache` | Files replicated out to remote collectors, with their md5sum and contents. |
 | `processes` | Registered background processes so an administrator can see what is running. `MEMORY`. |
 | `poller_output_boost` | Values held back by boost until the next RRD write window. |
-| `poller_output_boost_local_data_ids` | Work queue of data sources a boost child has claimed. `MEMORY`. |
+| `poller_output_boost_local_data_ids` | Work queue of data sources a Boost child has claimed. `InnoDB`. |
 | `poller_output_boost_processes` | Boost child process registry. `MEMORY`. |
+
+## Alerting and metric bindings
+
+| Table | Purpose |
+|---|---|
+| `alert_rule` and `alert_rule_state` | Alert definitions and evaluation state. |
+| `alert_baseline_sample` | Measurements for baseline comparisons. |
+| `alert_incident` and `alert_notification` | Incident history and notification records. |
+| `kadupul_metric_binding` and `kadupul_writer_ownership` | Bindings between monitored metrics and storage fields, and the writers responsible for those fields. |
 
 ## Presets
 

@@ -7,18 +7,18 @@ banner:
   content: "Kadupul iko katika hatua ya kabla ya alfa. Thibitisha taratibu hizi kwenye usakinishaji wa majaribio uliotengwa. Hii ni rasimu ya tafsiri inayosubiri ukaguzi wa mtu mwenye ufasaha wa lugha."
 ---
 
-Imekaguliwa tarehe 26 Oktoba 2026 kwa kulinganisha na marekebisho ya programu yaliyounganishwa hapa chini. Msingi huu ni wa mipango ya 2026–2027; si ahadi ya toleo au usaidizi.
-[`d579c33c6`](https://github.com/kadupulhq/kadupul/tree/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf).
+Imekaguliwa tarehe 26 Desemba 2026 kwa kulinganisha na marekebisho ya programu yaliyounganishwa hapa chini. Msingi huu ni wa mipango ya 2026–2027; si ahadi ya toleo au usaidizi.
+[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
 
 ## Mazingira ya uendeshaji
 
-`main` inahitaji PHP 8.4 au mpya zaidi na inachanganya Symfony 7.4 na sehemu za kuingilia za mfumo wa awali. Tawi la `lts/1.2` lina mahitaji tofauti. Sakinisha MySQL au MariaDB, RRDtool, na kikusanyaji cha PHP au toleo lililojengwa la Spine linalooana. Unapojenga kutoka msimbo chanzo, tumia matoleo ya `mise.toml` kupitia `mise exec`; sakinisha vitegemezi vilivyofungwa bila kuviboresha.
+`main` inahitaji PHP 8.4.1 au mpya zaidi na inachanganya Symfony 7.4 na sehemu za kuingilia za mfumo wa awali. Tawi la `lts/1.2` lina mahitaji tofauti. Sakinisha MySQL au MariaDB, RRDtool, na kikusanyaji cha PHP au toleo lililojengwa la Spine linalooana. Unapojenga kutoka msimbo chanzo, tumia matoleo ya `mise.toml` kupitia `mise exec`; sakinisha vitegemezi vilivyofungwa bila kuviboresha.
 
 ## PHP
 
 Faili ya mahitaji inahitaji viendelezi hivi pamoja na PHP:
 
-`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sqlite3`, `xml`.
+`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sodium`, `sqlite3`, `xml`.
 
 Kisakinishaji hukagua kando, miongoni mwa vingine, `ctype`, `date`, `filter`, `hash`, `pcre`, `session`, `simplexml`, `spl`, `standard` na `zlib`. Kwenye Unix hukagua `posix` na `pcntl` ya CLI; kwenye Windows hukagua `com_dotnet`. Kupita kisakinishaji hakuthibitishi kutimizwa kwa mahitaji ya Composer. Kagua PHP ya CLI na ya wavuti kando. Weka `date.timezone`; kisakinishaji kinapendekeza `memory_limit=400M` na `max_execution_time=60`, au thamani zisizo na kikomo. Kiendelezi cha hiari `snmp` huwezesha hoja ndani ya mchakato; `gettext` huwezesha katalogi za tafsiri.
 
@@ -52,6 +52,6 @@ Endesha mchakato wa wavuti na poller kwa akaunti maalumu zisizo na haki za juu. 
 
 ## Kuhusu toleo la PHP
 
-Kwa mipango ya 2026–2027, PHP 8.4 hupokea usaidizi amilifu hadi 31 Desemba 2026 na marekebisho ya usalama hadi 31 Desemba 2028. PHP 8.5 hupokea usaidizi amilifu hadi 31 Desemba 2027 na marekebisho ya usalama hadi 31 Desemba 2029. Hizi ni tarehe za mradi wa PHP, si jedwali la uoanifu wa Kadupul. Jaribu mazingira mapya kwa vitegemezi vilivyofungwa kabla ya kuyatumia. Kiwango cha chini cha PHP cha Symfony hakipunguzi kiwango cha chini cha Kadupul cha 8.4. Kagua tena ratiba rasmi na marekebisho unayolenga kabla ya kuweka programu.
+Kwa mipango ya 2026–2027, PHP 8.4 hupokea usaidizi amilifu hadi 31 Desemba 2026 na marekebisho ya usalama hadi 31 Desemba 2028. PHP 8.5 hupokea usaidizi amilifu hadi 31 Desemba 2027 na marekebisho ya usalama hadi 31 Desemba 2029. Hizi ni tarehe za mradi wa PHP, si jedwali la uoanifu wa Kadupul. Jaribu mazingira mapya kwa vitegemezi vilivyofungwa kabla ya kuyatumia. Kiwango cha chini cha PHP cha Symfony hakipunguzi kiwango cha chini cha Kadupul cha 8.4.1. Kagua tena ratiba rasmi na marekebisho unayolenga kabla ya kuweka programu.
 
-[Uboreshaji wa hifadhidata](/sw/guides/tune-database-performance/) · [Muunganisho wa RRDtool](/sw/reference/rrdtool-integration/) · [SNMP](/sw/reference/snmp/) · [Mpangilio wa faili](/sw/reference/file-layout/) · [Usakinishaji](/sw/start/install/) · [Masharti ya kuboresha hifadhi](https://github.com/kadupulhq/kadupul/blob/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf/docs/testing/spikekill-safety.md) · [Matoleo ya PHP yenye usaidizi](https://www.php.net/supported-versions.php)
+[Uboreshaji wa hifadhidata](/sw/guides/tune-database-performance/) · [Muunganisho wa RRDtool](/sw/reference/rrdtool-integration/) · [SNMP](/sw/reference/snmp/) · [Mpangilio wa faili](/sw/reference/file-layout/) · [Usakinishaji](/sw/start/install/) · [Masharti ya kuboresha hifadhi](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Matoleo ya PHP yenye usaidizi](https://www.php.net/supported-versions.php)

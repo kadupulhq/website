@@ -7,18 +7,18 @@ banner:
   content: "Kadupul はプレアルファ段階です。隔離したテスト環境で手順を検証してください。この翻訳は草稿であり、言語に精通した方のレビューを待っています。"
 ---
 
-2026 年 10 月 26 日に、下記のアプリケーションリビジョンと照合しました。2026–2027 年の計画の基準であり、リリースやサポートの確約ではありません。
-[`d579c33c6`](https://github.com/kadupulhq/kadupul/tree/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf).
+2026 年 12 月 26 日に、下記のアプリケーションリビジョンと照合しました。2026–2027 年の計画の基準であり、リリースやサポートの確約ではありません。
+[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
 
 ## 実行環境
 
-`main` は PHP 8.4 以降を必要とし、Symfony 7.4 と従来のエントリーポイントを併用します。`lts/1.2` 系列の要件は別です。MySQL または MariaDB、RRDtool、および PHP コレクターまたは互換性のある Spine ビルドをインストールしてください。ソースからビルドする場合は、`mise exec` を通じて `mise.toml` のバージョンを使い、依存関係は更新せずロック済みのものをインストールしてください。
+`main` は PHP 8.4.1 以降を必要とし、Symfony 7.4 と従来のエントリーポイントを併用します。`lts/1.2` 系列の要件は別です。MySQL または MariaDB、RRDtool、および PHP コレクターまたは互換性のある Spine ビルドをインストールしてください。ソースからビルドする場合は、`mise exec` を通じて `mise.toml` のバージョンを使い、依存関係は更新せずロック済みのものをインストールしてください。
 
 ## PHP
 
 マニフェストは PHP に加えて以下の拡張機能を要求します。
 
-`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sqlite3`, `xml`.
+`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sodium`, `sqlite3`, `xml`.
 
 インストーラーは別途、`ctype`、`date`、`filter`、`hash`、`pcre`、`session`、`simplexml`、`spl`、`standard`、`zlib` などを確認します。Unix では `posix` と CLI の `pcntl`、Windows では `com_dotnet` を確認します。インストーラーを通過しても、Composer の要件を満たす証明にはなりません。CLI と Web の PHP を別々に確認してください。`date.timezone` を設定してください。インストーラーは `memory_limit=400M` と `max_execution_time=60`、または無制限の値を推奨します。任意の `snmp` 拡張はプロセス内クエリを、`gettext` は翻訳カタログを有効にします。
 
@@ -52,6 +52,6 @@ Web プロセスとポーラーは専用の非特権アカウントで実行し�
 
 ## PHP のバージョンについて
 
-2026–2027 年の計画では、PHP 8.4 のアクティブサポートは 2026 年 12 月 31 日まで、セキュリティ修正は 2028 年 12 月 31 日までです。PHP 8.5 はそれぞれ 2027 年 12 月 31 日、2029 年 12 月 31 日までです。これは PHP プロジェクトの日程であり、Kadupul の互換性一覧ではありません。新しい実行環境は採用前にロック済み依存関係でテストしてください。Symfony 自体の PHP 最低要件が低くても、Kadupul の最低バージョン 8.4 は変わりません。デプロイ前に上流の日程と対象リビジョンを再確認してください。
+2026–2027 年の計画では、PHP 8.4 のアクティブサポートは 2026 年 12 月 31 日まで、セキュリティ修正は 2028 年 12 月 31 日までです。PHP 8.5 はそれぞれ 2027 年 12 月 31 日、2029 年 12 月 31 日までです。これは PHP プロジェクトの日程であり、Kadupul の互換性一覧ではありません。新しい実行環境は採用前にロック済み依存関係でテストしてください。Symfony 自体の PHP 最低要件が低くても、Kadupul の最低バージョン 8.4.1 は変わりません。デプロイ前に上流の日程と対象リビジョンを再確認してください。
 
-[データベース調整](/ja/guides/tune-database-performance/) · [RRDtool 統合](/ja/reference/rrdtool-integration/) · [SNMP](/ja/reference/snmp/) · [ファイル配置](/ja/reference/file-layout/) · [インストール](/ja/start/install/) · [ストレージのアップグレード前提条件](https://github.com/kadupulhq/kadupul/blob/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf/docs/testing/spikekill-safety.md) · [サポート対象の PHP バージョン](https://www.php.net/supported-versions.php)
+[データベース調整](/ja/guides/tune-database-performance/) · [RRDtool 統合](/ja/reference/rrdtool-integration/) · [SNMP](/ja/reference/snmp/) · [ファイル配置](/ja/reference/file-layout/) · [インストール](/ja/start/install/) · [ストレージのアップグレード前提条件](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [サポート対象の PHP バージョン](https://www.php.net/supported-versions.php)

@@ -9,7 +9,7 @@ banner:
 
 Use a release listed in [FreeBSD's supported-release table](https://www.freebsd.org/security/)
 and plan its upgrades through 2027. OS support does not prove Kadupul compatibility.
-Install PHP 8.4+, MySQL or MariaDB, RRDtool, Net-SNMP and a web server using the
+Install PHP 8.4.1+, MySQL or MariaDB, RRDtool, Net-SNMP and a web server using the
 [Packages and Ports handbook](https://docs.freebsd.org/en/books/handbook/ports/).
 The `php84-extensions` defaults are not the full application extension list;
 install missing modules, including `pcntl` for CLI, before dependency installation.

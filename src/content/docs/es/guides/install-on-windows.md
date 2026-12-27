@@ -7,7 +7,7 @@ banner:
 
 ## Elegir el entorno de ejecución
 
-La rama `main` actual requiere PHP 8.4+, `pcntl` y `posix`; PHP nativo de Windows no puede satisfacer esos requisitos Unix. No omita las comprobaciones de plataforma de Composer. Use una máquina virtual Linux o evalúe WSL 2 en una versión de Windows compatible con Microsoft. Son instalaciones Linux alojadas en Windows, no despliegues IIS nativos validados. Consulte las limitaciones de PHP.
+La rama `main` actual requiere PHP 8.4.1+, `pcntl` y `posix`; PHP nativo de Windows no puede satisfacer esos requisitos Unix. No omita las comprobaciones de plataforma de Composer. Use una máquina virtual Linux o evalúe WSL 2 en una versión de Windows compatible con Microsoft. Son instalaciones Linux alojadas en Windows, no despliegues IIS nativos validados. Consulte las limitaciones de PHP.
 
 ## Preparar Linux e instalar
 

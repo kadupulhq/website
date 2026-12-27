@@ -42,7 +42,7 @@ Działająca instalacja łączy aplikację WWW w PHP, MySQL lub MariaDB, pamię�
 
 ## Main i migracja Symfony
 
-Gałąź aplikacji `main` wymaga PHP 8.4 lub nowszego i łączy usługi Symfony 7.4 ze starszymi punktami wejścia WWW, pollera i CLI. Linia utrzymaniowa `lts/1.2` ma osobne wymagania. Zmigrowane i starsze trasy współistnieją; usługa Symfony nie dowodzi wycofania starego przepływu. Kopie kodu źródłowego wymagają zablokowanych zależności PHP i wygenerowanych zasobów przeglądarki. Używaj środowisk z pliku `mise.toml` aplikacji.
+Gałąź aplikacji `main` wymaga PHP 8.4.1 lub nowszego i łączy usługi Symfony 7.4 ze starszymi punktami wejścia WWW, pollera i CLI. Linia utrzymaniowa `lts/1.2` ma osobne wymagania. Zmigrowane i starsze trasy współistnieją; usługa Symfony nie dowodzi wycofania starego przepływu. Kopie kodu źródłowego wymagają zablokowanych zależności PHP i wygenerowanych zasobów przeglądarki. Używaj środowisk z pliku `mise.toml` aplikacji.
 
 [Przewodnik migracji](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 

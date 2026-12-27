@@ -28,7 +28,7 @@ archivierte LTS-Linie. Vier Dinge müssen vorhanden sein, bevor das System läuf
 
 | Komponente | Warum sie benötigt wird |
 |---|---|
-| PHP 8.4 oder neuer, in einer mit Sicherheitsupdates unterstützten Version | Führt die Weboberfläche und den Poller aus |
+| PHP 8.4.1 oder neuer, in einer mit Sicherheitsupdates unterstützten Version | Führt die Weboberfläche und den Poller aus |
 | MySQL oder MariaDB | Speichert Geräte, Vorlagen, Benutzer und den Poller-Cache |
 | RRDtool | Erstellt und aktualisiert die Round-Robin-Archive und rendert Diagramme |
 | net-snmp | Stellt die Client-Werkzeuge und -Bibliotheken zum Abfragen von Geräten bereit |
@@ -305,7 +305,7 @@ Dies sind die Fehler, die bei einer Erstinstallation tatsächlich auftreten.
 | Installation abgeschlossen, es treffen nie Daten ein | Poller wurde nie eingeplant | `poller.php --force --debug` manuell ausführen |
 | Daten für einige Zyklen, dann nichts mehr | Poller läuft als falscher Benutzer und hinterlässt Dateien, die der Webbenutzer nicht aktualisieren kann | Eigentümer der Dateien im RRD-Verzeichnis |
 | Diagramme voller kleiner Lücken | Eingeplantes Intervall und konfiguriertes Intervall stimmen nicht überein | Die Crontab im Vergleich zum konfigurierten Intervall |
-| Composer verweigert die Installation | PHP liegt unter 8.4 oder eine im Manifest geforderte Erweiterung fehlt | `php -v`, `php -m` und die Fehlerausgabe von Composer |
+| Composer verweigert die Installation | PHP liegt unter 8.4.1 oder eine im Manifest geforderte Erweiterung fehlt | `php -v`, `php -m` und die Fehlerausgabe von Composer |
 | Poller kann nicht mehr als einen Prozess ausführen | `pcntl` oder `posix` fehlt | `php -m` |
 
 [Protokollierung](/de/reference/logging/) beschreibt, wo jeder Vorgang aufgezeichnet wird.

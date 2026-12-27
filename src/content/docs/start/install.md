@@ -30,7 +30,7 @@ line. Four things have to exist before it runs.
 
 | Component | Why it is needed |
 |---|---|
-| PHP 8.4 or newer, on a security-supported release | Runs the web interface and the poller |
+| PHP 8.4.1 or newer, on a security-supported release | Runs the web interface and the poller |
 | MySQL or MariaDB | Holds devices, templates, users, and the poller cache |
 | RRDtool | Creates and updates the round-robin archives, and renders graphs |
 | net-snmp | Provides the client tools and libraries used to query devices |
@@ -298,7 +298,7 @@ These are the failures a first install actually hits.
 | Install completes, no data ever arrives | Poller never scheduled | Run `poller.php --force --debug` by hand |
 | Data for a few cycles, then nothing | Poller running as the wrong user, leaving files the web user cannot update | Owner of the files in the RRD directory |
 | Graphs full of small gaps | Scheduled interval and configured interval disagree | The crontab, against the configured interval |
-| Composer refuses installation | PHP is below 8.4 or a manifest-required extension is missing | `php -v`, `php -m`, and Composer’s error output |
+| Composer refuses installation | PHP is below 8.4.1 or a manifest-required extension is missing | `php -v`, `php -m`, and Composer’s error output |
 | Poller cannot run more than one process | `pcntl` or `posix` missing | `php -m` |
 
 [Logging](/reference/logging/) covers where each records itself. [Troubleshoot

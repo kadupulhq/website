@@ -28,7 +28,7 @@ o la linea LTS archiviata. Quattro componenti devono essere presenti prima dell'
 
 | Componente | Perché è necessario |
 |---|---|
-| PHP 8.4 o successivo, su una versione con supporto di sicurezza | Esegue l'interfaccia web e il poller |
+| PHP 8.4.1 o successivo, su una versione con supporto di sicurezza | Esegue l'interfaccia web e il poller |
 | MySQL o MariaDB | Contiene dispositivi, modelli, utenti e la cache del poller |
 | RRDtool | Crea e aggiorna gli archivi round-robin e genera i grafici |
 | net-snmp | Fornisce gli strumenti client e le librerie utilizzate per interrogare i dispositivi |
@@ -295,7 +295,7 @@ Questi sono i problemi che si verificano effettivamente durante una prima instal
 | L'installazione si completa, ma i dati non arrivano mai | Poller mai pianificato | Eseguire manualmente `poller.php --force --debug` |
 | Dati presenti per pochi cicli, poi nulla | Poller eseguito con l'utente errato, che lascia file non aggiornabili dall'utente web | Proprietario dei file nella directory RRD |
 | Grafici con frequenti piccoli vuoti | L'intervallo pianificato e l'intervallo configurato non coincidono | Il crontab, rispetto all'intervallo configurato |
-| Composer rifiuta l'installazione | La versione di PHP è inferiore a 8.4 o manca un'estensione richiesta dal manifesto | `php -v`, `php -m`, e l'output di errore di Composer |
+| Composer rifiuta l'installazione | La versione di PHP è inferiore a 8.4.1 o manca un'estensione richiesta dal manifesto | `php -v`, `php -m`, e l'output di errore di Composer |
 | Il poller non può eseguire più di un processo | Mancanza di `pcntl` o `posix` | `php -m` |
 
 [Registrazione dei log](/it/reference/logging/) descrive dove ciascun componente registra le informazioni.

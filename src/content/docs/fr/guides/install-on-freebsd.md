@@ -7,7 +7,7 @@ banner:
 
 ## Choisir et préparer l’hôte
 
-Utilisez une version du tableau des versions FreeBSD prises en charge et planifiez ses mises à niveau jusqu’en 2027. La prise en charge du système ne prouve pas la compatibilité Kadupul. Installez PHP 8.4+, MySQL ou MariaDB, RRDtool, Net-SNMP et un serveur web avec le manuel des paquets et ports. Les valeurs par défaut de `php84-extensions` ne couvrent pas toute la liste d’extensions ; installez les modules manquants, dont `pcntl` pour CLI, avant les dépendances.
+Utilisez une version du tableau des versions FreeBSD prises en charge et planifiez ses mises à niveau jusqu’en 2027. La prise en charge du système ne prouve pas la compatibilité Kadupul. Installez PHP 8.4.1+, MySQL ou MariaDB, RRDtool, Net-SNMP et un serveur web avec le manuel des paquets et ports. Les valeurs par défaut de `php84-extensions` ne couvrent pas toute la liste d’extensions ; installez les modules manquants, dont `pcntl` pour CLI, avant les dépendances.
 
 ## Vérifier l’environnement et configurer les services
 

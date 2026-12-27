@@ -21,7 +21,7 @@ Kadupul 是一个 PHP 应用程序，它将配置存储在 MySQL 或 MariaDB 中
 
 | 组件 | 为什么需要它 |
 |---|---|
-| PHP 8.4 或更高版本，且处于安全支持期内的发行版 | 运行 Web 界面和轮询器 |
+| PHP 8.4.1 或更高版本，且处于安全支持期内的发行版 | 运行 Web 界面和轮询器 |
 | MySQL 或 MariaDB | 存储设备、模板、用户以及轮询器缓存 |
 | RRDtool | 创建和更新轮转归档数据，并渲染图表 |
 | net-snmp | 提供用于查询设备的客户端工具和库 |
@@ -204,7 +204,7 @@ php -q /path/to/kadupul/poller.php --force --debug
 | 安装顺利完成，但始终没有数据进入 | 轮询器从未被调度 | 手动运行 `poller.php --force --debug` |
 | 采集了几个周期的数据后停止更新 | 轮询器以错误用户运行，遗留了 Web 用户无法更新的文件 | RRD 目录中文件的所有者 |
 | 图表中出现大量细小断点 | 调度间隔与配置的间隔不一致 | 检查 crontab 与配置间隔是否吻合 |
-| Composer 拒绝安装 | PHP 低于 8.4 或缺少清单所需的扩展 | `php -v`、`php -m` 和 Composer 的错误输出 |
+| Composer 拒绝安装 | PHP 低于 8.4.1 或缺少清单所需的扩展 | `php -v`、`php -m` 和 Composer 的错误输出 |
 | 轮询器无法运行多个进程 | 缺少 `pcntl` 或 `posix` | `php -m` |
 
 [日志记录](/zh-cn/reference/logging/)介绍了各组件记录日志的位置。[排查缺失数据](/zh-cn/guides/troubleshoot-missing-data/)涵盖了安装本身正常但单台设备异常的情况。

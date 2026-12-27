@@ -11,7 +11,7 @@ Halaman ini merupakan ringkasan. Baca halaman lengkap dalam bahasa Inggris untuk
 
 ## Status proyek
 
-Aplikasi ini berasal dari Cacti 1.2.31. Cabang main berisi pengembangan; lts/1.2 menerima perbaikan dan penguatan keamanan. v1.3.0 dan v1.2.32 adalah nomor yang direncanakan, bukan bukti bahwa rilis telah diterbitkan.
+Aplikasi ini berasal dari Cacti 1.2.31. Cabang main berisi pengembangan; lts/1.2 menerima perbaikan dan penguatan keamanan. v0.1.0-alpha.1 dan v1.2.32 adalah nomor yang direncanakan, bukan bukti bahwa rilis telah diterbitkan.
 
 Kadupul akan memelihara turunan Spine sendiri. Lokasi repositori dan hasil kompilasi yang tervalidasi masih perlu didokumentasikan. Kompatibilitas plugin, templat, basis data, dan berkas RRD adalah sasaran yang memerlukan pengujian.
 

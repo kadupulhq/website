@@ -7,7 +7,7 @@ banner:
 
 ## Uitvoeringsomgeving kiezen
 
-De huidige `main` vereist PHP 8.4+, `pcntl` en `posix`; native Windows-PHP voldoet niet aan deze Unix-vereisten. Omzeil Composers platformcontroles niet. Gebruik een Linux-VM of evalueer WSL 2 op een door Microsoft ondersteunde Windows-versie. Dit zijn Linux-installaties op Windows, geen gevalideerde native IIS-implementaties. Zie de PHP-platformgrenzen.
+De huidige `main` vereist PHP 8.4.1+, `pcntl` en `posix`; native Windows-PHP voldoet niet aan deze Unix-vereisten. Omzeil Composers platformcontroles niet. Gebruik een Linux-VM of evalueer WSL 2 op een door Microsoft ondersteunde Windows-versie. Dit zijn Linux-installaties op Windows, geen gevalideerde native IIS-implementaties. Zie de PHP-platformgrenzen.
 
 ## Linux voorbereiden en installeren
 

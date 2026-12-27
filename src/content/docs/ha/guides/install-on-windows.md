@@ -7,7 +7,7 @@ banner:
 
 ## Zaɓi yanayin gudanarwa
 
-`main` na yanzu yana buƙatar PHP 8.4+, `pcntl` da `posix`; PHP na asalin Windows ba ya cika waɗannan bukatun Unix. Kada a kauce wa binciken dandali na Composer. Yi amfani da Linux VM ko gwada WSL 2 a sigar Windows da Microsoft ke tallafawa. Waɗannan shigarwar Linux ne a kan Windows, ba ingantattun shigarwar IIS na asali ba. Duba iyakokin PHP.
+`main` na yanzu yana buƙatar PHP 8.4.1+, `pcntl` da `posix`; PHP na asalin Windows ba ya cika waɗannan bukatun Unix. Kada a kauce wa binciken dandali na Composer. Yi amfani da Linux VM ko gwada WSL 2 a sigar Windows da Microsoft ke tallafawa. Waɗannan shigarwar Linux ne a kan Windows, ba ingantattun shigarwar IIS na asali ba. Duba iyakokin PHP.
 
 ## Shirya Linux sannan a shigar
 

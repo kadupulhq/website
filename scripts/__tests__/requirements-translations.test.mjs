@@ -26,6 +26,8 @@ for (const locale of translatedLocales) {
 		const translation = read(`src/content/docs/${page}`);
 		const translatedSections = sections(translation);
 		assert.equal(translatedSections.length, 10);
+		assert.ok(translatedSections[0].includes('8.4.1'));
+		assert.ok(identifiers(translatedSections[1]).includes('sodium'));
 		for (const [i, original] of sections(source).entries()) {
 			assert.deepEqual(identifiers(translatedSections[i]), identifiers(original), `Section ${i + 1}`);
 			assert.notEqual(translatedSections[i].trim(), original.trim(), `Untranslated section ${i + 1}`);

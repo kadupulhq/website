@@ -7,7 +7,7 @@ banner:
 
 ## 실행 환경 선택
 
-현재 `main`은 PHP 8.4+, `pcntl`, `posix`를 요구하며 네이티브 Windows PHP는 이러한 Unix 확장 요구 사항을 충족하지 못합니다. Composer 플랫폼 검사를 우회하지 마세요. Linux VM을 사용하거나 Microsoft 지원 Windows에서 WSL 2를 평가하세요. 이는 Windows가 호스팅하는 Linux 설치이며 검증된 네이티브 IIS 배포가 아닙니다. PHP 플랫폼 제한을 참고하세요.
+현재 `main`은 PHP 8.4.1+, `pcntl`, `posix`를 요구하며 네이티브 Windows PHP는 이러한 Unix 확장 요구 사항을 충족하지 못합니다. Composer 플랫폼 검사를 우회하지 마세요. Linux VM을 사용하거나 Microsoft 지원 Windows에서 WSL 2를 평가하세요. 이는 Windows가 호스팅하는 Linux 설치이며 검증된 네이티브 IIS 배포가 아닙니다. PHP 플랫폼 제한을 참고하세요.
 
 ## Linux 준비 후 설치
 
