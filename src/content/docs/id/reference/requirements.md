@@ -7,12 +7,12 @@ banner:
   content: "Kadupul masih dalam tahap pra-alfa. Validasi prosedur ini pada instalasi uji yang terisolasi. Draf terjemahan, menunggu peninjauan oleh orang yang fasih dalam bahasa ini."
 ---
 
-Diperiksa pada 26 Desember 2026 terhadap revisi aplikasi yang ditautkan di bawah. Acuan ini untuk perencanaan 2026–2027; bukan komitmen rilis atau dukungan.
-[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
+Diperiksa pada 27 Desember 2026 terhadap revisi aplikasi yang ditautkan di bawah. Acuan ini untuk perencanaan 2026–2027; bukan komitmen rilis atau dukungan.
+[`fb0591187`](https://github.com/kadupulhq/kadupul/tree/fb05911876212e6c99fce664d8fec317ff108620).
 
 ## Runtime
 
-`main` memerlukan PHP 8.4.1 atau lebih baru dan menggabungkan Symfony 7.4 dengan titik masuk lama. Jalur `lts/1.2` memiliki persyaratan tersendiri. Instal MySQL atau MariaDB, RRDtool, dan kolektor PHP atau build Spine yang kompatibel. Untuk build dari kode sumber, gunakan versi dalam `mise.toml` melalui `mise exec`; instal dependensi yang dikunci tanpa memperbaruinya.
+`main` memerlukan PHP 8.4.1 atau lebih baru dan menggabungkan Symfony 8.2 dengan titik masuk lama. Jalur `lts/1.2` memiliki persyaratan tersendiri. Instal MySQL atau MariaDB, RRDtool, dan kolektor PHP atau build Spine yang kompatibel. Untuk build dari kode sumber, gunakan versi dalam `mise.toml` melalui `mise exec`; instal dependensi yang dikunci tanpa memperbaruinya.
 
 ## PHP
 
@@ -54,4 +54,4 @@ Jalankan proses web dan poller dengan akun khusus tanpa hak istimewa. ICMP menta
 
 Untuk perencanaan 2026–2027, PHP 8.4 mendapat dukungan aktif hingga 31 Desember 2026 dan perbaikan keamanan hingga 31 Desember 2028. PHP 8.5 mendapat dukungan aktif hingga 31 Desember 2027 dan perbaikan keamanan hingga 31 Desember 2029. Ini adalah tanggal proyek PHP, bukan matriks kompatibilitas Kadupul. Uji runtime baru dengan dependensi terkunci sebelum mengadopsinya. Versi minimum PHP Symfony yang lebih rendah tidak menurunkan batas minimum 8.4.1 Kadupul. Periksa kembali jadwal resmi dan revisi tujuan sebelum penerapan.
 
-[Penyetelan basis data](/id/guides/tune-database-performance/) · [Integrasi RRDtool](/id/reference/rrdtool-integration/) · [SNMP](/id/reference/snmp/) · [Tata letak berkas](/id/reference/file-layout/) · [Instalasi](/id/start/install/) · [Prasyarat peningkatan penyimpanan](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Versi PHP yang didukung](https://www.php.net/supported-versions.php)
+[Penyetelan basis data](/id/guides/tune-database-performance/) · [Integrasi RRDtool](/id/reference/rrdtool-integration/) · [SNMP](/id/reference/snmp/) · [Tata letak berkas](/id/reference/file-layout/) · [Instalasi](/id/start/install/) · [Prasyarat peningkatan penyimpanan](https://github.com/kadupulhq/kadupul/blob/fb05911876212e6c99fce664d8fec317ff108620/docs/testing/spikekill-safety.md) · [Versi PHP yang didukung](https://www.php.net/supported-versions.php)

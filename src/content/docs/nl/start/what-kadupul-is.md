@@ -42,7 +42,7 @@ Een werkende installatie combineert de PHP-webapplicatie, MySQL of MariaDB, RRD-
 
 ## Main en de Symfony-migratie
 
-Applicatietak `main` vereist PHP 8.4.1 of nieuwer en combineert Symfony 7.4-services met bestaande web-, poller- en CLI-toegangspunten. Onderhoudslijn `lts/1.2` heeft eigen vereisten. Gemigreerde en bestaande routes werken naast elkaar; een Symfony-service bewijst niet dat het oude proces is uitgefaseerd. Broncodecheckouts vereisen vastgelegde PHP-afhankelijkheden en gegenereerde browserassets. Gebruik de uitvoeringsomgevingen uit de `mise.toml` van de applicatie.
+Applicatietak `main` vereist PHP 8.4.1 of nieuwer en combineert Symfony 8.2-services met bestaande web-, poller- en CLI-toegangspunten. Onderhoudslijn `lts/1.2` heeft eigen vereisten. Gemigreerde en bestaande routes werken naast elkaar; een Symfony-service bewijst niet dat het oude proces is uitgefaseerd. Broncodecheckouts vereisen vastgelegde PHP-afhankelijkheden en gegenereerde browserassets. Gebruik de uitvoeringsomgevingen uit de `mise.toml` van de applicatie.
 
 [Migratiehandleiding](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 

@@ -42,7 +42,7 @@ A ń yan ìṣètò ìpamọ́ fáìlì RRD nígbà tí a dá a. Àwọn ìwọ�
 
 ## Main àti ìṣípò sí Symfony
 
-Ẹ̀ka ètò `main` nílò PHP 8.4.1 tàbí tuntun sí i, ó sì darapọ̀ iṣẹ́ Symfony 7.4 mọ́ àwọn ẹnu-ọ̀nà wẹ́ẹ̀bù, poller àti CLI àtijọ́. Ẹ̀ka ìtọ́jú `lts/1.2` ní àwọn ohun tí ó nílò lọ́tọ̀. Ipa-ọ̀nà tí a ti ṣípò ń wà pẹ̀lú ti àtijọ́; iṣẹ́ Symfony kì í fi hàn pé a ti yọ ìṣàn iṣẹ́ àtijọ́. Ẹ̀dà kóòdù orísun nílò àwọn ohun ìgbẹ́kẹ̀lé PHP tí a ti dì sí ẹ̀dà pàtó àti ohun èlò aṣàwákiri tí a ti ṣẹ̀dá. Lo àyíká ìṣiṣẹ́ nínú `mise.toml` ti ètò náà.
+Ẹ̀ka ètò `main` nílò PHP 8.4.1 tàbí tuntun sí i, ó sì darapọ̀ iṣẹ́ Symfony 8.2 mọ́ àwọn ẹnu-ọ̀nà wẹ́ẹ̀bù, poller àti CLI àtijọ́. Ẹ̀ka ìtọ́jú `lts/1.2` ní àwọn ohun tí ó nílò lọ́tọ̀. Ipa-ọ̀nà tí a ti ṣípò ń wà pẹ̀lú ti àtijọ́; iṣẹ́ Symfony kì í fi hàn pé a ti yọ ìṣàn iṣẹ́ àtijọ́. Ẹ̀dà kóòdù orísun nílò àwọn ohun ìgbẹ́kẹ̀lé PHP tí a ti dì sí ẹ̀dà pàtó àti ohun èlò aṣàwákiri tí a ti ṣẹ̀dá. Lo àyíká ìṣiṣẹ́ nínú `mise.toml` ti ètò náà.
 
 [Ìtọ́sọ́nà ìṣípò](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 

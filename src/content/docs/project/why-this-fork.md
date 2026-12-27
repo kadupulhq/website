@@ -13,7 +13,7 @@ dates or evidence of production readiness.
 
 ## Development priorities
 
-Application `main` requires PHP 8.4.1+ and combines Symfony 7.4 services with legacy
+Application `main` requires PHP 8.4.1+ and combines Symfony 8.2 services with legacy
 web, poller and CLI paths. The `lts/1.2` maintenance line has separate requirements.
 Migration aims to make use-case boundaries, authorization, failure handling and
 verification explicit while retaining required collection and graphing contracts.

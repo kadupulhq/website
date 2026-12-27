@@ -7,13 +7,13 @@ banner:
   content: Kadupul is pre-alpha. Validate these procedures in an isolated test installation.
 ---
 
-Checked on 26 December 2026 against application revision
-[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
+Checked on 27 December 2026 against application revision
+[`fb0591187`](https://github.com/kadupulhq/kadupul/tree/fb05911876212e6c99fce664d8fec317ff108620).
 Use this baseline for 2026–2027 planning; it is not a release or support commitment.
 
 ## Runtime
 
-`main` requires PHP 8.4.1 or newer and combines Symfony 7.4 with legacy entry points.
+`main` requires PHP 8.4.1 or newer and combines Symfony 8.2 with legacy entry points.
 The `lts/1.2` line has separate requirements. Install MySQL or MariaDB, RRDtool,
 and a PHP collector or compatible Spine build. Source builds use the versions in
 `mise.toml` through `mise exec`; install locked dependencies rather than updating them.
@@ -87,7 +87,7 @@ Separate Unix web/poller accounts require explicit numeric
 `rrd_maintenance_trusted_gids` in `include/config.php`. Every listed group member
 must be trusted. Normal permissions still apply; world-writable storage is rejected.
 Use identical trust settings across writers and check both accounts before upgrading.
-See [storage upgrade prerequisites](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md).
+See [storage upgrade prerequisites](https://github.com/kadupulhq/kadupul/blob/fb05911876212e6c99fce664d8fec317ff108620/docs/testing/spikekill-safety.md).
 
 ## Privilege
 

@@ -7,12 +7,12 @@ banner:
   content: "Kadupul est en pré-alpha. Validez ces procédures dans une installation de test isolée. Traduction provisoire, en attente de relecture par une personne maîtrisant la langue."
 ---
 
-Vérifié le 26 décembre 2026 avec la révision de l’application indiquée ci-dessous. Cette référence sert à préparer 2026–2027 ; elle ne constitue pas un engagement de publication ou de prise en charge.
-[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
+Vérifié le 27 décembre 2026 avec la révision de l’application indiquée ci-dessous. Cette référence sert à préparer 2026–2027 ; elle ne constitue pas un engagement de publication ou de prise en charge.
+[`fb0591187`](https://github.com/kadupulhq/kadupul/tree/fb05911876212e6c99fce664d8fec317ff108620).
 
 ## Environnement d’exécution
 
-`main` exige PHP 8.4.1 ou ultérieur et associe Symfony 7.4 à des points d’entrée historiques. La branche `lts/1.2` a ses propres prérequis. Installez MySQL ou MariaDB, RRDtool et un collecteur PHP ou une compilation compatible de Spine. Pour compiler depuis les sources, utilisez les versions de `mise.toml` avec `mise exec` ; installez les dépendances verrouillées sans les mettre à jour.
+`main` exige PHP 8.4.1 ou ultérieur et associe Symfony 8.2 à des points d’entrée historiques. La branche `lts/1.2` a ses propres prérequis. Installez MySQL ou MariaDB, RRDtool et un collecteur PHP ou une compilation compatible de Spine. Pour compiler depuis les sources, utilisez les versions de `mise.toml` avec `mise exec` ; installez les dépendances verrouillées sans les mettre à jour.
 
 ## PHP
 
@@ -54,4 +54,4 @@ Exécutez le processus web et le poller avec des comptes dédiés non privilégi
 
 Pour préparer 2026–2027, PHP 8.4 bénéficie d’une maintenance active jusqu’au 31 décembre 2026 et de correctifs de sécurité jusqu’au 31 décembre 2028. PHP 8.5 bénéficie d’une maintenance active jusqu’au 31 décembre 2027 et de correctifs de sécurité jusqu’au 31 décembre 2029. Ce sont les dates du projet PHP, pas une matrice de compatibilité Kadupul. Testez les nouveaux environnements avec les dépendances verrouillées avant leur adoption. Le minimum PHP inférieur de Symfony n’abaisse pas le minimum 8.4.1 de Kadupul. Revérifiez les calendriers officiels et la révision cible avant le déploiement.
 
-[Réglage de la base de données](/fr/guides/tune-database-performance/) · [Intégration RRDtool](/fr/reference/rrdtool-integration/) · [SNMP](/fr/reference/snmp/) · [Organisation des fichiers](/fr/reference/file-layout/) · [Installation](/fr/start/install/) · [Prérequis de mise à niveau du stockage](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Versions PHP prises en charge](https://www.php.net/supported-versions.php)
+[Réglage de la base de données](/fr/guides/tune-database-performance/) · [Intégration RRDtool](/fr/reference/rrdtool-integration/) · [SNMP](/fr/reference/snmp/) · [Organisation des fichiers](/fr/reference/file-layout/) · [Installation](/fr/start/install/) · [Prérequis de mise à niveau du stockage](https://github.com/kadupulhq/kadupul/blob/fb05911876212e6c99fce664d8fec317ff108620/docs/testing/spikekill-safety.md) · [Versions PHP prises en charge](https://www.php.net/supported-versions.php)

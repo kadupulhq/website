@@ -7,12 +7,12 @@ banner:
   content: "Kadupul jest w fazie pre-alpha. Sprawdź te procedury w odizolowanej instalacji testowej. Tłumaczenie robocze oczekujące na weryfikację przez osobę biegle znającą język."
 ---
 
-Sprawdzono 26 grudnia 2026 r. względem wskazanej poniżej rewizji aplikacji. Ta podstawa służy planowaniu na lata 2026–2027; nie stanowi zobowiązania do wydania ani wsparcia.
-[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
+Sprawdzono 27 grudnia 2026 r. względem wskazanej poniżej rewizji aplikacji. Ta podstawa służy planowaniu na lata 2026–2027; nie stanowi zobowiązania do wydania ani wsparcia.
+[`fb0591187`](https://github.com/kadupulhq/kadupul/tree/fb05911876212e6c99fce664d8fec317ff108620).
 
 ## Środowisko uruchomieniowe
 
-`main` wymaga PHP 8.4.1 lub nowszego i łączy Symfony 7.4 ze starszymi punktami wejścia. Linia `lts/1.2` ma odrębne wymagania. Zainstaluj MySQL lub MariaDB, RRDtool oraz kolektor PHP albo zgodną kompilację Spine. Przy budowaniu ze źródeł używaj wersji z `mise.toml` przez `mise exec`; instaluj zależności zapisane w pliku blokady bez ich aktualizowania.
+`main` wymaga PHP 8.4.1 lub nowszego i łączy Symfony 8.2 ze starszymi punktami wejścia. Linia `lts/1.2` ma odrębne wymagania. Zainstaluj MySQL lub MariaDB, RRDtool oraz kolektor PHP albo zgodną kompilację Spine. Przy budowaniu ze źródeł używaj wersji z `mise.toml` przez `mise exec`; instaluj zależności zapisane w pliku blokady bez ich aktualizowania.
 
 ## PHP
 
@@ -54,4 +54,4 @@ Uruchamiaj proces WWW i poller na dedykowanych kontach bez podwyższonych uprawn
 
 Przy planowaniu na lata 2026–2027 PHP 8.4 otrzymuje aktywne wsparcie do 31 grudnia 2026 r. i poprawki bezpieczeństwa do 31 grudnia 2028 r. PHP 8.5 otrzymuje aktywne wsparcie do 31 grudnia 2027 r. i poprawki bezpieczeństwa do 31 grudnia 2029 r. To terminy projektu PHP, nie macierz zgodności Kadupul. Przetestuj nowe środowiska z zablokowanymi zależnościami przed wdrożeniem. Niższe minimum PHP samego Symfony nie obniża minimum 8.4.1 dla Kadupul. Przed wdrożeniem ponownie sprawdź oficjalne harmonogramy i docelową rewizję.
 
-[Strojenie bazy danych](/pl/guides/tune-database-performance/) · [Integracja RRDtool](/pl/reference/rrdtool-integration/) · [SNMP](/pl/reference/snmp/) · [Układ plików](/pl/reference/file-layout/) · [Instalacja](/pl/start/install/) · [Wymagania aktualizacji pamięci masowej](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Wspierane wersje PHP](https://www.php.net/supported-versions.php)
+[Strojenie bazy danych](/pl/guides/tune-database-performance/) · [Integracja RRDtool](/pl/reference/rrdtool-integration/) · [SNMP](/pl/reference/snmp/) · [Układ plików](/pl/reference/file-layout/) · [Instalacja](/pl/start/install/) · [Wymagania aktualizacji pamięci masowej](https://github.com/kadupulhq/kadupul/blob/fb05911876212e6c99fce664d8fec317ff108620/docs/testing/spikekill-safety.md) · [Wspierane wersje PHP](https://www.php.net/supported-versions.php)

@@ -7,12 +7,12 @@ banner:
   content: "Kadupul yana matakin kafin alfa. Tabbatar da waɗannan hanyoyi a wani keɓaɓɓen tsarin gwaji. Wannan fassarar daftari ce, tana jiran dubawar mai ƙwarewar harshen."
 ---
 
-An duba a ranar 26 Disamba 2026 bisa sigar lambar manhajar da aka haɗa a ƙasa. Wannan tushe ne don shirin 2026–2027; ba alkawarin fitar da siga ko tallafi ba ne.
-[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
+An duba a ranar 27 Disamba 2026 bisa sigar lambar manhajar da aka haɗa a ƙasa. Wannan tushe ne don shirin 2026–2027; ba alkawarin fitar da siga ko tallafi ba ne.
+[`fb0591187`](https://github.com/kadupulhq/kadupul/tree/fb05911876212e6c99fce664d8fec317ff108620).
 
 ## Yanayin aiki
 
-`main` yana buƙatar PHP 8.4.1 ko sabuwa kuma yana haɗa Symfony 7.4 da wuraren shigar tsohon tsarin. Layin `lts/1.2` yana da bukatu daban. Shigar da MySQL ko MariaDB, RRDtool, da mai tattara bayanai na PHP ko ginin Spine mai dacewa. Don gini daga lambar tushe, yi amfani da sigogin `mise.toml` ta `mise exec`; shigar da abubuwan dogaro da aka kulle ba tare da sabunta su ba.
+`main` yana buƙatar PHP 8.4.1 ko sabuwa kuma yana haɗa Symfony 8.2 da wuraren shigar tsohon tsarin. Layin `lts/1.2` yana da bukatu daban. Shigar da MySQL ko MariaDB, RRDtool, da mai tattara bayanai na PHP ko ginin Spine mai dacewa. Don gini daga lambar tushe, yi amfani da sigogin `mise.toml` ta `mise exec`; shigar da abubuwan dogaro da aka kulle ba tare da sabunta su ba.
 
 ## PHP
 
@@ -54,4 +54,4 @@ Gudanar da aikin yanar gizo da poller da asusun da aka keɓe ba tare da izini na
 
 Don shirin 2026–2027, PHP 8.4 yana karɓar tallafi mai aiki har zuwa 31 Disamba 2026 da gyaran tsaro har zuwa 31 Disamba 2028. PHP 8.5 yana karɓar tallafi mai aiki har zuwa 31 Disamba 2027 da gyaran tsaro har zuwa 31 Disamba 2029. Waɗannan ranakun aikin PHP ne, ba jadawalin dacewar Kadupul ba. Gwada sababbin yanayin aiki da abubuwan dogaro da aka kulle kafin karɓarsu. Ƙarancin sigar PHP da Symfony yake buƙata ba ya rage iyakar Kadupul ta 8.4.1. Sake duba jadawalin hukuma da sigar lambar da ake nufi kafin shigar da tsarin.
 
-[Daidaita ma’ajiyar bayanai](/ha/guides/tune-database-performance/) · [Haɗin RRDtool](/ha/reference/rrdtool-integration/) · [SNMP](/ha/reference/snmp/) · [Tsarin fayiloli](/ha/reference/file-layout/) · [Shigarwa](/ha/start/install/) · [Abubuwan da ake buƙata kafin haɓaka ajiya](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Sigogin PHP masu tallafi](https://www.php.net/supported-versions.php)
+[Daidaita ma’ajiyar bayanai](/ha/guides/tune-database-performance/) · [Haɗin RRDtool](/ha/reference/rrdtool-integration/) · [SNMP](/ha/reference/snmp/) · [Tsarin fayiloli](/ha/reference/file-layout/) · [Shigarwa](/ha/start/install/) · [Abubuwan da ake buƙata kafin haɓaka ajiya](https://github.com/kadupulhq/kadupul/blob/fb05911876212e6c99fce664d8fec317ff108620/docs/testing/spikekill-safety.md) · [Sigogin PHP masu tallafi](https://www.php.net/supported-versions.php)
