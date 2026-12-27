@@ -7,7 +7,7 @@ banner:
 
 ## Pilih dan siapkan host
 
-Gunakan rilis dalam tabel FreeBSD yang didukung dan rencanakan peningkatannya hingga 2027. Dukungan OS tidak membuktikan kompatibilitas Kadupul. Instal PHP 8.4+, MySQL atau MariaDB, RRDtool, Net-SNMP, dan server web menurut buku Packages and Ports. Bawaan `php84-extensions` bukan seluruh daftar ekstensi aplikasi; instal modul yang kurang, termasuk `pcntl` untuk CLI, sebelum dependensi.
+Gunakan rilis dalam tabel FreeBSD yang didukung dan rencanakan peningkatannya hingga 2027. Dukungan OS tidak membuktikan kompatibilitas Kadupul. Instal PHP 8.4.1+, MySQL atau MariaDB, RRDtool, Net-SNMP, dan server web menurut buku Packages and Ports. Bawaan `php84-extensions` bukan seluruh daftar ekstensi aplikasi; instal modul yang kurang, termasuk `pcntl` untuk CLI, sebelum dependensi.
 
 ## Periksa runtime dan atur layanan
 

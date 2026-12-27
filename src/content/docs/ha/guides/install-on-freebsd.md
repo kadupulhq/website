@@ -7,7 +7,7 @@ banner:
 
 ## Zaɓi ka shirya host
 
-Yi amfani da sigar cikin jadawalin FreeBSD masu tallafi sannan a tsara haɓakawa zuwa 2027. Tallafin OS ba ya tabbatar da jituwar Kadupul. Shigar da PHP 8.4+, MySQL ko MariaDB, RRDtool, Net-SNMP da sabar yanar gizo bisa littafin Packages and Ports. Tsoffin saitunan `php84-extensions` ba dukkan jerin ƙarin manhajar ba ne; ƙara modulin da suka rasa, ciki har da `pcntl` na CLI, kafin abubuwan dogaro.
+Yi amfani da sigar cikin jadawalin FreeBSD masu tallafi sannan a tsara haɓakawa zuwa 2027. Tallafin OS ba ya tabbatar da jituwar Kadupul. Shigar da PHP 8.4.1+, MySQL ko MariaDB, RRDtool, Net-SNMP da sabar yanar gizo bisa littafin Packages and Ports. Tsoffin saitunan `php84-extensions` ba dukkan jerin ƙarin manhajar ba ne; ƙara modulin da suka rasa, ciki har da `pcntl` na CLI, kafin abubuwan dogaro.
 
 ## Duba yanayi sannan a saita sabis
 

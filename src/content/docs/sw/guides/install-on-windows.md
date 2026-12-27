@@ -7,7 +7,7 @@ banner:
 
 ## Chagua mazingira ya utekelezaji
 
-`main` ya sasa inahitaji PHP 8.4+, `pcntl` na `posix`; PHP asilia ya Windows haiwezi kutimiza mahitaji hayo ya Unix. Usipite ukaguzi wa jukwaa wa Composer. Tumia mashine pepe ya Linux, au tathmini WSL 2 kwenye toleo la Windows linaloungwa mkono na Microsoft. Haya ni masakinisho ya Linux yanayohostiwa na Windows, si uwekaji asilia wa IIS uliothibitishwa. Soma mipaka ya PHP.
+`main` ya sasa inahitaji PHP 8.4.1+, `pcntl` na `posix`; PHP asilia ya Windows haiwezi kutimiza mahitaji hayo ya Unix. Usipite ukaguzi wa jukwaa wa Composer. Tumia mashine pepe ya Linux, au tathmini WSL 2 kwenye toleo la Windows linaloungwa mkono na Microsoft. Haya ni masakinisho ya Linux yanayohostiwa na Windows, si uwekaji asilia wa IIS uliothibitishwa. Soma mipaka ya PHP.
 
 ## Andaa Linux, kisha sakinisha
 

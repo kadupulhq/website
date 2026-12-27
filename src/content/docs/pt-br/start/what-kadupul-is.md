@@ -42,7 +42,7 @@ Uma instalação funcional combina a aplicação web PHP, MySQL ou MariaDB, arma
 
 ## Main e a migração para Symfony
 
-A branch `main` da aplicação exige PHP 8.4 ou mais recente e combina serviços Symfony 7.4 com pontos de entrada legados da web, do poller e da CLI. A linha de manutenção `lts/1.2` tem requisitos próprios. As rotas migradas coexistem com as legadas; um serviço Symfony não comprova que o fluxo antigo foi desativado. Checkouts do código-fonte precisam de dependências PHP bloqueadas e recursos de navegador gerados. Use os ambientes de execução do arquivo `mise.toml` da aplicação.
+A branch `main` da aplicação exige PHP 8.4.1 ou mais recente e combina serviços Symfony 7.4 com pontos de entrada legados da web, do poller e da CLI. A linha de manutenção `lts/1.2` tem requisitos próprios. As rotas migradas coexistem com as legadas; um serviço Symfony não comprova que o fluxo antigo foi desativado. Checkouts do código-fonte precisam de dependências PHP bloqueadas e recursos de navegador gerados. Use os ambientes de execução do arquivo `mise.toml` da aplicação.
 
 [Guia de migração](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 

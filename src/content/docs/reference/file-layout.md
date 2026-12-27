@@ -8,9 +8,11 @@ sidebar:
 ---
 
 Paths on this page are relative to the install root, which legacy code calls
-`$config['base_path']`. Current `main` is a hybrid tree: most pages and polling
-commands still use the inherited application layout, while migrated routes use
-Symfony code under `src/`, `config/`, `templates/`, `public/` and `bin/`.
+`$config['base_path']`. On `main`, `app.php` and `public/index.php` start
+Symfony. Files such as `host.php` and `plugins.php` forward to compatibility
+routes. Other scripts, including `graph_view.php`, still load the legacy
+bootstrap before rendering. The [application entry points](https://github.com/kadupulhq/kadupul/blob/main/docs/architecture.md)
+show where to trace each request.
 
 Do not infer a safe document root from directory names alone. During the
 migration, legacy entry points in the repository root must remain reachable.
@@ -24,7 +26,7 @@ complete replacement document root for the whole installation.
 | `assets/` | Source branding artwork and generation notes. It is not the legacy browser asset directory. |
 | `bin/` | Symfony console entry point and compatibility CLI helpers. Never expose it over HTTP. |
 | `cache/` | Runtime image, MIB, realtime-graph and spike-removal state. See [Writable and runtime paths](#writable-and-runtime-paths). |
-| `cli/` | Legacy administration and maintenance commands. |
+| `cli/` | Administration and maintenance scripts, including [Symfony Console wrappers](/reference/command-line-tools/). |
 | `config/` | Symfony bootstrap, services, routes, package configuration and translation catalogues. |
 | `contrib/` | Third-party contributions that are not part of the normal runtime. |
 | `docker/` | Container entry point, cron and PHP/FPM configuration used by the project environment. |
@@ -43,10 +45,10 @@ complete replacement document root for the whole installation.
 | `resource/` | SNMP query, script-query and script-server definitions. |
 | `rra/` | Default local RRD storage. External proxy storage and custom data-source paths can put data elsewhere. |
 | `scripts/` | Legacy data-collection scripts. |
-| `service/` | Service unit and operational notes for the Spine daemon. |
+| `service/` | Service units and operational notes for the PHP poller daemon and queue workers. |
 | `src/` | Namespaced Symfony/domain/application/infrastructure PHP code. |
 | `templates/` | Twig templates for migrated Symfony pages. |
-| `tests/` | Automated tests and validation harnesses. Do not deploy them as web content. |
+| `tests/` | Pest suites, browser tests and validation harnesses. The test runner has its own Composer tree in `tests/vendor/`. Do not deploy them as web content. |
 | `tools/` | Build, dependency, migration, security and offline-verification tools. |
 | `var/` | Ignored Symfony runtime state such as environment caches and logs. |
 

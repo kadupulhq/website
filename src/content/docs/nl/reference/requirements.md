@@ -7,18 +7,18 @@ banner:
   content: "Kadupul bevindt zich in de pre-alfafase. Valideer deze procedures in een geïsoleerde testinstallatie. Conceptvertaling, nog te controleren door iemand die de taal vloeiend beheerst."
 ---
 
-Gecontroleerd op 26 oktober 2026 aan de hand van de onderstaande applicatierevisie. Deze basis dient voor de planning van 2026–2027 en is geen toezegging over releases of ondersteuning.
-[`d579c33c6`](https://github.com/kadupulhq/kadupul/tree/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf).
+Gecontroleerd op 26 december 2026 aan de hand van de onderstaande applicatierevisie. Deze basis dient voor de planning van 2026–2027 en is geen toezegging over releases of ondersteuning.
+[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
 
 ## Uitvoeringsomgeving
 
-`main` vereist PHP 8.4 of nieuwer en combineert Symfony 7.4 met bestaande toegangspunten. Voor `lts/1.2` gelden afzonderlijke vereisten. Installeer MySQL of MariaDB, RRDtool en een PHP-collector of compatibele Spine-build. Gebruik bij broncodebuilds de versies uit `mise.toml` via `mise exec`; installeer de vastgelegde afhankelijkheden zonder ze bij te werken.
+`main` vereist PHP 8.4.1 of nieuwer en combineert Symfony 7.4 met bestaande toegangspunten. Voor `lts/1.2` gelden afzonderlijke vereisten. Installeer MySQL of MariaDB, RRDtool en een PHP-collector of compatibele Spine-build. Gebruik bij broncodebuilds de versies uit `mise.toml` via `mise exec`; installeer de vastgelegde afhankelijkheden zonder ze bij te werken.
 
 ## PHP
 
 Het manifest vereist naast PHP deze extensies:
 
-`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sqlite3`, `xml`.
+`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sodium`, `sqlite3`, `xml`.
 
 Het installatieprogramma controleert afzonderlijk onder meer `ctype`, `date`, `filter`, `hash`, `pcre`, `session`, `simplexml`, `spl`, `standard` en `zlib`. Op Unix controleert het `posix` en CLI-`pcntl`; op Windows `com_dotnet`. Een geslaagde installatiecontrole bewijst niet dat aan de Composer-vereisten is voldaan. Controleer CLI- en web-PHP afzonderlijk. Stel `date.timezone` in; het installatieprogramma adviseert `memory_limit=400M` en `max_execution_time=60`, of onbeperkte waarden. De optionele extensie `snmp` maakt query’s binnen het proces mogelijk; `gettext` schakelt vertaalcatalogi in.
 
@@ -52,6 +52,6 @@ Voer het webproces en de poller uit met eigen accounts zonder verhoogde rechten.
 
 ## Over de PHP-versie
 
-Voor de planning van 2026–2027 krijgt PHP 8.4 actief onderhoud tot en met 31 december 2026 en beveiligingscorrecties tot en met 31 december 2028. PHP 8.5 krijgt actief onderhoud tot en met 31 december 2027 en beveiligingscorrecties tot en met 31 december 2029. Dit zijn datums van het PHP-project, geen Kadupul-compatibiliteitsmatrix. Test nieuwe uitvoeringsomgevingen met vastgelegde afhankelijkheden vóór ingebruikname. De lagere PHP-minimumversie van Symfony verlaagt Kadupuls minimum van 8.4 niet. Controleer vóór implementatie opnieuw de officiële schema’s en de doelrevisie.
+Voor de planning van 2026–2027 krijgt PHP 8.4 actief onderhoud tot en met 31 december 2026 en beveiligingscorrecties tot en met 31 december 2028. PHP 8.5 krijgt actief onderhoud tot en met 31 december 2027 en beveiligingscorrecties tot en met 31 december 2029. Dit zijn datums van het PHP-project, geen Kadupul-compatibiliteitsmatrix. Test nieuwe uitvoeringsomgevingen met vastgelegde afhankelijkheden vóór ingebruikname. De lagere PHP-minimumversie van Symfony verlaagt Kadupuls minimum van 8.4.1 niet. Controleer vóór implementatie opnieuw de officiële schema’s en de doelrevisie.
 
-[Databaseafstemming](/nl/guides/tune-database-performance/) · [RRDtool-integratie](/nl/reference/rrdtool-integration/) · [SNMP](/nl/reference/snmp/) · [Bestandsindeling](/nl/reference/file-layout/) · [Installatie](/nl/start/install/) · [Voorwaarden voor opslagupgrades](https://github.com/kadupulhq/kadupul/blob/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf/docs/testing/spikekill-safety.md) · [Ondersteunde PHP-versies](https://www.php.net/supported-versions.php)
+[Databaseafstemming](/nl/guides/tune-database-performance/) · [RRDtool-integratie](/nl/reference/rrdtool-integration/) · [SNMP](/nl/reference/snmp/) · [Bestandsindeling](/nl/reference/file-layout/) · [Installatie](/nl/start/install/) · [Voorwaarden voor opslagupgrades](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Ondersteunde PHP-versies](https://www.php.net/supported-versions.php)

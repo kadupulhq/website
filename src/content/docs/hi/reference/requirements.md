@@ -7,18 +7,18 @@ banner:
   content: "Kadupul प्री-अल्फा चरण में है। इन प्रक्रियाओं को एक अलग परीक्षण इंस्टॉलेशन में सत्यापित करें। यह अनुवाद का मसौदा है; भाषा में निपुण व्यक्ति की समीक्षा बाकी है।"
 ---
 
-26 अक्टूबर 2026 को नीचे दिए गए एप्लिकेशन संशोधन के आधार पर जाँचा गया। यह 2026–2027 की योजना का आधार है, रिलीज़ या सहायता का वादा नहीं।
-[`d579c33c6`](https://github.com/kadupulhq/kadupul/tree/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf).
+26 दिसंबर 2026 को नीचे दिए गए एप्लिकेशन संशोधन के आधार पर जाँचा गया। यह 2026–2027 की योजना का आधार है, रिलीज़ या सहायता का वादा नहीं।
+[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
 
 ## रनटाइम
 
-`main` को PHP 8.4 या नया संस्करण चाहिए और यह Symfony 7.4 को पुराने प्रवेश बिंदुओं के साथ उपयोग करता है। `lts/1.2` शाखा की आवश्यकताएँ अलग हैं। MySQL या MariaDB, RRDtool और PHP कलेक्टर या संगत Spine बिल्ड इंस्टॉल करें। स्रोत से बिल्ड बनाते समय `mise exec` के ज़रिए `mise.toml` में दिए संस्करण उपयोग करें; निर्भरताएँ अपडेट करने के बजाय लॉक किए गए संस्करण इंस्टॉल करें।
+`main` को PHP 8.4.1 या नया संस्करण चाहिए और यह Symfony 7.4 को पुराने प्रवेश बिंदुओं के साथ उपयोग करता है। `lts/1.2` शाखा की आवश्यकताएँ अलग हैं। MySQL या MariaDB, RRDtool और PHP कलेक्टर या संगत Spine बिल्ड इंस्टॉल करें। स्रोत से बिल्ड बनाते समय `mise exec` के ज़रिए `mise.toml` में दिए संस्करण उपयोग करें; निर्भरताएँ अपडेट करने के बजाय लॉक किए गए संस्करण इंस्टॉल करें।
 
 ## PHP
 
 मैनिफेस्ट में PHP के अलावा ये एक्सटेंशन आवश्यक हैं:
 
-`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sqlite3`, `xml`.
+`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sodium`, `sqlite3`, `xml`.
 
 इंस्टॉलर अलग से `ctype`, `date`, `filter`, `hash`, `pcre`, `session`, `simplexml`, `spl`, `standard` और `zlib` सहित अन्य एक्सटेंशन जाँचता है। Unix पर वह `posix` और CLI का `pcntl` जाँचता है; Windows पर `com_dotnet`। इंस्टॉलर की जाँच पास करना Composer की आवश्यकताएँ पूरी होने का प्रमाण नहीं है। CLI और वेब PHP को अलग-अलग जाँचें। `date.timezone` सेट करें; इंस्टॉलर `memory_limit=400M` और `max_execution_time=60`, या असीमित मानों की सलाह देता है। वैकल्पिक `snmp` एक्सटेंशन प्रक्रिया के भीतर क्वेरी सक्षम करता है; `gettext` अनुवाद कैटलॉग सक्षम करता है।
 
@@ -52,6 +52,6 @@ PHP को कॉन्फ़िगर किए गए वेब रनटा�
 
 ## PHP संस्करण के बारे में
 
-2026–2027 की योजना में PHP 8.4 को 31 दिसंबर 2026 तक सक्रिय समर्थन और 31 दिसंबर 2028 तक सुरक्षा सुधार मिलते हैं। PHP 8.5 को 31 दिसंबर 2027 तक सक्रिय समर्थन और 31 दिसंबर 2029 तक सुरक्षा सुधार मिलते हैं। ये PHP परियोजना की तिथियाँ हैं, Kadupul की संगतता तालिका नहीं। नए रनटाइम अपनाने से पहले लॉक की गई निर्भरताओं के साथ जाँचें। Symfony का अपना कम PHP न्यूनतम संस्करण Kadupul की न्यूनतम 8.4 सीमा को कम नहीं करता। डिप्लॉयमेंट से पहले आधिकारिक समय-सारणी और लक्षित संशोधन दोबारा जाँचें।
+2026–2027 की योजना में PHP 8.4 को 31 दिसंबर 2026 तक सक्रिय समर्थन और 31 दिसंबर 2028 तक सुरक्षा सुधार मिलते हैं। PHP 8.5 को 31 दिसंबर 2027 तक सक्रिय समर्थन और 31 दिसंबर 2029 तक सुरक्षा सुधार मिलते हैं। ये PHP परियोजना की तिथियाँ हैं, Kadupul की संगतता तालिका नहीं। नए रनटाइम अपनाने से पहले लॉक की गई निर्भरताओं के साथ जाँचें। Symfony का अपना कम PHP न्यूनतम संस्करण Kadupul की न्यूनतम 8.4.1 सीमा को कम नहीं करता। डिप्लॉयमेंट से पहले आधिकारिक समय-सारणी और लक्षित संशोधन दोबारा जाँचें।
 
-[डेटाबेस ट्यूनिंग](/hi/guides/tune-database-performance/) · [RRDtool एकीकरण](/hi/reference/rrdtool-integration/) · [SNMP](/hi/reference/snmp/) · [फ़ाइल संरचना](/hi/reference/file-layout/) · [इंस्टॉलेशन](/hi/start/install/) · [स्टोरेज अपग्रेड की पूर्वशर्तें](https://github.com/kadupulhq/kadupul/blob/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf/docs/testing/spikekill-safety.md) · [समर्थित PHP संस्करण](https://www.php.net/supported-versions.php)
+[डेटाबेस ट्यूनिंग](/hi/guides/tune-database-performance/) · [RRDtool एकीकरण](/hi/reference/rrdtool-integration/) · [SNMP](/hi/reference/snmp/) · [फ़ाइल संरचना](/hi/reference/file-layout/) · [इंस्टॉलेशन](/hi/start/install/) · [स्टोरेज अपग्रेड की पूर्वशर्तें](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [समर्थित PHP संस्करण](https://www.php.net/supported-versions.php)

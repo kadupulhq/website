@@ -11,7 +11,7 @@ Esta página é um resumo. Consulte a página completa em inglês para obter mai
 
 ## Estado do projeto
 
-A aplicação deriva do Cacti 1.2.31. O ramo main contém o desenvolvimento; lts/1.2 recebe correções e melhorias de segurança. A política de versões prevê v1.3.0 e v1.2.32 para esses ramos. Um número previsto não demonstra que uma versão tenha sido publicada.
+A aplicação deriva do Cacti 1.2.31. O ramo main contém o desenvolvimento; lts/1.2 recebe correções e melhorias de segurança. A política de versões prevê v0.1.0-alpha.1 e v1.2.32 para esses ramos. Um número previsto não demonstra que uma versão tenha sido publicada.
 
 O Kadupul manterá uma derivação do Spine. O repositório e as compilações validadas ainda precisam de ser documentados. A compatibilidade de extensões, modelos, bases de dados e ficheiros RRD é um objetivo que exige testes.
 

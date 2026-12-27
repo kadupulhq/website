@@ -7,18 +7,18 @@ banner:
   content: "Kadupul 处于预 Alpha 阶段。请在隔离的测试环境中验证这些步骤。本文为翻译草稿，尚待熟练使用该语言的人员审核。"
 ---
 
-于 2026 年 10 月 26 日对照下方应用程序修订版本核查。本基准用于 2026–2027 年规划，不构成发布或支持承诺。
-[`d579c33c6`](https://github.com/kadupulhq/kadupul/tree/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf).
+于 2026 年 12 月 26 日对照下方应用程序修订版本核查。本基准用于 2026–2027 年规划，不构成发布或支持承诺。
+[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
 
 ## 运行环境
 
-`main` 要求 PHP 8.4 或更高版本，并将 Symfony 7.4 与旧版入口结合使用。`lts/1.2` 分支有单独的要求。请安装 MySQL 或 MariaDB、RRDtool，以及 PHP 采集器或兼容的 Spine 构建版本。从源码构建时，通过 `mise exec` 使用 `mise.toml` 中指定的版本；安装锁定的依赖项，不要更新依赖版本。
+`main` 要求 PHP 8.4.1 或更高版本，并将 Symfony 7.4 与旧版入口结合使用。`lts/1.2` 分支有单独的要求。请安装 MySQL 或 MariaDB、RRDtool，以及 PHP 采集器或兼容的 Spine 构建版本。从源码构建时，通过 `mise exec` 使用 `mise.toml` 中指定的版本；安装锁定的依赖项，不要更新依赖版本。
 
 ## PHP
 
 除 PHP 外，依赖清单还要求以下扩展：
 
-`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sqlite3`, `xml`.
+`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sodium`, `sqlite3`, `xml`.
 
 安装程序还会单独检查 `ctype`、`date`、`filter`、`hash`、`pcre`、`session`、`simplexml`、`spl`、`standard` 和 `zlib` 等扩展。在 Unix 上检查 `posix` 和 CLI 的 `pcntl`；在 Windows 上检查 `com_dotnet`。通过安装程序检查并不意味着满足 Composer 的要求。请分别检查命令行 PHP 和 Web PHP。设置 `date.timezone`；安装程序建议使用 `memory_limit=400M` 和 `max_execution_time=60`，或设为无限制。可选的 `snmp` 扩展支持进程内查询；`gettext` 启用翻译目录。
 
@@ -52,6 +52,6 @@ banner:
 
 ## 关于 PHP 版本
 
-规划 2026–2027 年环境时，PHP 8.4 的主动支持持续到 2026 年 12 月 31 日，安全修复持续到 2028 年 12 月 31 日。PHP 8.5 的主动支持持续到 2027 年 12 月 31 日，安全修复持续到 2029 年 12 月 31 日。这些是 PHP 上游项目的日期，不是 Kadupul 的兼容性矩阵。采用更新的运行环境前，请使用锁定依赖项进行测试。Symfony 自身较低的 PHP 最低版本要求不会降低 Kadupul 的 8.4 下限。部署前请重新核查上游计划和目标修订版本。
+规划 2026–2027 年环境时，PHP 8.4 的主动支持持续到 2026 年 12 月 31 日，安全修复持续到 2028 年 12 月 31 日。PHP 8.5 的主动支持持续到 2027 年 12 月 31 日，安全修复持续到 2029 年 12 月 31 日。这些是 PHP 上游项目的日期，不是 Kadupul 的兼容性矩阵。采用更新的运行环境前，请使用锁定依赖项进行测试。Symfony 自身较低的 PHP 最低版本要求不会降低 Kadupul 的 8.4.1 下限。部署前请重新核查上游计划和目标修订版本。
 
-[数据库调优](/zh-cn/guides/tune-database-performance/) · [RRDtool 集成](/zh-cn/reference/rrdtool-integration/) · [SNMP](/zh-cn/reference/snmp/) · [文件布局](/zh-cn/reference/file-layout/) · [安装](/zh-cn/start/install/) · [存储升级前提条件](https://github.com/kadupulhq/kadupul/blob/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf/docs/testing/spikekill-safety.md) · [PHP 支持的版本](https://www.php.net/supported-versions.php)
+[数据库调优](/zh-cn/guides/tune-database-performance/) · [RRDtool 集成](/zh-cn/reference/rrdtool-integration/) · [SNMP](/zh-cn/reference/snmp/) · [文件布局](/zh-cn/reference/file-layout/) · [安装](/zh-cn/start/install/) · [存储升级前提条件](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [PHP 支持的版本](https://www.php.net/supported-versions.php)

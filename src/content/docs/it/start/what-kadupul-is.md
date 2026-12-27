@@ -42,7 +42,7 @@ Un’installazione funzionante combina applicazione web PHP, MySQL o MariaDB, ar
 
 ## Main e la migrazione Symfony
 
-Il ramo `main` dell’applicazione richiede PHP 8.4 o successivo e combina servizi Symfony 7.4 con punti di ingresso web, poller e CLI preesistenti. La linea di manutenzione `lts/1.2` ha requisiti separati. Le rotte migrate coesistono con quelle precedenti; un servizio Symfony non dimostra che il vecchio flusso sia stato ritirato. Le copie dei sorgenti richiedono dipendenze PHP bloccate e risorse del browser generate. Usate gli ambienti indicati nel file `mise.toml` dell’applicazione.
+Il ramo `main` dell’applicazione richiede PHP 8.4.1 o successivo e combina servizi Symfony 7.4 con punti di ingresso web, poller e CLI preesistenti. La linea di manutenzione `lts/1.2` ha requisiti separati. Le rotte migrate coesistono con quelle precedenti; un servizio Symfony non dimostra che il vecchio flusso sia stato ritirato. Le copie dei sorgenti richiedono dipendenze PHP bloccate e risorse del browser generate. Usate gli ambienti indicati nel file `mise.toml` dell’applicazione.
 
 [Guida alla migrazione](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 

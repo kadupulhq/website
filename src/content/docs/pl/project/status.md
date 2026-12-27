@@ -11,7 +11,7 @@ Ta strona jest podsumowaniem. Szczegóły znajdziesz na pełnej stronie w język
 
 ## Stan projektu
 
-Aplikacja wywodzi się z Cacti 1.2.31. Gałąź main zawiera prace rozwojowe; lts/1.2 otrzymuje poprawki i usprawnienia bezpieczeństwa. v1.3.0 i v1.2.32 to planowane numery, które nie dowodzą opublikowania wydania.
+Aplikacja wywodzi się z Cacti 1.2.31. Gałąź main zawiera prace rozwojowe; lts/1.2 otrzymuje poprawki i usprawnienia bezpieczeństwa. v0.1.0-alpha.1 i v1.2.32 to planowane numery, które nie dowodzą opublikowania wydania.
 
 Kadupul będzie utrzymywać własny fork Spine. Repozytorium i zweryfikowane kompilacje wymagają jeszcze udokumentowania. Zgodność wtyczek, szablonów, baz danych i plików RRD jest celem wymagającym testów.
 

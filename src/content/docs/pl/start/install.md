@@ -28,7 +28,7 @@ linię LTS. Zanim aplikacja zadziała, muszą istnieć cztery elementy.
 
 | Komponent | Dlaczego jest potrzebny |
 |---|---|
-| PHP 8.4 lub nowsze, w wydaniu wspieranym pod kątem bezpieczeństwa | Uruchamia interfejs webowy i poller |
+| PHP 8.4.1 lub nowsze, w wydaniu wspieranym pod kątem bezpieczeństwa | Uruchamia interfejs webowy i poller |
 | MySQL lub MariaDB | Przechowuje urządzenia, szablony, użytkowników oraz pamięć podręczną pollera |
 | RRDtool | Tworzy i aktualizuje archiwa round-robin oraz renderuje wykresy |
 | net-snmp | Zapewnia narzędzia klienckie i biblioteki używane do odpytywania urządzeń |
@@ -291,7 +291,7 @@ Oto problemy, na które rzeczywiście można natrafić podczas pierwszej instala
 | Instalacja zakończona, dane nigdy nie napływają | Poller nigdy nie został zaplanowany | Uruchom `poller.php --force --debug` ręcznie |
 | Dane spływają przez kilka cykli, potem nic | Poller działa jako niewłaściwy użytkownik, pozostawiając pliki, których użytkownik WWW nie może zaktualizować | Właściciel plików w katalogu RRD |
 | Wykresy pełne małych przerw | Zaplanowany interwał i skonfigurowany interwał są niezgodne | Crontab w odniesieniu do skonfigurowanego interwału |
-| Composer odmawia instalacji | Wersja PHP jest niższa niż 8.4 lub brakuje rozszerzenia wymaganego przez manifest | `php -v`, `php -m` oraz komunikat błędu Composera |
+| Composer odmawia instalacji | Wersja PHP jest niższa niż 8.4.1 lub brakuje rozszerzenia wymaganego przez manifest | `php -v`, `php -m` oraz komunikat błędu Composera |
 | Poller nie może uruchomić więcej niż jednego procesu | Brak `pcntl` lub `posix` | `php -m` |
 
 Dokument [Dzienniki](/pl/reference/logging/) omawia miejsca rejestrowania zdarzeń. Dokument

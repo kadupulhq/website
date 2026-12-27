@@ -1,24 +1,45 @@
 ---
 title: Command line tools
-description: Every script in the cli directory, what it does, and the arguments the most useful ones accept.
+description: Find Symfony commands and the legacy CLI scripts that still accept the original flags.
 banner:
   content: Kadupul is pre-alpha. Validate these procedures in an isolated test installation.
 sidebar:
   order: 2
 ---
 
-Kadupul inherits the Cacti 1.2.x `cli/` directory: 45 scripts plus an `index.php`
-that redirects to the site root. They exist for work the web interface handles
-badly: bulk changes, scheduled maintenance, and recovery when the interface itself
-is the broken thing.
+## Symfony Console on main
+
+From the application root, list the available commands and inspect the options
+before running a task. Use the poller account for work that writes RRD files.
+
+```sh
+php bin/console list kadupul
+php bin/console help kadupul:graph:add
+php bin/console help kadupul:poller-cache:rebuild
+```
+
+| Task | Console command | Existing script under `cli/` |
+|---|---|---|
+| Install or upgrade | `kadupul:install` | `install_cacti.php` |
+| Add a graph | `kadupul:graph:add` | `add_graphs.php` |
+| Attach a data query | `kadupul:device:add-data-query` | `add_data_query.php` |
+| Rebuild the poller cache | `kadupul:poller-cache:rebuild` | `rebuild_poller_cache.php` |
+| Replay rejected samples | `kadupul:rejected-samples:replay` | `replay_rejected_samples.php` |
+
+The console also provides commands such as `kadupul:alerting:evaluate` and
+`kadupul:install:verify`. See the [migration table](https://github.com/kadupulhq/kadupul/blob/main/docs/migrations/cli-symfony-console-roadmap.md)
+for the status of each script.
 
 ## Conventions
 
-All scripts are run with the PHP CLI binary. They refuse to run under a web server
-SAPI and return HTTP 404 if reached over the web.
+Of the 44 command scripts in `cli/`, 20 pass their arguments to Symfony
+through `LegacyCli`. The others, including `add_device.php`, still have their
+own implementations. The directory also contains an `index.php` redirect.
+Existing automation can keep calling the script paths. Check the help for
+the entry point you use. The following conventions apply to legacy scripts.
 
-```
-php -q /path/to/kadupul/cli/add_device.php --description="core-sw-1" --ip=10.0.0.1
+```sh
+php -q cli/add_device.php --help
 ```
 
 | Convention | Detail |
@@ -113,7 +134,6 @@ production, because several change data in bulk with no confirmation step.
 |---|---|
 | `md5sum.php` | Create or verify the `.md5sum` manifest of installed files. |
 | `input_whitelist.php` | Audit or update the data input whitelist file, and optionally push changed input strings out. |
-| `refresh_csrf.php` | Rotate the CSRF secret. Invalidates in-flight forms, so run it outside production hours. |
 
 ## Automation and plugins
 

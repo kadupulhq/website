@@ -77,7 +77,7 @@ Why the system works the way it does. Read for understanding, not to perform a t
 Looked up, not read through. Precise and scannable.
 
 - [Requirements](/reference/requirements/). Runtime, storage and deployment requirements for 2026–2027 planning.
-- [Command line tools](/reference/command-line-tools/). Every script in the cli directory, what it does, and the arguments the most useful ones accept.
+- [Command line tools](/reference/command-line-tools/). Find Symfony commands and the legacy CLI scripts that still accept the original flags.
 - [Configuration](/reference/configuration/). Which settings live in the config file on disk and which live in the database, and what each group controls.
 - [Poller lifecycle](/reference/poller-lifecycle/). What happens on a poller run, in order, from the scheduler invoking poller.php to values landing in RRD files.
 - [Glossary](/reference/glossary/). Definitions of the domain terms that appear throughout Kadupul, in alphabetical order.

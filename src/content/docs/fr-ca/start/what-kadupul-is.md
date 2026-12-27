@@ -42,7 +42,7 @@ Une installation fonctionnelle associe l’application web PHP, MySQL ou MariaDB
 
 ## Main et la migration Symfony
 
-La branche `main` de l’application exige PHP 8.4 ou ultérieur et associe les services Symfony 7.4 aux points d’entrée web, poller et CLI historiques. La ligne de maintenance `lts/1.2` a ses propres exigences. Les routes migrées coexistent avec les anciennes; un service Symfony ne prouve pas que l’ancien parcours a été retiré. Une copie des sources nécessite des dépendances PHP verrouillées et des ressources de navigateur générées. Utilisez les environnements définis dans le fichier `mise.toml` de l’application.
+La branche `main` de l’application exige PHP 8.4.1 ou ultérieur et associe les services Symfony 7.4 aux points d’entrée web, poller et CLI historiques. La ligne de maintenance `lts/1.2` a ses propres exigences. Les routes migrées coexistent avec les anciennes; un service Symfony ne prouve pas que l’ancien parcours a été retiré. Une copie des sources nécessite des dépendances PHP verrouillées et des ressources de navigateur générées. Utilisez les environnements définis dans le fichier `mise.toml` de l’application.
 
 [Guide de migration](https://github.com/kadupulhq/kadupul/blob/005d797cca3884f7f60e7778f631f2fcfedad4cf/docs/symfony-migration.md)
 

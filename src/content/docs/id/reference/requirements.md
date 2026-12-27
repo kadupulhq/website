@@ -7,18 +7,18 @@ banner:
   content: "Kadupul masih dalam tahap pra-alfa. Validasi prosedur ini pada instalasi uji yang terisolasi. Draf terjemahan, menunggu peninjauan oleh orang yang fasih dalam bahasa ini."
 ---
 
-Diperiksa pada 26 Oktober 2026 terhadap revisi aplikasi yang ditautkan di bawah. Acuan ini untuk perencanaan 2026–2027; bukan komitmen rilis atau dukungan.
-[`d579c33c6`](https://github.com/kadupulhq/kadupul/tree/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf).
+Diperiksa pada 26 Desember 2026 terhadap revisi aplikasi yang ditautkan di bawah. Acuan ini untuk perencanaan 2026–2027; bukan komitmen rilis atau dukungan.
+[`139c2fc49`](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714).
 
 ## Runtime
 
-`main` memerlukan PHP 8.4 atau lebih baru dan menggabungkan Symfony 7.4 dengan titik masuk lama. Jalur `lts/1.2` memiliki persyaratan tersendiri. Instal MySQL atau MariaDB, RRDtool, dan kolektor PHP atau build Spine yang kompatibel. Untuk build dari kode sumber, gunakan versi dalam `mise.toml` melalui `mise exec`; instal dependensi yang dikunci tanpa memperbaruinya.
+`main` memerlukan PHP 8.4.1 atau lebih baru dan menggabungkan Symfony 7.4 dengan titik masuk lama. Jalur `lts/1.2` memiliki persyaratan tersendiri. Instal MySQL atau MariaDB, RRDtool, dan kolektor PHP atau build Spine yang kompatibel. Untuk build dari kode sumber, gunakan versi dalam `mise.toml` melalui `mise exec`; instal dependensi yang dikunci tanpa memperbaruinya.
 
 ## PHP
 
 Manifes memerlukan ekstensi berikut selain PHP:
 
-`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sqlite3`, `xml`.
+`PDO`, `Phar`, `dom`, `gd`, `gmp`, `intl`, `json`, `ldap`, `mbstring`, `mysqlnd`, `openssl`, `pcntl`, `pdo_mysql`, `posix`, `sockets`, `sodium`, `sqlite3`, `xml`.
 
 Penginstal memeriksa secara terpisah antara lain `ctype`, `date`, `filter`, `hash`, `pcre`, `session`, `simplexml`, `spl`, `standard`, dan `zlib`. Pada Unix, penginstal memeriksa `posix` dan `pcntl` untuk CLI; pada Windows, `com_dotnet`. Lolos penginstal tidak membuktikan bahwa persyaratan Composer terpenuhi. Periksa PHP CLI dan web secara terpisah. Atur `date.timezone`; penginstal menyarankan `memory_limit=400M` dan `max_execution_time=60`, atau nilai tanpa batas. Ekstensi opsional `snmp` memungkinkan kueri dalam proses; `gettext` mengaktifkan katalog terjemahan.
 
@@ -52,6 +52,6 @@ Jalankan proses web dan poller dengan akun khusus tanpa hak istimewa. ICMP menta
 
 ## Tentang versi PHP
 
-Untuk perencanaan 2026–2027, PHP 8.4 mendapat dukungan aktif hingga 31 Desember 2026 dan perbaikan keamanan hingga 31 Desember 2028. PHP 8.5 mendapat dukungan aktif hingga 31 Desember 2027 dan perbaikan keamanan hingga 31 Desember 2029. Ini adalah tanggal proyek PHP, bukan matriks kompatibilitas Kadupul. Uji runtime baru dengan dependensi terkunci sebelum mengadopsinya. Versi minimum PHP Symfony yang lebih rendah tidak menurunkan batas minimum 8.4 Kadupul. Periksa kembali jadwal resmi dan revisi tujuan sebelum penerapan.
+Untuk perencanaan 2026–2027, PHP 8.4 mendapat dukungan aktif hingga 31 Desember 2026 dan perbaikan keamanan hingga 31 Desember 2028. PHP 8.5 mendapat dukungan aktif hingga 31 Desember 2027 dan perbaikan keamanan hingga 31 Desember 2029. Ini adalah tanggal proyek PHP, bukan matriks kompatibilitas Kadupul. Uji runtime baru dengan dependensi terkunci sebelum mengadopsinya. Versi minimum PHP Symfony yang lebih rendah tidak menurunkan batas minimum 8.4.1 Kadupul. Periksa kembali jadwal resmi dan revisi tujuan sebelum penerapan.
 
-[Penyetelan basis data](/id/guides/tune-database-performance/) · [Integrasi RRDtool](/id/reference/rrdtool-integration/) · [SNMP](/id/reference/snmp/) · [Tata letak berkas](/id/reference/file-layout/) · [Instalasi](/id/start/install/) · [Prasyarat peningkatan penyimpanan](https://github.com/kadupulhq/kadupul/blob/d579c33c60cca7e4c9d84dbd9e1b2c6ba5492daf/docs/testing/spikekill-safety.md) · [Versi PHP yang didukung](https://www.php.net/supported-versions.php)
+[Penyetelan basis data](/id/guides/tune-database-performance/) · [Integrasi RRDtool](/id/reference/rrdtool-integration/) · [SNMP](/id/reference/snmp/) · [Tata letak berkas](/id/reference/file-layout/) · [Instalasi](/id/start/install/) · [Prasyarat peningkatan penyimpanan](https://github.com/kadupulhq/kadupul/blob/139c2fc493598a1bd8c0144b62f50e6016132714/docs/testing/spikekill-safety.md) · [Versi PHP yang didukung](https://www.php.net/supported-versions.php)

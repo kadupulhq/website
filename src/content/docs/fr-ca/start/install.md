@@ -21,7 +21,7 @@ Kadupul est une application PHP qui stocke sa configuration dans MySQL ou MariaD
 
 | Composant | Pourquoi il est nécessaire |
 |---|---|
-| PHP 8.4 ou plus récent, sur une version bénéficiant des mises à jour de sécurité | Exécute l'interface web et le collecteur |
+| PHP 8.4.1 ou plus récent, sur une version bénéficiant des mises à jour de sécurité | Exécute l'interface web et le collecteur |
 | MySQL ou MariaDB | Contient les appareils, les modèles, les utilisateurs et le cache du collecteur |
 | RRDtool | Crée et met à jour les archives circulaires, et génère les graphiques |
 | net-snmp | Fournit les outils clients et les bibliothèques utilisés pour interroger les appareils |
@@ -204,7 +204,7 @@ Voici les dysfonctionnements qu'une première installation rencontre en pratique
 | L'installation se termine, mais aucune donnée n'arrive jamais | Le collecteur n'a jamais été planifié | Exécuter `poller.php --force --debug` à la main |
 | Des données pendant quelques cycles, puis plus rien | Le collecteur s'exécute sous le mauvais utilisateur, laissant des fichiers que l'utilisateur web ne peut pas mettre à jour | Propriétaire des fichiers dans le répertoire RRD |
 | Graphiques remplis de petits trous | L'intervalle planifié et l'intervalle configuré ne concordent pas | La crontab, par rapport à l'intervalle configuré |
-| Composer refuse l'installation | PHP est antérieur à 8.4 ou une extension requise par le manifeste est manquante | `php -v`, `php -m`, et la sortie d'erreur de Composer |
+| Composer refuse l'installation | PHP est antérieur à 8.4.1 ou une extension requise par le manifeste est manquante | `php -v`, `php -m`, et la sortie d'erreur de Composer |
 | Le collecteur ne peut pas exécuter plus d'un processus | `pcntl` ou `posix` manquant | `php -m` |
 
 [Journalisation](/fr-ca/reference/logging/) explique où chaque élément enregistre ses journaux. [Dépanner les données manquantes](/fr-ca/guides/troubleshoot-missing-data/) traite le cas où l'installation fonctionne mais où un appareil spécifique ne répond pas.

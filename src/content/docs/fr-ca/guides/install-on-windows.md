@@ -7,7 +7,7 @@ banner:
 
 ## Choisir l’environnement d’exécution
 
-La version actuelle de `main` exige PHP 8.4+, `pcntl` et `posix`; PHP natif Windows ne satisfait pas ces exigences Unix. Ne contournez pas les vérifications de plateforme de Composer. Utilisez une VM Linux ou évaluez WSL 2 sur une version Windows prise en charge par Microsoft. Il s’agit d’installations Linux hébergées par Windows, pas de déploiements IIS natifs validés. Consultez les limites de PHP.
+La version actuelle de `main` exige PHP 8.4.1+, `pcntl` et `posix`; PHP natif Windows ne satisfait pas ces exigences Unix. Ne contournez pas les vérifications de plateforme de Composer. Utilisez une VM Linux ou évaluez WSL 2 sur une version Windows prise en charge par Microsoft. Il s’agit d’installations Linux hébergées par Windows, pas de déploiements IIS natifs validés. Consultez les limites de PHP.
 
 ## Préparer Linux puis installer
 

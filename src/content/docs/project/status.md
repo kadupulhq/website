@@ -10,14 +10,16 @@ banner:
 Kadupul is pre-alpha. The source is available, but there is no supported release
 or validated production migration path. Do not run it in production.
 
-This page was checked against the repository on 14 September 2026.
+The [versioning policy](https://github.com/kadupulhq/kadupul/blob/main/VERSIONING.md)
+uses 0.x numbering for new development. The earlier `v1.3.0-alpha.1`
+pre-release used the inherited numbering.
 
 ## What is decided
 
 - The application derives from Cacti 1.2.31. The `lts/1.2` branch takes fixes and
   hardening; the development line is `main`.
-- The versioning policy names `v1.3.0` as the first planned application release
-  with the rename and new features, and `v1.2.32` as the LTS version on `lts/1.2`.
+- The versioning policy names `v0.1.0-alpha.1` as the next pre-release on
+  `main` and `v1.2.32` as the planned LTS release on `lts/1.2`.
   A version named in that policy is not proof of a published release.
 - Kadupul will maintain a Spine fork. Its source location and validated builds
   still need to be published in the component documentation.

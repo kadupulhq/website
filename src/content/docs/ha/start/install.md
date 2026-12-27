@@ -21,7 +21,7 @@ Kadupul manhaja ce ta PHP wadda ke adana saiti a MySQL ko MariaDB kuma tana adan
 
 | Sashe | Dalilin da ya sa ake buƙatarsa |
 |---|---|
-| PHP 8.4 ko sabuwa, a kan sigar da ke da tallafin tsaro | Yana gudanar da tsarin yanar gizo da kuma poller |
+| PHP 8.4.1 ko sabuwa, a kan sigar da ke da tallafin tsaro | Yana gudanar da tsarin yanar gizo da kuma poller |
 | MySQL ko MariaDB | Yana ɗauke da na’urori, samfura, masu amfani, da cache na poller |
 | RRDtool | Yana ƙirƙira da sabunta rumbun adana bayanan round-robin, kuma yana zana jadawali |
 | net-snmp | Yana ba da kayan aikin abokin ciniki da ɗakunan karatu da ake amfani da su don tambayar na’urori |
@@ -204,7 +204,7 @@ Waɗannan su ne gazawar da shigarwa ta farko take fuskanta a aikace.
 | Shigarwa ta kammala, babu bayanan da suka taɓa zuwa | Ba a taɓa tsara poller ba | Gudanar da `poller.php --force --debug` da hannu |
 | Bayanai sun zo na ƴan zagaye, sannan komai ya tsaya | Poller yana aiki a matsayin mai amfani da ba daidai ba, yana barin fayilolin da mai amfani da yanar gizo ba zai iya sabuntawa ba | Mai mallakar fayiloli a cikin kundin adireshi na RRD |
 | Jadawalin yana cike da ƙananan gibi | Tazarar da aka tsara da tazarar da aka saita ba su jitu ba | Crontab, idan aka kwatanta da tazarar da aka saita |
-| Composer ya ƙi shigarwa | PHP yana ƙasa da 8.4 ko ƙarin sashen da bayanan manhaja ke buƙata ba ya nan | `php -v`, `php -m`, da saƙon kuskuren Composer |
+| Composer ya ƙi shigarwa | PHP yana ƙasa da 8.4.1 ko ƙarin sashen da bayanan manhaja ke buƙata ba ya nan | `php -v`, `php -m`, da saƙon kuskuren Composer |
 | Poller ba zai iya gudanar da aiki fiye da ɗaya ba | `pcntl` ko `posix` ba ya nan | `php -m` |
 
 Shafin [Rajistar ayyuka](/ha/reference/logging/) yana bayyana inda kowannensu ke yin rikodin kansa. Shafin [Nemo matsalar bayanan da suka ɓace](/ha/guides/troubleshoot-missing-data/) yana magance matsalar inda shigarwar ke da kyau amma na’ura ɗaya ba ta aiki.

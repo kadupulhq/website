@@ -11,7 +11,7 @@ Kadupul adalah fork Cacti independen dengan keputusan pengembangan, rilis, dan d
 
 ## Prioritas pengembangan
 
-Cabang aplikasi `main` memerlukan PHP 8.4+ dan menggabungkan layanan Symfony 7.4 dengan jalur web, poller, dan CLI lama. Jalur pemeliharaan `lts/1.2` memiliki persyaratan terpisah. Migrasi bertujuan memperjelas batas kasus penggunaan, otorisasi, penanganan kegagalan, dan verifikasi sambil mempertahankan kontrak pengumpulan serta grafik yang diperlukan. Layanan modern atau rangkaian tes yang lulus tidak membuktikan seluruh alur sudah dimigrasi. Lihat arsitektur.
+Cabang aplikasi `main` memerlukan PHP 8.4.1+ dan menggabungkan layanan Symfony 7.4 dengan jalur web, poller, dan CLI lama. Jalur pemeliharaan `lts/1.2` memiliki persyaratan terpisah. Migrasi bertujuan memperjelas batas kasus penggunaan, otorisasi, penanganan kegagalan, dan verifikasi sambil mempertahankan kontrak pengumpulan serta grafik yang diperlukan. Layanan modern atau rangkaian tes yang lulus tidak membuktikan seluruh alur sudah dimigrasi. Lihat arsitektur.
 
 ## Kompatibilitas dan migrasi
 

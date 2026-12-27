@@ -7,7 +7,7 @@ banner:
 
 ## ホストを選び準備する
 
-FreeBSD のサポート対象表にあるリリースを使い、2027 年までのアップグレードを計画してください。OS のサポートは Kadupul の互換性の証明ではありません。Packages and Ports ハンドブックに従い PHP 8.4+、MySQL または MariaDB、RRDtool、Net-SNMP、Web サーバーをインストールします。`php84-extensions` の既定値は全拡張を網羅しません。依存関係のインストール前に CLI 用 `pcntl` など不足するモジュールを追加してください。
+FreeBSD のサポート対象表にあるリリースを使い、2027 年までのアップグレードを計画してください。OS のサポートは Kadupul の互換性の証明ではありません。Packages and Ports ハンドブックに従い PHP 8.4.1+、MySQL または MariaDB、RRDtool、Net-SNMP、Web サーバーをインストールします。`php84-extensions` の既定値は全拡張を網羅しません。依存関係のインストール前に CLI 用 `pcntl` など不足するモジュールを追加してください。
 
 ## 実行環境を確認しサービスを構成する
 

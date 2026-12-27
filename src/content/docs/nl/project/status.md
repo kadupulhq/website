@@ -11,7 +11,7 @@ Deze pagina is een samenvatting. Lees de volledige Engelse pagina voor de detail
 
 ## Projectstatus
 
-De toepassing is afgeleid van Cacti 1.2.31. De main-branch bevat de ontwikkeling; lts/1.2 ontvangt correcties en beveiligingsverbeteringen. v1.3.0 en v1.2.32 zijn geplande nummers en bewijzen niet dat een release is gepubliceerd.
+De toepassing is afgeleid van Cacti 1.2.31. De main-branch bevat de ontwikkeling; lts/1.2 ontvangt correcties en beveiligingsverbeteringen. v0.1.0-alpha.1 en v1.2.32 zijn geplande nummers en bewijzen niet dat een release is gepubliceerd.
 
 Kadupul zal een eigen afsplitsing van Spine onderhouden. De repository en gevalideerde builds moeten nog worden gedocumenteerd. Compatibiliteit van plug-ins, sjablonen, databases en RRD-bestanden is een doel dat tests vereist.
 

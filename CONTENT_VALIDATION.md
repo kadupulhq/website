@@ -1,6 +1,18 @@
 # Content validation
 
-Reviewed on 14 September 2026.
+## Main branch update, 26 December 2026
+
+The [application revision](https://github.com/kadupulhq/kadupul/tree/139c2fc493598a1bd8c0144b62f50e6016132714)
+sets the PHP floor and required extensions in `composer.json`. The installation,
+platform and project pages reflect PHP 8.4.1. The extension list includes
+`sodium`. The release targets come from `VERSIONING.md`.
+
+The CLI reference follows `php bin/console list kadupul` and the forwarding
+scripts in `cli/`. The file layout follows the root entry points. The table
+count and storage engines come from `cacti.sql`. The archived 1.2.31 pages
+retain their historical requirements. Updated translations remain drafts.
+
+## Review of 14 September 2026
 
 ## Sources and scope
 

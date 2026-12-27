@@ -11,7 +11,7 @@ Ukurasa huu ni muhtasari. Soma ukurasa kamili wa Kiingereza kwa maelezo zaidi. [
 
 ## Hali ya mradi
 
-Programu imetokana na Cacti 1.2.31. Tawi la main lina maendeleo mapya; lts/1.2 hupokea marekebisho na maboresho ya usalama. Sera ya matoleo inapanga v1.3.0 na v1.2.32 kwa matawi hayo. Nambari iliyopangwa si ushahidi wa toleo lililotolewa.
+Programu imetokana na Cacti 1.2.31. Tawi la main lina maendeleo mapya; lts/1.2 hupokea marekebisho na maboresho ya usalama. Sera ya matoleo inapanga v0.1.0-alpha.1 na v1.2.32 kwa matawi hayo. Nambari iliyopangwa si ushahidi wa toleo lililotolewa.
 
 Kadupul itadumisha tawi lake huru la Spine. Mahali pa hazina yake na matoleo yaliyothibitishwa bado vinahitaji kuandikwa. Uoanifu wa programu-jalizi, violezo, hifadhidata na faili za RRD ni lengo linalohitaji majaribio.
 

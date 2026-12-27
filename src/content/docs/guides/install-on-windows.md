@@ -7,7 +7,7 @@ banner:
 
 ## Choose the execution environment
 
-Current `main` requires PHP 8.4+, `pcntl` and `posix`; native Windows PHP cannot
+Current `main` requires PHP 8.4.1+, `pcntl` and `posix`; native Windows PHP cannot
 satisfy those Unix-extension requirements. Do not bypass Composer's platform checks.
 Use a Linux VM, or evaluate WSL 2 on a Windows version supported by Microsoft.
 These are Linux installations hosted by Windows, not validated native IIS deployments.

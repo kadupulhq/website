@@ -11,7 +11,7 @@ Diese Seite ist eine kurze Einführung. Weitere Einzelheiten stehen auf der voll
 
 ## Projektstatus
 
-Die Anwendung stammt von Cacti 1.2.31 ab. Die Entwicklung erfolgt auf main; lts/1.2 erhält Fehlerbehebungen und Sicherheitsverbesserungen. Die Versionsrichtlinie nennt dafür v1.3.0 und v1.2.32. Eine geplante Versionsnummer belegt keine Veröffentlichung.
+Die Anwendung stammt von Cacti 1.2.31 ab. Die Entwicklung erfolgt auf main; lts/1.2 erhält Fehlerbehebungen und Sicherheitsverbesserungen. Die Versionsrichtlinie nennt dafür v0.1.0-alpha.1 und v1.2.32. Eine geplante Versionsnummer belegt keine Veröffentlichung.
 
 Kadupul wird einen Spine-Fork pflegen. Repository und validierte Builds müssen noch dokumentiert werden. Kompatibilität mit Plugins, Vorlagen, Datenbanken und RRD-Dateien ist ein Ziel, das durch Tests belegt werden muss.
 

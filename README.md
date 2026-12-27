@@ -10,10 +10,20 @@
 
 The English home page of the built site, in the light theme.
 
+## Check application changes
+
+Use the [application guides](https://github.com/kadupulhq/kadupul/tree/main/docs)
+and the code on the target branch when editing `src/content/docs/`. Check the
+PHP floor and extensions in `composer.json` and list current commands with
+`php bin/console list kadupul` in a built application checkout.
+The [validation notes](CONTENT_VALIDATION.md) identify the revisions checked.
+Keep `1.2.31/` as an archive. Follow the [translation workflow](TRANSLATING.md)
+when a change affects localized pages.
+
 ## Develop
 
 ```bash
-npm install
+npm ci
 npm run dev      # local server with hot reload
 npm run build    # static output in dist/
 npm run preview  # serve the built output

@@ -11,7 +11,7 @@ Kadupul es una bifurcación independiente de Cacti con sus propias decisiones de
 
 ## Prioridades de desarrollo
 
-La rama `main` de la aplicación requiere PHP 8.4+ y combina servicios de Symfony 7.4 con rutas heredadas de la web, el sondeador y la CLI. La línea de mantenimiento `lts/1.2` tiene requisitos propios. La migración busca hacer explícitos los límites de los casos de uso, la autorización, el manejo de fallos y la verificación, conservando los contratos necesarios de recopilación y gráficos. Un servicio moderno o una batería de pruebas aprobada no demuestra que se haya migrado un flujo completo. Consulte la arquitectura.
+La rama `main` de la aplicación requiere PHP 8.4.1+ y combina servicios de Symfony 7.4 con rutas heredadas de la web, el sondeador y la CLI. La línea de mantenimiento `lts/1.2` tiene requisitos propios. La migración busca hacer explícitos los límites de los casos de uso, la autorización, el manejo de fallos y la verificación, conservando los contratos necesarios de recopilación y gráficos. Un servicio moderno o una batería de pruebas aprobada no demuestra que se haya migrado un flujo completo. Consulte la arquitectura.
 
 ## Compatibilidad y migración
 

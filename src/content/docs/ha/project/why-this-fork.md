@@ -11,7 +11,7 @@ Kadupul reshe ne mai zaman kansa na Cacti da yake da nasa hukuncin haɓakawa, sa
 
 ## Fifiko na haɓakawa
 
-Reshen manhaja `main` yana buƙatar PHP 8.4+ kuma yana haɗa sabis na Symfony 7.4 da tsofaffin hanyoyin web, poller da CLI. Layin kulawa `lts/1.2` yana da bukatu daban. Ƙaura tana nufin bayyana iyakokin amfani, izini, magance gazawa da tabbatarwa tare da riƙe muhimman kwangilolin tattarawa da graf. Sabis na zamani ko gwaje-gwajen da suka wuce ba su tabbatar da ƙaurar dukan tsarin aiki ba. Duba tsarin gini.
+Reshen manhaja `main` yana buƙatar PHP 8.4.1+ kuma yana haɗa sabis na Symfony 7.4 da tsofaffin hanyoyin web, poller da CLI. Layin kulawa `lts/1.2` yana da bukatu daban. Ƙaura tana nufin bayyana iyakokin amfani, izini, magance gazawa da tabbatarwa tare da riƙe muhimman kwangilolin tattarawa da graf. Sabis na zamani ko gwaje-gwajen da suka wuce ba su tabbatar da ƙaurar dukan tsarin aiki ba. Duba tsarin gini.
 
 ## Jituwa da ƙaura
 

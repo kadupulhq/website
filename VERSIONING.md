@@ -48,10 +48,9 @@ with a feature, so an operator can take the fix without taking anything else.
 This file covers the documentation site only. Kadupul's own versioning is
 defined once, in
 [VERSIONING.md](https://github.com/kadupulhq/kadupul/blob/main/VERSIONING.md) in
-the application repository, and that file is authoritative. It continues Cacti's
-line from the 1.2.31 fork point, with `v1.3.0` as the first planned release.
-
-Do not restate the policy here. Two copies drift, and this one already did.
+the application repository. Check that policy for the current release targets
+and the [release list](https://github.com/kadupulhq/kadupul/releases) for
+published artifacts.
 
 ## Commits and releases
 

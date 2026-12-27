@@ -7,7 +7,7 @@ banner:
 
 ## Chagua na uandae mwenyeji
 
-Tumia toleo lililo kwenye jedwali la FreeBSD linaloungwa mkono na upange uboreshaji hadi 2027. Usaidizi wa mfumo si uthibitisho wa uoanifu wa Kadupul. Sakinisha PHP 8.4+, MySQL au MariaDB, RRDtool, Net-SNMP na seva ya wavuti kwa mwongozo wa Packages and Ports. Chaguomsingi za `php84-extensions` si orodha yote ya viendelezi; ongeza moduli zinazokosekana, ikiwemo `pcntl` ya CLI, kabla ya vitegemezi.
+Tumia toleo lililo kwenye jedwali la FreeBSD linaloungwa mkono na upange uboreshaji hadi 2027. Usaidizi wa mfumo si uthibitisho wa uoanifu wa Kadupul. Sakinisha PHP 8.4.1+, MySQL au MariaDB, RRDtool, Net-SNMP na seva ya wavuti kwa mwongozo wa Packages and Ports. Chaguomsingi za `php84-extensions` si orodha yote ya viendelezi; ongeza moduli zinazokosekana, ikiwemo `pcntl` ya CLI, kabla ya vitegemezi.
 
 ## Kagua mazingira na usanidi huduma
 

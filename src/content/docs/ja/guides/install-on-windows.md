@@ -7,7 +7,7 @@ banner:
 
 ## 実行環境を選ぶ
 
-現在の `main` は PHP 8.4+、`pcntl`、`posix` を要求します。ネイティブ Windows PHP はこれらの Unix 拡張要件を満たしません。Composer のプラットフォーム確認を回避しないでください。Linux VM を使うか、Microsoft がサポートする Windows で WSL 2 を評価してください。これは Windows をホストとする Linux のインストールであり、検証済みのネイティブ IIS 配置ではありません。PHP の制限を参照してください。
+現在の `main` は PHP 8.4.1+、`pcntl`、`posix` を要求します。ネイティブ Windows PHP はこれらの Unix 拡張要件を満たしません。Composer のプラットフォーム確認を回避しないでください。Linux VM を使うか、Microsoft がサポートする Windows で WSL 2 を評価してください。これは Windows をホストとする Linux のインストールであり、検証済みのネイティブ IIS 配置ではありません。PHP の制限を参照してください。
 
 ## Linux を準備してインストールする
 

@@ -21,7 +21,7 @@ Kadupul adalah aplikasi PHP yang menyimpan konfigurasi di MySQL atau MariaDB dan
 
 | Komponen | Mengapa dibutuhkan |
 |---|---|
-| PHP 8.4 atau lebih baru, pada rilis dengan dukungan keamanan | Menjalankan antarmuka web dan poller |
+| PHP 8.4.1 atau lebih baru, pada rilis dengan dukungan keamanan | Menjalankan antarmuka web dan poller |
 | MySQL atau MariaDB | Menyimpan perangkat, templat, pengguna, dan cache poller |
 | RRDtool | Membuat serta memperbarui arsip round-robin, dan merender grafik |
 | net-snmp | Menyediakan alat klien dan pustaka yang digunakan untuk mengueri perangkat |
@@ -204,7 +204,7 @@ Berikut adalah kegagalan yang umumnya dialami pada instalasi pertama.
 | Instalasi selesai, tidak ada data yang masuk | Poller tidak pernah dijadwalkan | Jalankan `poller.php --force --debug` secara manual |
 | Data muncul beberapa siklus, kemudian terhenti | Poller berjalan sebagai pengguna yang salah, meninggalkan berkas yang tidak dapat diperbarui pengguna web | Pemilik berkas di dalam direktori RRD |
 | Grafik penuh dengan celah kecil | Interval terjadwal dan interval yang dikonfigurasi tidak sesuai | Crontab, bandingkan dengan interval yang dikonfigurasi |
-| Composer menolak instalasi | PHP di bawah 8.4 atau ekstensi yang disyaratkan manifes hilang | `php -v`, `php -m`, dan output kesalahan Composer |
+| Composer menolak instalasi | PHP di bawah 8.4.1 atau ekstensi yang disyaratkan manifes hilang | `php -v`, `php -m`, dan output kesalahan Composer |
 | Poller tidak dapat menjalankan lebih dari satu proses | `pcntl` atau `posix` hilang | `php -m` |
 
 Dokumen [Pencatatan log](/id/reference/logging/) membahas tempat masing-masing mencatat aktivitasnya. Dokumen [Mengatasi masalah data yang hilang](/id/guides/troubleshoot-missing-data/) membahas kasus ketika instalasi berjalan baik tetapi satu perangkat bermasalah.

@@ -93,13 +93,13 @@
 		},
 		"ar/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ar/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -219,19 +219,19 @@
 		},
 		"ar/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"ar/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ar/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -249,13 +249,13 @@
 		},
 		"ar/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ar/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -351,13 +351,13 @@
 		},
 		"bn/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"bn/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -477,19 +477,19 @@
 		},
 		"bn/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"bn/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"bn/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -507,13 +507,13 @@
 		},
 		"bn/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"bn/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -609,13 +609,13 @@
 		},
 		"de/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"de/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -735,19 +735,19 @@
 		},
 		"de/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"de/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"de/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -765,13 +765,13 @@
 		},
 		"de/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"de/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -867,13 +867,13 @@
 		},
 		"es-419/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"es-419/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -993,19 +993,19 @@
 		},
 		"es-419/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"es-419/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"es-419/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1023,13 +1023,13 @@
 		},
 		"es-419/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"es-419/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1125,13 +1125,13 @@
 		},
 		"es/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"es/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1251,19 +1251,19 @@
 		},
 		"es/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"es/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"es/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1281,13 +1281,13 @@
 		},
 		"es/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"es/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1383,13 +1383,13 @@
 		},
 		"fr-ca/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"fr-ca/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1509,19 +1509,19 @@
 		},
 		"fr-ca/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"fr-ca/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"fr-ca/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1539,13 +1539,13 @@
 		},
 		"fr-ca/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"fr-ca/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1641,13 +1641,13 @@
 		},
 		"fr/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"fr/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1767,19 +1767,19 @@
 		},
 		"fr/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"fr/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"fr/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1797,13 +1797,13 @@
 		},
 		"fr/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"fr/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -1899,13 +1899,13 @@
 		},
 		"ha/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ha/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2025,19 +2025,19 @@
 		},
 		"ha/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"ha/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ha/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2055,13 +2055,13 @@
 		},
 		"ha/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ha/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2157,13 +2157,13 @@
 		},
 		"hi/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"hi/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2283,19 +2283,19 @@
 		},
 		"hi/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"hi/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"hi/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2313,13 +2313,13 @@
 		},
 		"hi/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"hi/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2415,13 +2415,13 @@
 		},
 		"id/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"id/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2541,19 +2541,19 @@
 		},
 		"id/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"id/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"id/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2571,13 +2571,13 @@
 		},
 		"id/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"id/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2673,13 +2673,13 @@
 		},
 		"it/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"it/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2799,19 +2799,19 @@
 		},
 		"it/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"it/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"it/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2829,13 +2829,13 @@
 		},
 		"it/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"it/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -2931,13 +2931,13 @@
 		},
 		"ja/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ja/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3057,19 +3057,19 @@
 		},
 		"ja/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"ja/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ja/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3087,13 +3087,13 @@
 		},
 		"ja/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ja/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3189,13 +3189,13 @@
 		},
 		"ko/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ko/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3315,19 +3315,19 @@
 		},
 		"ko/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"ko/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ko/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3345,13 +3345,13 @@
 		},
 		"ko/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"ko/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3447,13 +3447,13 @@
 		},
 		"nl/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"nl/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3573,19 +3573,19 @@
 		},
 		"nl/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"nl/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"nl/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3603,13 +3603,13 @@
 		},
 		"nl/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"nl/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3705,13 +3705,13 @@
 		},
 		"pl/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pl/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3831,19 +3831,19 @@
 		},
 		"pl/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"pl/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pl/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3861,13 +3861,13 @@
 		},
 		"pl/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pl/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -3963,13 +3963,13 @@
 		},
 		"pt-br/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pt-br/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4089,19 +4089,19 @@
 		},
 		"pt-br/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"pt-br/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pt-br/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4119,13 +4119,13 @@
 		},
 		"pt-br/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pt-br/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4221,13 +4221,13 @@
 		},
 		"pt-pt/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pt-pt/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4347,19 +4347,19 @@
 		},
 		"pt-pt/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"pt-pt/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pt-pt/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4377,13 +4377,13 @@
 		},
 		"pt-pt/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"pt-pt/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4479,13 +4479,13 @@
 		},
 		"si/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"si/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4605,19 +4605,19 @@
 		},
 		"si/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"si/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"si/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4635,13 +4635,13 @@
 		},
 		"si/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"si/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4737,13 +4737,13 @@
 		},
 		"sw/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"sw/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4863,19 +4863,19 @@
 		},
 		"sw/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"sw/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"sw/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4893,13 +4893,13 @@
 		},
 		"sw/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"sw/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -4995,13 +4995,13 @@
 		},
 		"yo/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"yo/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -5121,19 +5121,19 @@
 		},
 		"yo/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"yo/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"yo/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -5151,13 +5151,13 @@
 		},
 		"yo/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"yo/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -5253,13 +5253,13 @@
 		},
 		"zh-cn/guides/install-on-freebsd.md": {
 			"source": "guides/install-on-freebsd.md",
-			"sourceSha256": "3cc7a27a8c3fbf85e90b2d374f112714d527a161ea6f86afe5a5adefd83eaa66",
+			"sourceSha256": "44123d68489409bb0f906621882578029f7ac5e54d75a52dba98e493463d8199",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"zh-cn/guides/install-on-windows.md": {
 			"source": "guides/install-on-windows.md",
-			"sourceSha256": "d72e6ab41027161dcde3b95f6e50cd4feb372843809b0ae928315ac93f15bf5a",
+			"sourceSha256": "6b64739a1d930cc2c3ffdeca2d3f4c394182caaea5b81dbf03df22a2ced9a1ff",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -5379,19 +5379,19 @@
 		},
 		"zh-cn/project/status.md": {
 			"source": "project/status.md",
-			"sourceSha256": "4e0c1e741fde0d1f28b7014407fe4f9c9bdfe9da2575293c8104f3afd974596d",
+			"sourceSha256": "7cd36b8612ce06040d644e446a60e328ad416c3cafa46256477370c2301d39e9",
 			"kind": "summary",
 			"review": "draft"
 		},
 		"zh-cn/project/why-this-fork.md": {
 			"source": "project/why-this-fork.md",
-			"sourceSha256": "f670477540e7648d98c9afd91d650bba3055f4b385f31102b87b1a432d8ee4d4",
+			"sourceSha256": "d98688e9bea88c2401c8e7c1c6ae00b388620a98aa3bf0aa6cbfe4864983b8ed",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"zh-cn/reference/requirements.md": {
 			"source": "reference/requirements.md",
-			"sourceSha256": "1a6c19151ec5559e9ea5d0eb6e300ce01ea816c5dbae10fb5dd1bea3bb7cdcaa",
+			"sourceSha256": "b91f73af49d0712397cc4ccf9dd3007ddfc6da52f251045251fb927c77d55ab4",
 			"kind": "translation",
 			"review": "draft"
 		},
@@ -5409,13 +5409,13 @@
 		},
 		"zh-cn/start/install.md": {
 			"source": "start/install.md",
-			"sourceSha256": "ea97f0a411fdda0fadc8f195a9a96e34c827610723d68d21e7d8e840a42aab89",
+			"sourceSha256": "683b365e6f37942a8b080395cf38cd31eff05fc8d781516cc5602099e814d043",
 			"kind": "translation",
 			"review": "draft"
 		},
 		"zh-cn/start/what-kadupul-is.md": {
 			"source": "start/what-kadupul-is.md",
-			"sourceSha256": "e57d8ee0aec64f313e23ab841108b28bd8554cab0890d77496655d5028967b5b",
+			"sourceSha256": "ae1638bd291a8796dce9e10ef07c3b0e5f88c4f424934117ba8b45dd662f0da5",
 			"kind": "translation",
 			"review": "draft"
 		}

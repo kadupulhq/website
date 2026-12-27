@@ -7,7 +7,7 @@ banner:
 
 ## 选择并准备主机
 
-使用 FreeBSD 支持版本表中列出的版本，并规划持续到 2027 年的升级。操作系统受支持不代表 Kadupul 已兼容。按照 Packages and Ports 手册安装 PHP 8.4+、MySQL 或 MariaDB、RRDtool、Net-SNMP 和 Web 服务器。`php84-extensions` 的默认配置不是应用所需扩展的完整列表；安装依赖项前补齐缺失模块，包括 CLI 的 `pcntl`。
+使用 FreeBSD 支持版本表中列出的版本，并规划持续到 2027 年的升级。操作系统受支持不代表 Kadupul 已兼容。按照 Packages and Ports 手册安装 PHP 8.4.1+、MySQL 或 MariaDB、RRDtool、Net-SNMP 和 Web 服务器。`php84-extensions` 的默认配置不是应用所需扩展的完整列表；安装依赖项前补齐缺失模块，包括 CLI 的 `pcntl`。
 
 ## 检查运行环境并配置服务
 

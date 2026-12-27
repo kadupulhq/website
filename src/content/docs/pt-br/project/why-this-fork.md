@@ -11,7 +11,7 @@ O Kadupul é um fork independente do Cacti com suas próprias decisões de desen
 
 ## Prioridades de desenvolvimento
 
-A branch `main` da aplicação exige PHP 8.4+ e combina serviços Symfony 7.4 com caminhos legados da web, do poller e da CLI. A linha de manutenção `lts/1.2` tem requisitos próprios. A migração busca tornar explícitos os limites dos casos de uso, a autorização, o tratamento de falhas e a verificação, preservando os contratos necessários de coleta e gráficos. Um serviço moderno ou uma suíte de testes aprovada não comprova que todo o fluxo foi migrado. Consulte a arquitetura.
+A branch `main` da aplicação exige PHP 8.4.1+ e combina serviços Symfony 7.4 com caminhos legados da web, do poller e da CLI. A linha de manutenção `lts/1.2` tem requisitos próprios. A migração busca tornar explícitos os limites dos casos de uso, a autorização, o tratamento de falhas e a verificação, preservando os contratos necessários de coleta e gráficos. Um serviço moderno ou uma suíte de testes aprovada não comprova que todo o fluxo foi migrado. Consulte a arquitetura.
 
 ## Compatibilidade e migração
 

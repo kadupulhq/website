@@ -28,7 +28,7 @@ LTS-lijn. Er moeten vier zaken aanwezig zijn voordat het systeem kan draaien.
 
 | Component | Waarom het nodig is |
 |---|---|
-| PHP 8.4 of nieuwer, op een release met beveiligingsondersteuning | Voert de webinterface en de poller uit |
+| PHP 8.4.1 of nieuwer, op een release met beveiligingsondersteuning | Voert de webinterface en de poller uit |
 | MySQL of MariaDB | Bevat apparaten, sjablonen, gebruikers en de poller-cache |
 | RRDtool | Maakt en werkt de round-robin-archieven bij en rendert grafieken |
 | net-snmp | Biedt de clienttools en bibliotheken die worden gebruikt om apparaten te bevragen |
@@ -299,7 +299,7 @@ Dit zijn de fouten waar een eerste installatie daadwerkelijk tegenaan loopt.
 | Installatie voltooid, er komen nooit gegevens binnen | Poller nooit ingepland | Voer `poller.php --force --debug` handmatig uit |
 | Gegevens gedurende enkele cycli, daarna niets meer | Poller draait als de verkeerde gebruiker en laat bestanden achter die de webgebruiker niet kan bijwerken | Eigenaar van de bestanden in de RRD-map |
 | Grafieken vol kleine hiaten | Gepland interval en geconfigureerd interval komen niet overeen | De crontab, vergeleken met het geconfigureerde interval |
-| Composer weigert installatie | PHP is lager dan 8.4 of een door het manifest vereiste extensie ontbreekt | `php -v`, `php -m`, en de foutuitvoer van Composer |
+| Composer weigert installatie | PHP is lager dan 8.4.1 of een door het manifest vereiste extensie ontbreekt | `php -v`, `php -m`, en de foutuitvoer van Composer |
 | Poller kan niet meer dan één proces uitvoeren | `pcntl` of `posix` ontbreekt | `php -m` |
 
 [Logregistratie](/nl/reference/logging/) beschrijft waar elk onderdeel gegevens vastlegt.

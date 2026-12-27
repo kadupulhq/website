@@ -11,7 +11,7 @@ Kadupul ist ein unabhängiger Cacti-Fork mit eigenen Entwicklungs-, Veröffentli
 
 ## Entwicklungsprioritäten
 
-Anwendungszweig `main` benötigt PHP 8.4+ und verbindet Symfony-7.4-Dienste mit bisherigen Web-, Poller- und CLI-Pfaden. Die Wartungslinie `lts/1.2` hat eigene Voraussetzungen. Die Migration soll Anwendungsfallgrenzen, Autorisierung, Fehlerbehandlung und Verifikation ausdrücklich festlegen und erforderliche Erfassungs- und Diagrammverträge erhalten. Ein moderner Dienst oder eine erfolgreiche Testsuite belegt nicht die Migration eines vollständigen Ablaufs. Siehe Architektur.
+Anwendungszweig `main` benötigt PHP 8.4.1+ und verbindet Symfony-7.4-Dienste mit bisherigen Web-, Poller- und CLI-Pfaden. Die Wartungslinie `lts/1.2` hat eigene Voraussetzungen. Die Migration soll Anwendungsfallgrenzen, Autorisierung, Fehlerbehandlung und Verifikation ausdrücklich festlegen und erforderliche Erfassungs- und Diagrammverträge erhalten. Ein moderner Dienst oder eine erfolgreiche Testsuite belegt nicht die Migration eines vollständigen Ablaufs. Siehe Architektur.
 
 ## Kompatibilität und Migration
 

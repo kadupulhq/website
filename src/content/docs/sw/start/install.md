@@ -21,7 +21,7 @@ Kadupul ni programu ya PHP inayohifadhi usanidi katika MySQL au MariaDB na kuhif
 
 | Kipengele | Kwa nini kinahitajika |
 |---|---|
-| PHP 8.4 au mpya zaidi, kwenye toleo lenye usaidizi wa kiusalama | Huendesha kiolesura cha wavuti na poller |
+| PHP 8.4.1 au mpya zaidi, kwenye toleo lenye usaidizi wa kiusalama | Huendesha kiolesura cha wavuti na poller |
 | MySQL au MariaDB | Huhifadhi vifaa, violezo, watumiaji, na kache ya poller |
 | RRDtool | Huunda na kusasisha hifadhi za round-robin, na hutoa michoro ya grafu |
 | net-snmp | Hutoa zana za mteja na maktaba zinazotumiwa kuuliza vifaa |
@@ -204,7 +204,7 @@ Hizi ndizo hitilafu ambazo usakinishaji wa kwanza hukabiliana nazo hasa.
 | Usakinishaji umekamilika, hakuna data inayofika kamwe | Poller haikupangwa kamwe | Endesha `poller.php --force --debug` kwa mikono |
 | Data inafika kwa mizunguko michache, kisha hakuna chochote | Poller inafanya kazi kama mtumiaji asiye sahihi, ikiacha faili ambazo mtumiaji wa wavuti hawezi kuzisasisha | Mmiliki wa faili katika saraka ya RRD |
 | Grafu zimejaa mapengo madogo | Kipindi kilichopangwa na kipindi kilichosanidiwa havikubaliani | Crontab, dhidi ya kipindi kilichosanidiwa |
-| Composer inakataa usakinishaji | PHP iko chini ya 8.4 au kiendelezi kinachohitajika na hati kinakosekana | `php -v`, `php -m`, na matokeo ya hitilafu ya Composer |
+| Composer inakataa usakinishaji | PHP iko chini ya 8.4.1 au kiendelezi kinachohitajika na hati kinakosekana | `php -v`, `php -m`, na matokeo ya hitilafu ya Composer |
 | Poller haiwezi kuendesha michakato zaidi ya mmoja | `pcntl` au `posix` inakosekana | `php -m` |
 
 Ukurasa wa [Uwekaji kumbukumbu](/sw/reference/logging/) unaeleza mahali ambapo kila moja hujirekodi yenyewe. Mwongozo wa [Kutatua hitilafu za data inayokosekana](/sw/guides/troubleshoot-missing-data/) unashughulikia hali ambapo usakinishaji uko sawa lakini kifaa kimoja hakifanyi kazi vizuri.

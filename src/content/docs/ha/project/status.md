@@ -11,7 +11,7 @@ Wannan shafi taƙaitaccen bayani ne. Karanta cikakken shafin Turanci don ƙarin 
 
 ## Halin aikin
 
-Manhajar ta samo asali daga Cacti 1.2.31. Reshen main yana ɗauke da sabbin ayyukan ci gaba; lts/1.2 yana karɓar gyare-gyare da ƙarfafa tsaro. Manufar sigogi tana shirin v1.3.0 da v1.2.32 ga waɗannan rassan. Lambar sigar da aka shirya ba hujjar cewa an fitar da ita ba ce.
+Manhajar ta samo asali daga Cacti 1.2.31. Reshen main yana ɗauke da sabbin ayyukan ci gaba; lts/1.2 yana karɓar gyare-gyare da ƙarfafa tsaro. Manufar sigogi tana shirin v0.1.0-alpha.1 da v1.2.32 ga waɗannan rassan. Lambar sigar da aka shirya ba hujjar cewa an fitar da ita ba ce.
 
 Kadupul zai kula da reshensa na Spine. Har yanzu ana buƙatar rubuta wurin ma’ajiyar lambar da sigogin da aka tabbatar. Dacewar ƙarin manhajoji, samfura, rumbunan bayanai da fayilolin RRD manufa ce da ke buƙatar gwaji.
 

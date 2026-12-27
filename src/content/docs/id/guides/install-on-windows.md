@@ -7,7 +7,7 @@ banner:
 
 ## Pilih lingkungan eksekusi
 
-`main` saat ini memerlukan PHP 8.4+, `pcntl`, dan `posix`; PHP Windows native tidak memenuhi persyaratan Unix tersebut. Jangan lewati pemeriksaan platform Composer. Gunakan VM Linux atau evaluasi WSL 2 pada versi Windows yang didukung Microsoft. Ini instalasi Linux pada host Windows, bukan penerapan IIS native tervalidasi. Lihat batas PHP.
+`main` saat ini memerlukan PHP 8.4.1+, `pcntl`, dan `posix`; PHP Windows native tidak memenuhi persyaratan Unix tersebut. Jangan lewati pemeriksaan platform Composer. Gunakan VM Linux atau evaluasi WSL 2 pada versi Windows yang didukung Microsoft. Ini instalasi Linux pada host Windows, bukan penerapan IIS native tervalidasi. Lihat batas PHP.
 
 ## Siapkan Linux lalu instal
 

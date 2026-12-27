@@ -7,7 +7,7 @@ banner:
 
 ## 选择执行环境
 
-当前 `main` 要求 PHP 8.4+、`pcntl` 和 `posix`；原生 Windows PHP 无法满足这些 Unix 扩展要求。不要绕过 Composer 的平台检查。请使用 Linux 虚拟机，或在 Microsoft 支持的 Windows 版本上评估 WSL 2。这些是由 Windows 托管的 Linux 安装，而不是经过验证的原生 IIS 部署。参阅 PHP 平台限制。
+当前 `main` 要求 PHP 8.4.1+、`pcntl` 和 `posix`；原生 Windows PHP 无法满足这些 Unix 扩展要求。不要绕过 Composer 的平台检查。请使用 Linux 虚拟机，或在 Microsoft 支持的 Windows 版本上评估 WSL 2。这些是由 Windows 托管的 Linux 安装，而不是经过验证的原生 IIS 部署。参阅 PHP 平台限制。
 
 ## 准备 Linux 后安装
 
