@@ -11,6 +11,7 @@ O Kadupul é uma derivação independente do Cacti. Consulta dispositivos a inte
 ## Primeiros passos
 
 - [O que é o Kadupul](/pt-pt/start/what-kadupul-is/)
+- [From device to graph (English)](/pt-pt/guides/visual-tour/)
 - [Mapa da documentação](/pt-pt/map/)
 - [Estado do projeto](/pt-pt/project/status/)
 - [Política de segurança](/pt-pt/project/security/)

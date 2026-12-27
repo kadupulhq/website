@@ -11,6 +11,7 @@ Kadupul ni mradi huru uliotokana na Cacti. Huuliza vifaa kwa vipindi na hutumia 
 ## Anza hapa
 
 - [Kadupul ni nini](/sw/start/what-kadupul-is/)
+- [From device to graph (English)](/sw/guides/visual-tour/)
 - [Ramani ya nyaraka](/sw/map/)
 - [Hali ya mradi](/sw/project/status/)
 - [Sera ya usalama](/sw/project/security/)

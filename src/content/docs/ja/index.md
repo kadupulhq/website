@@ -11,6 +11,7 @@ Kadupul は Cacti から派生した独立プロジェクトです。デバイ�
 ## はじめに
 
 - [Kadupul とは](/ja/start/what-kadupul-is/)
+- [From device to graph (English)](/ja/guides/visual-tour/)
 - [ドキュメント一覧](/ja/map/)
 - [プロジェクトの状況](/ja/project/status/)
 - [セキュリティポリシー](/ja/project/security/)

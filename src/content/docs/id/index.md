@@ -11,6 +11,7 @@ Kadupul adalah proyek turunan independen dari Cacti. Perangkat diperiksa secara 
 ## Mulai di sini
 
 - [Apa itu Kadupul](/id/start/what-kadupul-is/)
+- [From device to graph (English)](/id/guides/visual-tour/)
 - [Peta dokumentasi](/id/map/)
 - [Status proyek](/id/project/status/)
 - [Kebijakan keamanan](/id/project/security/)

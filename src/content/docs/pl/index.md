@@ -11,6 +11,7 @@ Kadupul to niezależny fork Cacti. Regularnie odpytuje urządzenia i używa RRDt
 ## Pierwsze kroki
 
 - [Czym jest Kadupul](/pl/start/what-kadupul-is/)
+- [From device to graph (English)](/pl/guides/visual-tour/)
 - [Mapa dokumentacji](/pl/map/)
 - [Stan projektu](/pl/project/status/)
 - [Polityka bezpieczeństwa](/pl/project/security/)

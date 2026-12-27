@@ -11,6 +11,7 @@ Kadupul is een onafhankelijke afsplitsing van Cacti. Het vraagt apparaten regelm
 ## Aan de slag
 
 - [Wat is Kadupul](/nl/start/what-kadupul-is/)
+- [From device to graph (English)](/nl/guides/visual-tour/)
 - [Documentatieoverzicht](/nl/map/)
 - [Projectstatus](/nl/project/status/)
 - [Beveiligingsbeleid](/nl/project/security/)

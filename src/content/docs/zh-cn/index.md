@@ -11,6 +11,7 @@ Kadupul 是 Cacti 的独立分支。它定期查询设备，并使用 RRDtool �
 ## 入门
 
 - [Kadupul 简介](/zh-cn/start/what-kadupul-is/)
+- [From device to graph (English)](/zh-cn/guides/visual-tour/)
 - [文档导航](/zh-cn/map/)
 - [项目状态](/zh-cn/project/status/)
 - [安全政策](/zh-cn/project/security/)

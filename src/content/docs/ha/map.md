@@ -47,6 +47,7 @@ Ana nuna shafukan da ba a fassara ba da Turanci tare da sanarwa.
 - [Tune database performance (English)](/ha/guides/tune-database-performance/)
 - [Tune graph appearance (English)](/ha/guides/tune-graph-appearance/)
 - [Haɓaka cikin aminci](/ha/guides/upgrade-safely/)
+- [From device to graph (English)](/ha/guides/visual-tour/)
 - [A worked example, start to finish (English)](/ha/guides/worked-example/)
 - [Write a data collection script (English)](/ha/guides/write-a-data-collection-script/)
 

@@ -11,6 +11,7 @@ Kadupul est un fork indépendant de Cacti. Il interroge les appareils à interva
 ## Premiers pas
 
 - [Présentation de Kadupul](/fr-ca/start/what-kadupul-is/)
+- [From device to graph (English)](/fr-ca/guides/visual-tour/)
 - [Plan de la documentation](/fr-ca/map/)
 - [État du projet](/fr-ca/project/status/)
 - [Politique de sécurité](/fr-ca/project/security/)

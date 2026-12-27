@@ -47,6 +47,7 @@ Kurasa ambazo bado hazijatafsiriwa zinaonyeshwa kwa Kiingereza pamoja na taarifa
 - [Tune database performance (English)](/sw/guides/tune-database-performance/)
 - [Tune graph appearance (English)](/sw/guides/tune-graph-appearance/)
 - [Boresha kwa usalama](/sw/guides/upgrade-safely/)
+- [From device to graph (English)](/sw/guides/visual-tour/)
 - [A worked example, start to finish (English)](/sw/guides/worked-example/)
 - [Write a data collection script (English)](/sw/guides/write-a-data-collection-script/)
 

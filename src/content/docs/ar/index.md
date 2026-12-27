@@ -11,6 +11,7 @@ Kadupul مشروع مستقل مشتق من Cacti. يستعلم عن الأجه�
 ## ابدأ هنا
 
 - [ما هو Kadupul](/ar/start/what-kadupul-is/)
+- [From device to graph (English)](/ar/guides/visual-tour/)
 - [خريطة الوثائق](/ar/map/)
 - [حالة المشروع](/ar/project/status/)
 - [سياسة الأمان](/ar/project/security/)

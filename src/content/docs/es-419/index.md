@@ -11,6 +11,7 @@ Kadupul es una bifurcación independiente de Cacti. Consulta dispositivos a inte
 ## Primeros pasos
 
 - [Qué es Kadupul](/es-419/start/what-kadupul-is/)
+- [From device to graph (English)](/es-419/guides/visual-tour/)
 - [Mapa de documentación](/es-419/map/)
 - [Estado del proyecto](/es-419/project/status/)
 - [Política de seguridad](/es-419/project/security/)

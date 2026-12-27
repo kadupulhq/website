@@ -11,6 +11,7 @@ Kadupul jẹ́ iṣẹ́ àkànṣe olómìnira tí ó jáde láti Cacti. Ó ń 
 ## Bẹ̀rẹ̀ níbí
 
 - [Kí ni Kadupul](/yo/start/what-kadupul-is/)
+- [From device to graph (English)](/yo/guides/visual-tour/)
 - [Àtòjọ ìwé ìtọ́sọ́nà](/yo/map/)
 - [Ipò iṣẹ́ àkànṣe](/yo/project/status/)
 - [Ìlànà ààbò](/yo/project/security/)

@@ -11,6 +11,7 @@ Kadupul යනු Cacti වෙතින් බිහි වූ ස්වාධ�
 ## මෙතැනින් අරඹන්න
 
 - [Kadupul යනු කුමක්ද](/si/start/what-kadupul-is/)
+- [From device to graph (English)](/si/guides/visual-tour/)
 - [ලේඛන සිතියම](/si/map/)
 - [ව්‍යාපෘතියේ තත්ත්වය](/si/project/status/)
 - [ආරක්ෂක ප්‍රතිපත්තිය](/si/project/security/)

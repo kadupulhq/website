@@ -11,6 +11,7 @@ Kadupul, Cacti का एक स्वतंत्र फ़ोर्क है�
 ## यहाँ से शुरू करें
 
 - [Kadupul क्या है](/hi/start/what-kadupul-is/)
+- [From device to graph (English)](/hi/guides/visual-tour/)
 - [दस्तावेज़ मानचित्र](/hi/map/)
 - [परियोजना की स्थिति](/hi/project/status/)
 - [सुरक्षा नीति](/hi/project/security/)

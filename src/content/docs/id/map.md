@@ -47,6 +47,7 @@ Halaman yang belum diterjemahkan ditampilkan dalam bahasa Inggris dengan pemberi
 - [Tune database performance (English)](/id/guides/tune-database-performance/)
 - [Tune graph appearance (English)](/id/guides/tune-graph-appearance/)
 - [Meningkatkan Versi Secara Aman](/id/guides/upgrade-safely/)
+- [From device to graph (English)](/id/guides/visual-tour/)
 - [A worked example, start to finish (English)](/id/guides/worked-example/)
 - [Write a data collection script (English)](/id/guides/write-a-data-collection-script/)
 
