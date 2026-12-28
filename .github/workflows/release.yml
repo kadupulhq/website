@@ -12,6 +12,6 @@ permissions:
 
 jobs:
   release:
-    uses: kadupulhq/.github/.github/workflows/release.yml@420533d1f4b420886286292e94b019713f8a0f23
+    uses: kadupulhq/.github/.github/workflows/release.yml@57c7558986120a04e0a870c5db54e4d6a22a3626
     permissions:
       contents: write
