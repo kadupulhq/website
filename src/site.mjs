@@ -6,7 +6,7 @@ export const site = 'https://kadupulhq.github.io';
 export const base = '/website/';
 
 /** Prefix root-relative Markdown links and images without changing external URLs.
- * @type {import('satteri').HastPluginDefinition}
+ * @satisfies {import('satteri').HastPluginDefinition}
  */
 export const baseLinks = {
 	name: 'pages-base-links',
